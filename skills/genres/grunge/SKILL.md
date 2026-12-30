@@ -2,7 +2,7 @@
 name: grunge
 description: How to write grunge in XONE Studio with built-in devices - 90-140 BPM sludgy distorted guitars, quiet-loud dynamics, drop-D riffs, heavy bass, pounding drums and raw, angsty vocals with a dark mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [grunge, rock, alternative, 90s, seattle]

@@ -2,7 +2,7 @@
 name: indie-rock
 description: How to write indie rock in XONE Studio with built-in devices - 110-160 BPM driving drums, interlocking clean and crunchy guitars, melodic bass, raw vocals and a dry, room-like band sound.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [indie-rock, indie, rock, guitar, band]

@@ -2,7 +2,7 @@
 name: nota-scale
 description: How to keep MIDI in key with Scale — root and scale, custom notes, folding direction, range and Learn.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [midi, scale, key, harmony]

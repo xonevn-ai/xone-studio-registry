@@ -2,7 +2,7 @@
 name: loudmax
 description: How to use the free LoudMax limiter in XONE Studio - two faders for clean loudness, with recipes for quick masters, demos, vocals and live safety and limits of use.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [limiter, loudness, mastering, free, plugin]

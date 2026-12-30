@@ -2,7 +2,7 @@
 name: country-pop
 description: How to write country pop in XONE Studio with built-in devices - 90-130 BPM pop-structured songs with acoustic guitar, banjo and steel touches, pop drums and big singalong choruses.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [country-pop, country, pop, nashville, radio]

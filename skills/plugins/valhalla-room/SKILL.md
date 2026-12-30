@@ -2,7 +2,7 @@
 name: valhalla-room
 description: How to use Valhalla Room in XONE Studio - separate early and late reverb with damping, with recipes for drum rooms, vocals, orchestral halls, ambience and depth layers.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [reverb, room, mixing, natural, plugin]

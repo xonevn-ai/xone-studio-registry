@@ -2,7 +2,7 @@
 name: afrobeats
 description: How to write Afrobeats with XONE Studio's built-ins - 95-115 BPM syncopated West African grooves, shakers and log-drum-style percussion, highlife guitar, warm bass and melodic, chant-like vocals.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [afrobeats, afropop, african, dance, amapiano]

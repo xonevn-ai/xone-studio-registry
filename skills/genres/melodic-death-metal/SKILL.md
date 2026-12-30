@@ -2,7 +2,7 @@
 name: melodic-death-metal
 description: How to write melodic death metal in XONE Studio with built-in devices - 140-200 BPM harmonised lead melodies over death metal drums, minor-key riffs, harsh vocals, keyboards and a clear, punchy mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [melodic-death-metal, melodeath, metal, gothenburg, extreme]

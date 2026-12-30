@@ -2,7 +2,7 @@
 name: shoegaze
 description: How to write shoegaze in XONE Studio with built-in devices - 80-130 BPM walls of reverb-drenched, pitch-wobbling distorted guitars, buried dreamy vocals, steady drums and a blurred, loud mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [shoegaze, dream-pop, alternative, noise, guitar]

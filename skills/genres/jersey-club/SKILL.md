@@ -2,7 +2,7 @@
 name: jersey-club
 description: How to make Jersey club with XONE Studio's built-ins - 130-145 BPM bouncy triplet-feel kick patterns, bed-squeak and vocal chop samples, chopped R&B hooks and a high-energy, sample-driven groove.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [jersey-club, club, dance, hip-hop, vocal-chops]

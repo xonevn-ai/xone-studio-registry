@@ -2,7 +2,7 @@
 name: output-portal
 description: How to use Output Portal in XONE Studio - granular processing with macros and an XY pad, with recipes for vocal textures, guitar clouds, rhythmic keys and transitions.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [granular, texture, modulation, sound-design, plugin]

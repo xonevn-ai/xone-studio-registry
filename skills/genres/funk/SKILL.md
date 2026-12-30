@@ -2,7 +2,7 @@
 name: funk
 description: How to write funk in XONE Studio with built-in devices - 95-120 BPM syncopated grooves on "the one", slap and pick bass, chicken-scratch guitar, clavinet, horn stabs and tight 16th-note interplay.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [funk, groove, bass, 70s, soul]

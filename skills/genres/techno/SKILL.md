@@ -2,7 +2,7 @@
 name: techno
 description: How to write techno with XONE Studio's built-ins - 125-140 BPM relentless four-on-the-floor, rumbling kick-bass, hypnotic loops, industrial textures and slow evolution over long DJ-oriented tracks.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [techno, electronic, dance, club, industrial, minimal]

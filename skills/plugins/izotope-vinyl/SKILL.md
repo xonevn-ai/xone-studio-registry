@@ -2,7 +2,7 @@
 name: izotope-vinyl
 description: How to use the free iZotope Vinyl in XONE Studio - record noise, wear, year and spin-down, with recipes for lo-fi beats, intros, sampled feel and stop effects.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [lo-fi, vinyl, noise, free, plugin]

@@ -2,7 +2,7 @@
 name: gain-staging
 description: How to set levels through a XONE Studio project so every device sees a sensible input, tracks leave headroom on the master, and loudness is added only at the end.
 kind: workflow
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [gain-staging, levels, headroom, mixing]

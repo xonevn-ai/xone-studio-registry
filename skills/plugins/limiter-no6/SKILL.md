@@ -2,7 +2,7 @@
 name: limiter-no6
 description: How to use the free Limiter No6 in XONE Studio - five small stages from RMS compressor to true peak, with recipes for masters, drum buses and loud mixes and gain staging.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [limiter, clipper, mastering, free, plugin]

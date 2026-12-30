@@ -2,7 +2,7 @@
 name: dexed
 description: How to use Dexed, the free DX7-style FM synth, in XONE Studio - loading SysEx banks and editing operators, with recipes for electric pianos, basses, bells and pads.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [fm, synth, free, open-source, keys]

@@ -2,7 +2,7 @@
 name: kickstart-2
 description: How to use Nicky Romero Kickstart 2 in XONE Studio - one-knob ducking with curves, band split and audio trigger, with recipes for bass, pads, reverb returns and trap.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [sidechain, ducking, edm, plugin, mixing]

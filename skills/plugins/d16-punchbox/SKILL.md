@@ -2,7 +2,7 @@
 name: d16-punchbox
 description: How to use D16 PunchBOX in XONE Studio - building kicks from click, tops, tonal and sub layers, with recipes for techno, house, hardstyle-type and 808-style kicks.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [kick, drums, techno, plugin, synth]

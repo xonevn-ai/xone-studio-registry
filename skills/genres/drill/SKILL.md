@@ -2,7 +2,7 @@
 name: drill
 description: How to make UK and Brooklyn drill beats in XONE Studio with built-in devices - 140-145 BPM half-time with sliding 808s, syncopated snares, triplet hi-hats, dark minor melodies, strings and choirs.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [drill, uk-drill, hip-hop, trap, 808]

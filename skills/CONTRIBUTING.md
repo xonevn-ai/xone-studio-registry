@@ -7,7 +7,7 @@
    existing skill of the same kind as a starting point — `genres/deep-house` and
    `genres/lo-fi-hip-hop` set the pattern for genres.
 4. **Run the check** with Python 3: `python3 skills/tools/check.py`. Fix every problem it reports.
-5. **Open a pull request.** The `check` workflow must pass and an XONE Studio maintainer
+5. **Open a pull request.** The `validate` workflow must pass and an XONE Studio maintainer
    (CODEOWNERS) must approve before it merges.
 
 ## Rules

@@ -2,7 +2,7 @@
 name: audio-damage-rough-rider-3
 description: How to use the free Audio Damage RoughRider 3 in XONE Studio - extreme pumping compression, with recipes for drum loops, room mics, parallel smash and side-chained pads.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [compressor, pumping, drums, free, plugin]

@@ -2,7 +2,7 @@
 name: gospel
 description: How to write gospel in XONE Studio with built-in devices - choir-led songs from worship ballads to up-tempo shout music, Hammond-style organ, piano passing chords, call and response, key changes.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [gospel, choir, soul, worship, church]

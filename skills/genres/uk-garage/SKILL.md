@@ -2,7 +2,7 @@
 name: uk-garage
 description: How to write UK garage and 2-step in XONE Studio with built-in devices - 130-136 BPM shuffled 2-step drums, skippy hats, chopped and pitched vocals, organ and 7th chord stabs, and warm sub basses.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [uk-garage, 2-step, speed-garage, electronic, dance]

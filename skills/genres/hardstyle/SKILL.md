@@ -2,7 +2,7 @@
 name: hardstyle
 description: How to write hardstyle with XONE Studio's built-ins - 150-160 BPM distorted, pitched kicks that carry the melody, reverse bass, euphoric supersaw leads, long breaks and a climax with a heavy drop.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [hardstyle, hard-dance, electronic, dance, euphoric]

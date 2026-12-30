@@ -2,7 +2,7 @@
 name: idm
 description: How to write IDM in XONE Studio with built-in devices - variable tempo, complex programmed and glitched drums, odd meters and polyrhythms, melancholic melodies, detailed sound design and micro-edits.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [idm, electronic, glitch, experimental, braindance]

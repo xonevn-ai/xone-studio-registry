@@ -2,7 +2,7 @@
 name: emo
 description: How to write emo in XONE Studio with built-in devices - 100-180 BPM twinkly clean guitar arpeggios, odd tunings, dynamic shifts to distorted choruses, busy drums, confessional and screamed vocals.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [emo, midwest-emo, punk, rock, emotional]

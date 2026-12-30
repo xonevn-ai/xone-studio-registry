@@ -2,7 +2,7 @@
 name: blues
 description: How to write blues in XONE Studio with built-in devices - the 12-bar form, shuffle and slow 12/8 feels, dominant 7th chords, blue notes and bends, and call and response between voice and guitar.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [blues, 12-bar, shuffle, guitar, delta]

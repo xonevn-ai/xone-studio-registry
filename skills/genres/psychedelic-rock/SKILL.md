@@ -2,7 +2,7 @@
 name: psychedelic-rock
 description: How to write psychedelic rock in XONE Studio with built-in devices - 70-130 BPM hypnotic grooves, fuzz and phased guitars, modal drones, swirling organ, tape echo and long jams.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [psychedelic-rock, psych, rock, 60s, neo-psychedelia]

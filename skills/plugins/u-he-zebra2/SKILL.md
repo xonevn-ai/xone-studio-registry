@@ -2,7 +2,7 @@
 name: u-he-zebra2
 description: How to use u-he Zebra2 in XONE Studio - its lane grid, XY pads and spectral oscillators, with recipes for film pads, plucked strings, pulses and leads.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synth, modular, cinematic, plugin, pad]

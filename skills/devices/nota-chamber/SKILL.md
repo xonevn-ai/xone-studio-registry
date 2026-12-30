@@ -2,7 +2,7 @@
 name: nota-chamber
 description: How to use Chamber — convolution with built-in or your own impulse responses blended with an algorithmic tail, shimmer and ducking.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [reverb, convolution, impulse-response, shimmer, space]

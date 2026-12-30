@@ -2,7 +2,7 @@
 name: nota-orbit
 description: How to make tremolo, auto-pan and offset-pan movement with Orbit, free or synced to the song.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [modulation, tremolo, autopan, lfo, stereo]

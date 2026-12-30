@@ -2,7 +2,7 @@
 name: nota-beat-repeat
 description: How to make tempo-synced stutters, glitch fills and rolls with Beat Repeat.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [glitch, stutter, rhythm, repeat, fx]

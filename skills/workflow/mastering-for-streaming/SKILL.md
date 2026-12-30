@@ -2,7 +2,7 @@
 name: mastering-for-streaming
 description: How to master a song for streaming in XONE Studio - a short chain with EQ, compression, a true-peak limiter and loudness metering - and the loudness each platform plays at.
 kind: workflow
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [mastering, loudness, lufs, true-peak, streaming]

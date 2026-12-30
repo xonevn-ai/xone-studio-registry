@@ -2,7 +2,7 @@
 name: rock
 description: How to write rock with XONE Studio's built-ins - 100-150 BPM live drums with a backbeat, driven electric guitars through an amp, bass locked to the kick, power chords and riffs, and a band mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [rock, guitar, band, live]

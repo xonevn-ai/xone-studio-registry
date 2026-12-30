@@ -2,7 +2,7 @@
 name: kontakt-8
 description: How to use Native Instruments Kontakt 8 in XONE Studio - loading libraries, MIDI channels and outputs, key switches and memory, with recipes for strings, pianos and layered parts.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [sampler, orchestral, plugin, keys, drums]

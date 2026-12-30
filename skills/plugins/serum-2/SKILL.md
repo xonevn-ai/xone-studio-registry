@@ -2,7 +2,7 @@
 name: serum-2
 description: How to drive Xfer Serum 2 from XONE Studio - its wavetable signal flow, the controls XONE Studio's adapter names, macros, and recipes for basses, leads, plucks and pads.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synth, wavetable, plugin, bass, lead]

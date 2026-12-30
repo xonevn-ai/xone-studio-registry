@@ -2,7 +2,7 @@
 name: pop-punk
 description: How to write pop punk in XONE Studio with built-in devices - 150-200 BPM fast punk beats, palm-muted power chords, catchy melodic choruses, gang vocals, double-tracked guitars and a bright, tight mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [pop-punk, punk, rock, emo, guitar]

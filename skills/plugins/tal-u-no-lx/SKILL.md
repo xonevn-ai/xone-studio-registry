@@ -2,7 +2,7 @@
 name: tal-u-no-lx
 description: How to use TAL-U-NO-LX in XONE Studio - a precise Juno-60 model with chorus and arpeggiator, with recipes for pads, house chords, basses and arpeggios.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synth, analog, juno, plugin, chords]

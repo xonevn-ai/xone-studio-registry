@@ -2,7 +2,7 @@
 name: ssl-native-channel-strip-2
 description: How to use SSL Native Channel Strip 2 in XONE Studio - console EQ, compressor and gate in one, with recipes for drums, vocals, guitars and consistent mixes.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [channel-strip, eq, compressor, mixing, plugin]

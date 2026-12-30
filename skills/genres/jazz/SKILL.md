@@ -2,7 +2,7 @@
 name: jazz
 description: How to write and arrange jazz with XONE Studio's built-ins - swing feel, ride cymbal patterns, walking bass, ii-V-I harmony and extended voicings, head-solos-head form and a natural, dynamic mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [jazz, swing, bebop, acoustic, improvisation]

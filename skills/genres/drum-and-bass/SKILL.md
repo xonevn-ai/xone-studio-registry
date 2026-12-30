@@ -2,7 +2,7 @@
 name: drum-and-bass
 description: How to write drum and bass in XONE Studio with built-in devices - 170-176 BPM two-step breakbeats, chopped Amen-style breaks, deep sub or Reese basses, half-time pads and a 16-bar DJ form.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [drum-and-bass, dnb, jungle, electronic, breakbeat, bass]

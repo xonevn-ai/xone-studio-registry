@@ -2,7 +2,7 @@
 name: soul
 description: How to write soul music in XONE Studio with built-in devices - 70-110 BPM live grooves, gospel-rooted chords, horn sections, Rhodes and organ, melodic bass and passionate, call-and-response vocals.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [soul, motown, gospel, r-and-b, vintage]

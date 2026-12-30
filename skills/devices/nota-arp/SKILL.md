@@ -2,7 +2,7 @@
 name: nota-arp
 description: How to program Arp — order, rate, octaves, swing and the 16-step Groove lanes — for basslines, plucks and evolving patterns.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [midi, arpeggiator, pattern, sequencer]

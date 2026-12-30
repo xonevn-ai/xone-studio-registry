@@ -2,7 +2,7 @@
 name: ezdrummer-3
 description: How to use Toontrack EZdrummer 3 in XONE Studio - presets, Bandmate and the grid editor, with recipes for songwriter demos, pop-rock, funk and soft ballad drums.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [drums, acoustic, songwriting, plugin, pop]

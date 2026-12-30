@@ -2,7 +2,7 @@
 name: latin-pop
 description: How to write Latin pop with XONE Studio's built-ins - 90-120 BPM pop songs with Latin percussion, nylon and acoustic guitars, reggaeton or tropical grooves, Spanish-language hooks and a bright mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [latin-pop, pop, latin, spanish, tropical]

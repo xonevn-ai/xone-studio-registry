@@ -2,7 +2,7 @@
 name: ample-guitar-m-lite
 description: How to use the free Ample Guitar M Lite in XONE Studio - articulation key switches and the strummer, with recipes for folk strums, fingerpicking, pop layers and slides.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [guitar, acoustic, free, plugin, strumming]

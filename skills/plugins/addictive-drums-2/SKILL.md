@@ -2,7 +2,7 @@
 name: addictive-drums-2
 description: How to use XLN Addictive Drums 2 in XONE Studio - kit pieces, built-in processing and grooves, with recipes for tight pop, indie, heavy rock and processed drums.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [drums, acoustic, plugin, pop, rock]

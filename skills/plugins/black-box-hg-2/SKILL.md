@@ -2,7 +2,7 @@
 name: black-box-hg-2
 description: How to use Black Box HG-2 in XONE Studio - pentode, triode and parallel saturation, with recipes for mix bus, masters, drums, vocals and bass density.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [saturation, tube, mix-bus, mastering, plugin]

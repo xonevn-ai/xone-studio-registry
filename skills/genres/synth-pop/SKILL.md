@@ -2,7 +2,7 @@
 name: synth-pop
 description: How to write synth-pop in XONE Studio with built-in devices - 100-130 BPM drum-machine beats, analog and digital poly synths, sequenced basses, catchy synth riffs and cool, emotive vocals.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synth-pop, 80s, new-wave, pop, electronic]

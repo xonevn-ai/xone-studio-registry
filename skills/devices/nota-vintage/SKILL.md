@@ -2,7 +2,7 @@
 name: nota-vintage
 description: How to age a sound with Vintage — vinyl, cassette, reel, VHS, tube or analog character with wow, flutter, noise and wear.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [lofi, saturation, tape, vinyl, character]

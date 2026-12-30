@@ -2,7 +2,7 @@
 name: tritik-krush
 description: How to use the free Tritik Krush in XONE Studio - bit and rate reduction with drive, filter and LFO, with recipes for drums, synths, vocals, chiptune and risers.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [bitcrusher, lo-fi, free, modulation, plugin]

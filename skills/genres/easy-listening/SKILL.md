@@ -2,7 +2,7 @@
 name: easy-listening
 description: How to write easy listening and lounge music with XONE Studio's built-ins - 70-120 BPM smooth orchestral pop, lush strings, soft brass and flute, light jazz and bossa grooves and a gentle, warm mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [easy-listening, lounge, orchestral-pop, exotica, background]

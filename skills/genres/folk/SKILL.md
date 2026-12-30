@@ -2,7 +2,7 @@
 name: folk
 description: How to write folk music in XONE Studio with built-in devices - traditional and contemporary acoustic songs, fingerpicked or strummed guitar, modal melodies and sparse, strophic arrangements.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [folk, acoustic, traditional, singer, fingerpicking]

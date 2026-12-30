@@ -2,7 +2,7 @@
 name: dune-3
 description: How to use Synapse Audio DUNE 3 in XONE Studio - per-voice unison modulation, two layers and strong filters, with recipes for wide leads, basses and moving pads.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synth, wavetable, plugin, lead, pad]

@@ -2,7 +2,7 @@
 name: voxengo-span
 description: How to use the free Voxengo SPAN in XONE Studio - spectrum setup, slope and solo by frequency, with recipes for checking low end, harshness, references and mid/side.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [analyzer, spectrum, metering, free, plugin]

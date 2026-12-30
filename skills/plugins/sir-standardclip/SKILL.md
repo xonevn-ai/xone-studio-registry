@@ -2,7 +2,7 @@
 name: sir-standardclip
 description: How to use SIR StandardCLIP in XONE Studio - soft and hard clipping with a clear scope, with recipes for drum peaks, 808s, masters before a limiter and safe oversampling.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [clipper, loudness, drums, mastering, plugin]

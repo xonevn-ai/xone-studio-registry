@@ -2,7 +2,7 @@
 name: ozone-imager-2
 description: How to use the free iZotope Ozone Imager 2 in XONE Studio - width and stereoize with metering, with recipes for synths, buses, mono sources and mono-safe masters.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [stereo, width, mastering, free, plugin]

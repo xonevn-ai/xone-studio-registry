@@ -2,7 +2,7 @@
 name: izotope-neutron-5
 description: How to use iZotope Neutron 5 in XONE Studio - the Mix Assistant as a starting point and its modules, with recipes for vocals, drums, bass and unmasking.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [channel-strip, assistant, mixing, plugin, multiband]

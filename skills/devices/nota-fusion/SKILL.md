@@ -2,7 +2,7 @@
 name: nota-fusion
 description: How to morph two sounds in real time with Fusion — route an AUX key, pick one of 15 algorithms and move the morph pad.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [morph, sidechain, spectral, sound-design]

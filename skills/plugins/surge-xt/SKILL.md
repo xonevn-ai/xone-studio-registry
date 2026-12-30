@@ -2,7 +2,7 @@
 name: surge-xt
 description: How to use Surge XT, the free open-source hybrid synth, in XONE Studio - installing it from XONE Studio's store, its two-scene signal flow, and recipes for basses, leads, pads and FM.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synth, wavetable, fm, free, open-source]

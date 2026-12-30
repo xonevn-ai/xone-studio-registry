@@ -2,7 +2,7 @@
 name: jazz-rap
 description: How to make jazz rap beats with XONE Studio's built-ins - 85-100 BPM swung drums under jazz samples, upright bass lines, muted trumpet, Rhodes and vibraphone, extended chords and a relaxed flow.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [jazz-rap, hip-hop, jazz, rap, sampling]

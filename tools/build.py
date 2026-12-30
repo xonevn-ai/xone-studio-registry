@@ -66,7 +66,14 @@ def main():
                 "(nota-daw/nota-themes-registry, nota-skill-registry, nota-samples-registry, "
                 "nota-plugins-registry). Every plug-in and sample pack keeps its own licence and "
                 "authors. Source: <a href='https://github.com/xonevn-ai/xone-studio-registry'>"
-                "xonevn-ai/xone-studio-registry</a>.</p>\n")
+                "xonevn-ai/xone-studio-registry</a>.</p>"
+                "<p>The skills come from <a href='https://github.com/nota-daw/nota-skill-registry/tree/"
+                "be2268e88b9aad161d9db9cb275d70758df77ae8'>nota-daw/nota-skill-registry</a> (commit be2268e8), "
+                "© Nota DAW Team and contributors, licensed "
+                "<a href='https://creativecommons.org/licenses/by/4.0/'>CC BY 4.0</a>. "
+                "<b>Modified by XONE:</b> renamed for XONE Studio (texts call the app XONE Studio and "
+                "built-in devices by their own word), a few descriptions shortened, versions raised. "
+                "Each skill archive carries a NOTICE.txt with its author, source, changes and licence.</p>\n")
     open(os.path.join(out, ".nojekyll"), "w").close()
     print("built:", ", ".join(f"{k} {n}" for k, n in counts.items()))
     return 0

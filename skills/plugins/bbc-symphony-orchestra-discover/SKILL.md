@@ -2,7 +2,7 @@
 name: bbc-symphony-orchestra-discover
 description: How to use Spitfire's BBC Symphony Orchestra Discover in XONE Studio - sections, articulations and dynamics, with recipes for film cues, string beds, brass hits and mock-ups.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [orchestral, strings, cinematic, free, plugin]

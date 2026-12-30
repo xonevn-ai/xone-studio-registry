@@ -2,7 +2,7 @@
 name: progressive-rock
 description: How to write progressive rock in XONE Studio with built-in devices - odd meters and tempo changes, long multi-part suites, virtuosic synths and guitars, Mellotron-style strings and themes.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [progressive-rock, prog, rock, 70s, odd-meter]

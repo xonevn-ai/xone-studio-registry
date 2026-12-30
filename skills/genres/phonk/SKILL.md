@@ -2,7 +2,7 @@
 name: phonk
 description: How to make phonk with XONE Studio's built-ins - 130-160 BPM drift phonk cowbell melodies, distorted 808s, Memphis rap vocal samples, lo-fi tape texture and heavy saturation, or slower Memphis phonk.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [phonk, drift-phonk, memphis, hip-hop, cowbell]

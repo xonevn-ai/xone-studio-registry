@@ -2,7 +2,7 @@
 name: klanghelm-mjuc-jr
 description: How to use the free Klanghelm MJUC jr. in XONE Studio - variable-mu tube compression with two knobs, with recipes for vocals, bass, keys, buses and slow levelling.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [compressor, tube, free, vocal, plugin]

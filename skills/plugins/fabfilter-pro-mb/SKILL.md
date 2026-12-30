@@ -2,7 +2,7 @@
 name: fabfilter-pro-mb
 description: How to use FabFilter Pro-MB in XONE Studio - free-floating bands that compress or expand, with recipes for low-end control, de-essing, transient life and mastering.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [multiband, compressor, expander, mastering, plugin]

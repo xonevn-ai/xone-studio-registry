@@ -2,7 +2,7 @@
 name: nota-crush
 description: How to use Crush for bit and sample-rate reduction, aliasing, foldback and lo-fi grit.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [lofi, bitcrusher, distortion, digital]

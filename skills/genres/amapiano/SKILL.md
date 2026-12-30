@@ -2,7 +2,7 @@
 name: amapiano
 description: How to write amapiano in XONE Studio with built-in devices - 110-115 BPM South African house with gliding log-drum basslines, shakers, jazzy piano chords, soft pads and airy vocals.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [amapiano, south-african, house, log-drum, african]

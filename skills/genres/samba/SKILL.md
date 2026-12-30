@@ -2,7 +2,7 @@
 name: samba
 description: How to write samba with XONE Studio's built-ins - 2/4 Brazilian grooves from 90 to 140 BPM, surdo, tamborim, pandeiro and agogô layers, cavaquinho and 7-string guitar, and call-and-response singing.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [samba, brazilian, carnival, percussion, pagode]

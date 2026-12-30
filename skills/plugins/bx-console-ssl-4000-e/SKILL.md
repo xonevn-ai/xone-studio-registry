@@ -2,7 +2,7 @@
 name: bx-console-ssl-4000-e
 description: How to use bx_console SSL 4000 E in XONE Studio - a modelled 1980s console channel with channel variation, with recipes for punchy drums, rock vocals, bass and guitars.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [channel-strip, analog, mixing, plugin, drums]

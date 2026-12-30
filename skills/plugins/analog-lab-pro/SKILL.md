@@ -2,7 +2,7 @@
 name: analog-lab-pro
 description: How to use Arturia Analog Lab Pro in XONE Studio - browsing by sound type, macro controls and multis, with recipes for vintage keys, brass, pads and basses.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [keys, presets, vintage, plugin, synth]

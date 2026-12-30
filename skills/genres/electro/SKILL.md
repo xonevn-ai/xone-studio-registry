@@ -2,7 +2,7 @@
 name: electro
 description: How to write electro in XONE Studio with built-in devices - 110-135 BPM syncopated drum-machine funk, robotic basslines, vocoder vocals, sci-fi synth stabs and a dry, punchy machine sound.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [electro, electro-funk, electronic, drum-machine, breakbeat]

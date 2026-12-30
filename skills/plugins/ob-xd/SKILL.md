@@ -2,7 +2,7 @@
 name: ob-xd
 description: How to use discoDSP OB-Xd in XONE Studio - an Oberheim-style poly with voice variation, with recipes for brass, pads, sync leads and synth-pop chords.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synth, analog, free, plugin, brass]

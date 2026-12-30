@@ -2,7 +2,7 @@
 name: spire
 description: How to use Reveal Sound Spire in XONE Studio - oscillator modes, dual filters and the built-in shaper, with recipes for EDM leads, psytrance basses and plucks.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synth, edm, plugin, lead, bass]

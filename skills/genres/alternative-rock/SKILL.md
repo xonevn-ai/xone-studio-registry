@@ -2,7 +2,7 @@
 name: alternative-rock
 description: How to write alternative rock in XONE Studio with built-in devices - 90-150 BPM quiet-loud dynamics, clean arpeggiated verses and distorted choruses, alternate harmony, heavy bass and emotive vocals.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [alternative-rock, alt-rock, rock, guitar, 90s]

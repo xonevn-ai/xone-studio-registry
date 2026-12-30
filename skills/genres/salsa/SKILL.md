@@ -2,7 +2,7 @@
 name: salsa
 description: How to write salsa with XONE Studio's built-ins - 160-220 BPM clave-based grooves, conga tumbao, timbales and cowbell, anticipated tumbao bass, piano montuno, brass mambos and coro-pregón vocals.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [salsa, latin, clave, afro-cuban, dance]

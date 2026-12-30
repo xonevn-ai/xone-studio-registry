@@ -2,7 +2,7 @@
 name: graillon-3
 description: How to use Auburn Sounds Graillon 3 in XONE Studio - free live pitch correction and shifting, with recipes for hard tune, octave doubles, robotic voices and light tuning.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [pitch-correction, vocal, voice-changer, free, plugin]

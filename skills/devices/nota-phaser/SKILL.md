@@ -2,7 +2,7 @@
 name: nota-phaser
 description: How to get classic and modern phasing from Phaser — stages, sweep range, feedback and sync — and what to listen for.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [modulation, phaser, lfo]

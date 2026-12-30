@@ -2,7 +2,7 @@
 name: nu-metal
 description: How to write nu metal with XONE Studio's built-ins - 90-120 BPM hip-hop grooves under down-tuned syncopated riffs, rap verses and screamed choruses, DJ scratches, samples and a scooped heavy mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [nu-metal, metal, rap-metal, 2000s, alternative-metal]

@@ -2,7 +2,7 @@
 name: fabfilter-pro-c-2
 description: How to use FabFilter Pro-C 2 in XONE Studio - eight styles, side-chain EQ and range, with recipes for vocals, drum punch, bus glue, ducking and mastering.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [compressor, sidechain, mixing, plugin, mastering]

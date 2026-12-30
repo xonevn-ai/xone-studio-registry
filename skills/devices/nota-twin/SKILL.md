@@ -2,7 +2,7 @@
 name: nota-twin
 description: How to read and shape Twin — a 12-voice analog poly with an A and B side to every control, Morph between them, and two parts.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [instrument, synth, analog, morph, poly]

@@ -2,7 +2,7 @@
 name: classic-rock
 description: How to write 1960s-70s classic rock with XONE Studio's built-ins - 100-140 BPM live band grooves, crunchy amp guitars and riffs, Hammond-style organ, melodic bass, guitar solos and a warm analog mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [classic-rock, rock, 70s, guitar, band]

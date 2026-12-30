@@ -2,7 +2,7 @@
 name: nota-lens
 description: How to read a track with Lens — spectrum, third-octave bands, oscilloscope, peaks and cursors — to make mix decisions with numbers.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [analyzer, spectrum, metering, oscilloscope]

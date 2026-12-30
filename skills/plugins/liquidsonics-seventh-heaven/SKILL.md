@@ -2,7 +2,7 @@
 name: liquidsonics-seventh-heaven
 description: How to use LiquidSonics Seventh Heaven in XONE Studio - M7-style spaces with modulated tails, with recipes for vocals, strings, drums, piano and low reflections.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [reverb, hall, vocal, cinematic, plugin]

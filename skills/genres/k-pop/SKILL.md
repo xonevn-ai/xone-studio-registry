@@ -2,7 +2,7 @@
 name: k-pop
 description: How to write K-pop in XONE Studio with built-in devices - 90-130 BPM genre-switching songs, rap verses, a chant-like hook, a dance break, dense layered production and a loud, bright master.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [k-pop, pop, dance, idol, korean-pop]

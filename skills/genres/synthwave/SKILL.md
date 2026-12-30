@@ -2,7 +2,7 @@
 name: synthwave
 description: How to write synthwave and retrowave in XONE Studio with built-in devices - 80-118 BPM 1980s-style gated drums, analog poly synths, arpeggiated basses, big chorused pads and neon-bright leads.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synthwave, retrowave, outrun, 80s, electronic]

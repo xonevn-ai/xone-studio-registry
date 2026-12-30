@@ -2,7 +2,7 @@
 name: bachata
 description: How to write bachata in XONE Studio with built-in devices - 120-140 BPM Dominican guitar-led songs, chorused requinto arpeggios, bongo and güira rhythms, syncopated bass and romantic vocals.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [bachata, latin, dominican, guitar, romantic]

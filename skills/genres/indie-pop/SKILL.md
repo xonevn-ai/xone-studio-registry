@@ -2,7 +2,7 @@
 name: indie-pop
 description: How to write indie pop in XONE Studio with built-in devices - 90-130 BPM jangly guitars, warm analog synths, live-feel drums, melodic bass, intimate vocals and a lo-fi-to-polished DIY sound.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [indie-pop, indie, pop, guitar, bedroom-pop]

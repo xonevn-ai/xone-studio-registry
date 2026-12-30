@@ -2,7 +2,7 @@
 name: pg-8x
 description: How to use ML-VST PG-8X in XONE Studio - a free JX-8P-style poly that reads original SysEx patches, with recipes for strings, brass, glassy pads and synth-pop keys.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synth, analog, free, plugin, pad]

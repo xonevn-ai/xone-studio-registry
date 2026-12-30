@@ -2,7 +2,7 @@
 name: reggae
 description: How to write reggae with XONE Studio's built-ins - 60-90 BPM one-drop grooves, off-beat guitar skank and organ bubble, deep melodic bass, dub-style delays and spring reverb, and conscious vocals.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [reggae, roots, dub, jamaican, one-drop]

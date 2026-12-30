@@ -2,7 +2,7 @@
 name: folk-rock
 description: How to write folk rock in XONE Studio with built-in devices - 90-130 BPM strummed acoustic guitars with a rock rhythm section, jangly 12-string-style electric, harmony vocals and storytelling lyrics.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [folk-rock, folk, rock, acoustic, americana]

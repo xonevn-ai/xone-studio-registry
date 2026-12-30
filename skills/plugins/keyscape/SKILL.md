@@ -2,7 +2,7 @@
 name: keyscape
 description: How to use Spectrasonics Keyscape in XONE Studio - deeply sampled keyboards with per-instrument controls, with recipes for soul keys, pop piano, clav funk and toy textures.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [piano, electric-piano, keys, plugin, sampled]

@@ -2,7 +2,7 @@
 name: progressive-house
 description: How to write progressive house in XONE Studio with built-in devices - 122-128 BPM, long evolving builds, layered arpeggios and pads, emotional minor progressions and slow filter journeys.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [house, progressive-house, electronic, dance, melodic]

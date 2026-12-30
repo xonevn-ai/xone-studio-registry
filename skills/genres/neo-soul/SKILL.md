@@ -2,7 +2,7 @@
 name: neo-soul
 description: How to write neo-soul with XONE Studio's built-ins - 70-95 BPM laid-back, behind-the-beat grooves, lush jazz chords on Rhodes, melodic bass, live drums with ghost notes and warm, organic vocals.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [neo-soul, soul, r-and-b, jazz, groove]

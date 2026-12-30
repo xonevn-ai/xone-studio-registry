@@ -2,7 +2,7 @@
 name: korg-m1
 description: How to use the KORG M1 software in XONE Studio - the house piano and organ, combinations and effects, with recipes for 90s house, new age pads and pop layers.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [keys, rompler, house, plugin, piano]

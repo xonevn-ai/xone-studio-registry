@@ -2,7 +2,7 @@
 name: breakbeat
 description: How to write breakbeat and big beat in XONE Studio with built-in devices - 125-140 BPM chopped funk breaks, syncopated kicks, acid and distorted basses, stabs, samples and filter-driven energy.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [breakbeat, big-beat, breaks, electronic, dance]

@@ -2,7 +2,7 @@
 name: izotope-trash
 description: How to use iZotope Trash in XONE Studio - blending distortion types and convolved spaces, with recipes for growls, drums, vocals, guitars and sound design.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [distortion, multiband, convolution, sound-design, plugin]

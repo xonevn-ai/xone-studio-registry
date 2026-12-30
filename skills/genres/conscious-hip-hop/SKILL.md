@@ -2,7 +2,7 @@
 name: conscious-hip-hop
 description: How to make conscious hip-hop beats in XONE Studio with built-in devices - 80-100 BPM soulful, warm production with live instruments and samples, space for dense lyrics, gospel and jazz colours.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [conscious-hip-hop, hip-hop, rap, lyrical, soul]

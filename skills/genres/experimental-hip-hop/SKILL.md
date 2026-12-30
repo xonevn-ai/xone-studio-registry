@@ -2,7 +2,7 @@
 name: experimental-hip-hop
 description: How to make experimental hip-hop in XONE Studio with built-in devices - unconventional drums, noise and distortion, off-grid timing, abstract samples, abrupt changes and loud or lo-fi textures.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [experimental-hip-hop, hip-hop, abstract, noise, avant-garde]

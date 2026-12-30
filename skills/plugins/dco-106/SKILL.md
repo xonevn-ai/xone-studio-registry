@@ -2,7 +2,7 @@
 name: dco-106
 description: How to use Cherry Audio DCO-106 in XONE Studio - Juno-style chorus sounds with unison and chord memory, with recipes for pads, basses, plucks and synthwave chords.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synth, analog, juno, plugin, pad]

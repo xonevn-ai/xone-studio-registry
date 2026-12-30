@@ -2,7 +2,7 @@
 name: nota-compressor
 description: How to set Compressor for control, punch, glue or sidechain ducking, and how to read its gain reduction.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [dynamics, compressor, sidechain, mixing]

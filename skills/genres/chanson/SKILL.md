@@ -2,7 +2,7 @@
 name: chanson
 description: How to write chanson and French pop in XONE Studio with built-in devices - lyric-first songs, accordion and piano, waltz and swing feels, nylon guitar, strings and intimate vocals.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [chanson, french-pop, french, accordion, singer-songwriter]

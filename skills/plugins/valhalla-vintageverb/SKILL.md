@@ -2,7 +2,7 @@
 name: valhalla-vintageverb
 description: How to use Valhalla VintageVerb in XONE Studio - many algorithms and three colour eras, with recipes for vocals, 80s snare, synth pads, dark halls and tidy sends.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [reverb, vintage, vocal, plugin, 80s]

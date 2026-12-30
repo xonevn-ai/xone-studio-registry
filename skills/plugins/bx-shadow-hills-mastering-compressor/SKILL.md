@@ -2,7 +2,7 @@
 name: bx-shadow-hills-mastering-compressor
 description: How to use the Shadow Hills Mastering Compressor in XONE Studio - optical then VCA stages and transformer tones, with recipes for masters, mix bus, drums and vocals.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [compressor, mastering, opto, vca, plugin]

@@ -2,7 +2,7 @@
 name: cytomic-the-glue
 description: How to use Cytomic The Glue in XONE Studio - a circuit-modelled console bus compressor with range and clipper, with recipes for mix glue, drums, parallel smash and ducking.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [compressor, bus, glue, mixing, plugin]

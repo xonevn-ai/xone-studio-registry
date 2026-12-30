@@ -2,7 +2,7 @@
 name: sonible-smart-eq-4
 description: How to use sonible smart:EQ 4 in XONE Studio - learned spectral balance and grouped tracks, with recipes for vocals, instrument hierarchy, buses and careful amounts.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [eq, automatic, mixing, plugin, unmasking]

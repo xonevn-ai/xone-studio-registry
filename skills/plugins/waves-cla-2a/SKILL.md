@@ -2,7 +2,7 @@
 name: waves-cla-2a
 description: How to use Waves CLA-2A in XONE Studio - slow optical levelling with two knobs, with recipes for vocals, bass, acoustic guitar, pads and serial compression.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [compressor, opto, vocal, bass, plugin]

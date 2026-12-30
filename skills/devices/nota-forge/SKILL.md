@@ -2,7 +2,7 @@
 name: nota-forge
 description: How to build saturation and distortion with Forge — three stages, serial, parallel, mid/side or multiband routing, and modulation.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [distortion, saturation, multiband, harmonics]

@@ -2,7 +2,7 @@
 name: waves-renaissance-compressor
 description: How to use Waves Renaissance Compressor in XONE Studio - an easy compressor with opto and electro modes, with recipes for vocals, bass, drums, buses and gentle expansion.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [compressor, vocal, mixing, plugin, bass]

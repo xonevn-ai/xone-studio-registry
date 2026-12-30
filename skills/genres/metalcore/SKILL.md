@@ -2,7 +2,7 @@
 name: metalcore
 description: How to write metalcore with XONE Studio's built-ins - 120-200 BPM chugging riffs and breakdowns, melodic death metal leads, screamed verses and clean sung choruses, tight edited drums and a loud mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [metalcore, metal, hardcore, breakdown, modern-metal]

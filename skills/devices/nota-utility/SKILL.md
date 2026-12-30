@@ -2,7 +2,7 @@
 name: nota-utility
 description: How to use Utility for gain staging, stereo width, mono bass, phase, level matching and loudness metering.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [utility, gain, stereo, metering, loudness]

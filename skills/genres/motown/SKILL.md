@@ -2,7 +2,7 @@
 name: motown
 description: How to write Motown-style soul in XONE Studio with built-in devices - 110-135 BPM backbeat with tambourine, melodic bass, vibes, strings and horns, call-and-response vocals and bright hooks.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [motown, soul, 60s, pop, detroit]

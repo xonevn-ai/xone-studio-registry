@@ -2,7 +2,7 @@
 name: film-score
 description: How to write a soundtrack or film score in XONE Studio with built-in devices - themes and leitmotifs, scoring to picture and hit points, orchestral and hybrid palettes and broadcast loudness.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [film-score, soundtrack, orchestral, cinematic, hybrid]

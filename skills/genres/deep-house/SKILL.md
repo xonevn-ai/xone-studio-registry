@@ -2,7 +2,7 @@
 name: deep-house
 description: How to write deep house in XONE Studio with built-in devices - 120-124 BPM four-on-the-floor, swung hats, minor 7th and 9th chord stabs, warm Rhodes, a round sub bass and a long DJ-friendly form.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [house, deep-house, electronic, dance, four-on-the-floor]

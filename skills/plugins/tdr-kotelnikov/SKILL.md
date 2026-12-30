@@ -2,7 +2,7 @@
 name: tdr-kotelnikov
 description: How to use the free TDR Kotelnikov in XONE Studio - transparent wideband compression for masters and buses, with recipes for mastering, mix bus, vocals and classical dynamics.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [compressor, mastering, free, transparent, plugin]

@@ -2,7 +2,7 @@
 name: trackspacer
 description: How to use Wavesfactory Trackspacer in XONE Studio - spectral ducking from a side-chain, with recipes for vocal over music, kick and bass, dialogue and reverb control.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [sidechain, ducking, mixing, plugin, eq]

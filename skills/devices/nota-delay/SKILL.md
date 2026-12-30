@@ -2,7 +2,7 @@
 name: nota-delay
 description: How to use Delay for synced echoes, ping-pong, slapback and tape-style feedback, and how to keep repeats out of the way.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [delay, echo, tape, pingpong, space]

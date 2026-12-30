@@ -2,7 +2,7 @@
 name: maag-eq4
 description: How to use Maag EQ4 in XONE Studio - six fixed musical bands and the Air Band, with recipes for airy vocals, warm keys, guitars and gentle bus sweetening.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [eq, air, vocal, analog, plugin]

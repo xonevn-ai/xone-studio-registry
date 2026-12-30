@@ -2,7 +2,7 @@
 name: izotope-rx-11
 description: How to use iZotope RX 11 in XONE Studio - which module fixes which problem, live or in the editor, with recipes for vocal clean-up, hum, clicks, room and sample repair.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [restoration, noise, vocal, editing, plugin]

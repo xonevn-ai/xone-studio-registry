@@ -2,7 +2,7 @@
 name: hard-rock
 description: How to write hard rock in XONE Studio with built-in devices - 100-150 BPM heavy backbeats, high-gain power-chord riffs, driving bass, big gang choruses, shredding solos and a loud, punchy mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [hard-rock, rock, heavy, guitar, arena]

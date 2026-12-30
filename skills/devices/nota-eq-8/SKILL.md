@@ -2,7 +2,7 @@
 name: nota-eq-8
 description: How to shape tone with EQ-8 — cuts, shelves and bells per band, mid/side and linear phase — and how to check the result.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [eq, mixing, mastering, tone]

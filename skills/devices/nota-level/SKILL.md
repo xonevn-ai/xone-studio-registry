@@ -2,7 +2,7 @@
 name: nota-level
 description: How to ride a track or bus to a loudness target with Level, follow a reference track, and match levels once.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [loudness, lufs, leveler, gain, podcast]

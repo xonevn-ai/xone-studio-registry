@@ -2,7 +2,7 @@
 name: ska
 description: How to write ska in XONE Studio with built-in devices - 110-180 BPM off-beat guitar and piano upstrokes, walking bass, unison horn riffs and driving drums, from Jamaican ska to 2-tone and ska punk.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [ska, 2-tone, ska-punk, jamaican, horns]

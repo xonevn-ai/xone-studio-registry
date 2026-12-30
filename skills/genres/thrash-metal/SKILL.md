@@ -2,7 +2,7 @@
 name: thrash-metal
 description: How to write thrash metal in XONE Studio with built-in devices - 160-250 BPM fast palm-muted tremolo riffs, skank and double-kick beats, tight high-gain guitars, shouted vocals and shredding solos.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [thrash-metal, metal, speed, guitar, 80s]

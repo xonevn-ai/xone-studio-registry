@@ -2,7 +2,7 @@
 name: alt-r-and-b
 description: How to write alternative R&B with XONE Studio's built-ins - 60-100 BPM moody, spacious beats, warped synths and pitched vocals, sparse 808s, ambient textures and intimate, layered vocal production.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [alt-r-and-b, r-and-b, alternative, moody, electronic]

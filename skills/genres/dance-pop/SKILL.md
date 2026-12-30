@@ -2,7 +2,7 @@
 name: dance-pop
 description: How to write dance-pop in XONE Studio with built-in devices - 115-128 BPM four-on-the-floor pop songs, club-ready drums, pumping synths, a big vocal chorus and a post-chorus drop or synth hook.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [dance-pop, pop, dance, electronic, club]

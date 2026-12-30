@@ -2,7 +2,7 @@
 name: u-he-diva
 description: How to use u-he Diva in XONE Studio - picking oscillator and filter models, keeping its CPU use in check, and recipes for analog basses, brass, pads and leads.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synth, analog, plugin, bass, pad]

@@ -2,7 +2,7 @@
 name: fabfilter-saturn-2
 description: How to use FabFilter Saturn 2 in XONE Studio - multiband saturation with modulation, with recipes for bass, drums, masters, synth movement and rhythmic distortion.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [saturation, multiband, distortion, modulation, plugin]

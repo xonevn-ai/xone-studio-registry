@@ -2,7 +2,7 @@
 name: dancehall
 description: How to write dancehall in XONE Studio with built-in devices - 90-110 BPM Jamaican riddims, syncopated digital drums, deep basslines, sparse synth stabs and deejay vocals over a repeating riddim.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [dancehall, jamaican, reggae, riddim, caribbean]

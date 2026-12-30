@@ -2,7 +2,7 @@
 name: waves-j37-tape
 description: How to use Waves Abbey Road J37 in XONE Studio - tape formula, speed, bias and delay, with recipes for vocals, drums, mix bus, slapback and wobble.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [tape, saturation, analog, delay, plugin]

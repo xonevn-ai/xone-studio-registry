@@ -2,7 +2,7 @@
 name: dubstep
 description: How to write dubstep in XONE Studio with built-in devices - 140 BPM half-time drums, wobble and growl basses, deep subs, sparse intros and heavy drops, from UK deep dubstep to brostep.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [dubstep, bass-music, electronic, half-time, wobble]

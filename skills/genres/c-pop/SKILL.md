@@ -2,7 +2,7 @@
 name: c-pop
 description: How to write C-pop and Mandopop in XONE Studio with built-in devices - 70-120 BPM emotional ballads and R&B-pop, lush piano and strings, pentatonic melodies and Chinese instrument colours.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [c-pop, mandopop, chinese, ballad, pop]

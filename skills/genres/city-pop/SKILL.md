@@ -2,7 +2,7 @@
 name: city-pop
 description: How to write city pop in XONE Studio with built-in devices - 100-125 BPM 1980s Japanese urban pop, funky slap bass, Rhodes and DX-style electric piano, jazzy major 7th chords, brass and a glossy mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [city-pop, japanese, 80s, funk, aor]

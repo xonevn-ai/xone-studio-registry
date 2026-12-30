@@ -2,7 +2,7 @@
 name: electro-swing
 description: How to write electro swing with XONE Studio's built-ins - 115-130 BPM swung house beats under 1920s-40s jazz, brass and clarinet riffs, walking or slap bass, chopped vintage vocals and crackle.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [electro-swing, swing, jazz, house, electronic]

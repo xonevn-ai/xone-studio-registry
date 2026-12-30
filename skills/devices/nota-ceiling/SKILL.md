@@ -2,7 +2,7 @@
 name: nota-ceiling
 description: How to limit and finish a master with Ceiling — ceiling, true peak, release and loudness targets — and read its meters.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [limiter, mastering, loudness, lufs, true-peak]

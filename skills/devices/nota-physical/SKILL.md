@@ -2,7 +2,7 @@
 name: nota-physical
 description: How to design mallet, bell, metal and drum sounds with Physical — strikes, two resonator banks and their partials.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [instrument, physical-modelling, percussion, mallet]

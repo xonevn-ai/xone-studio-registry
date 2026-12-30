@@ -2,7 +2,7 @@
 name: baby-audio-comeback-kid
 description: How to use Baby Audio Comeback Kid in XONE Studio - an analog-flavoured delay with built-in ducking and flavours, with recipes for vocals, guitars, synths and throws.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [delay, analog, ducking, vocal, plugin]

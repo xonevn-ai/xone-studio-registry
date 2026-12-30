@@ -2,7 +2,7 @@
 name: country
 description: How to write country with XONE Studio's built-ins - 70-130 BPM train beats and two-step grooves, acoustic and twangy electric guitars, steel and fiddle lines, walking bass and storytelling vocals.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [country, americana, nashville, acoustic, guitar]

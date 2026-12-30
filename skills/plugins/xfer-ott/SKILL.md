@@ -2,7 +2,7 @@
 name: xfer-ott
 description: How to use Xfer OTT in XONE Studio - heavy three-band upward and downward compression, with recipes for supersaws, growls, drums, plucks and parallel use at safe depths.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [multiband, compressor, edm, free, plugin]

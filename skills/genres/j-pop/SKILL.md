@@ -2,7 +2,7 @@
 name: j-pop
 description: How to write J-pop in XONE Studio with built-in devices - 100-180 BPM dense, bright arrangements, fast chord and key changes, the royal road progression and soaring melodic choruses.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [j-pop, japanese, pop, anime, idol]

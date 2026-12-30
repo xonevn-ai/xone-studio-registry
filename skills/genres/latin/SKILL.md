@@ -2,7 +2,7 @@
 name: latin
 description: How to write Latin pop and tropical music in XONE Studio with built-in devices - clave-based rhythms, salsa, cumbia and bachata grooves, tumbao bass, montuno piano, brass and hand percussion.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [latin, salsa, cumbia, bachata, tropical, latin-pop]

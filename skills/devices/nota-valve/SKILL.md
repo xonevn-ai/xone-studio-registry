@@ -2,7 +2,7 @@
 name: nota-valve
 description: How to get clean, crunch, lead or bass amp tones from Valve, including cabinet and mic, and how to read its distortion.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [distortion, amp, guitar, bass, saturation]

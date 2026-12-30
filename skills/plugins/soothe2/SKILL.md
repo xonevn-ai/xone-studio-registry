@@ -2,7 +2,7 @@
 name: soothe2
 description: How to use oeksound soothe2 in XONE Studio - automatic resonance suppression, with recipes for harsh vocals, cymbals, guitars and side-chained space, and how not to overuse it.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [resonance, de-harsh, vocal, mixing, plugin]

@@ -2,7 +2,7 @@
 name: softube-saturation-knob
 description: How to use the free Softube Saturation Knob in XONE Studio - one knob and three modes, with recipes for bass, vocals, drums, synths and parallel use.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [saturation, free, simple, mixing, plugin]

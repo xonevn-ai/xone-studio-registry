@@ -2,7 +2,7 @@
 name: reggaeton
 description: How to write reggaeton with XONE Studio's built-ins - 88-100 BPM dembow rhythm, deep 808 and sub bass, minor-key synth and guitar loops, Spanish vocal flows with autotune and a loud, punchy mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [reggaeton, latin, dembow, urbano, perreo]

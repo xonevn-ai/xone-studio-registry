@@ -2,7 +2,7 @@
 name: steven-slate-drums-5
 description: How to use Steven Slate Drums 5.5 (paid or the free edition) in XONE Studio - hard-hitting mixed kits, with recipes for rock, metal, pop and hybrid drums and free-kit limits.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [drums, acoustic, rock, metal, plugin]

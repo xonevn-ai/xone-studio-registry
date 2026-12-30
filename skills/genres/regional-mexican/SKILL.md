@@ -2,7 +2,7 @@
 name: regional-mexican
 description: How to write regional Mexican music in XONE Studio with built-in devices - corridos tumbados, norteño, banda and mariachi grooves, requinto and bajo sexto guitars, tuba basslines, accordion and brass.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [regional-mexican, corridos, norteno, banda, mariachi]

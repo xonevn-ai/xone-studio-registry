@@ -2,7 +2,7 @@
 name: edm
 description: How to write mainstream EDM (big room and festival progressive) with XONE Studio's built-ins - 124-130 BPM build-ups, drops with huge leads, supersaws, risers, sidechain and loud festival masters.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [edm, electronic, big-room, festival, dance]

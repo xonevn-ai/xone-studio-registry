@@ -2,7 +2,7 @@
 name: synth1
 description: How to use the free Synth1 in XONE Studio - two oscillators, sync and FM, unison and a huge preset culture, with recipes for trance leads, basses, plucks and pads.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synth, analog, free, plugin, lead]

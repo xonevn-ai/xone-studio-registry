@@ -2,7 +2,7 @@
 name: fabfilter-pro-q-4
 description: How to use FabFilter Pro-Q 4 in XONE Studio - dynamic and spectral bands, mid/side and phase modes, with recipes for vocals, bass, drum bus and mastering EQ.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [eq, dynamic-eq, mixing, mastering, plugin]

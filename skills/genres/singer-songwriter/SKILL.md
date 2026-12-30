@@ -2,7 +2,7 @@
 name: singer-songwriter
 description: How to record acoustic and singer-songwriter music in XONE Studio with built-in devices - one voice and guitar or piano, lyric-first songs, natural tone, sparse added parts and a warm, dynamic mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [singer-songwriter, acoustic, folk-pop, intimate, lyrics]

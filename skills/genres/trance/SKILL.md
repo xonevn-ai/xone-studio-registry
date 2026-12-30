@@ -2,7 +2,7 @@
 name: trance
 description: How to write trance in XONE Studio with built-in devices - 132-140 BPM, rolling off-beat bass, supersaw chords and leads, gated pads, long breakdowns and euphoric builds.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [trance, electronic, dance, uplifting, melodic]

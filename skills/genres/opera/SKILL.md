@@ -2,7 +2,7 @@
 name: opera
 description: How to compose opera and art song in XONE Studio with built-in devices - recitative and aria, an orchestra that follows the singer, vocal ranges, text setting and a natural hall sound.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [opera, aria, classical, vocal, art-song]

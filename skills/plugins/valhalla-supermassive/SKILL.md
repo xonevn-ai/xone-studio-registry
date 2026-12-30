@@ -2,7 +2,7 @@
 name: valhalla-supermassive
 description: How to use the free Valhalla Supermassive in XONE Studio - warped delay networks for huge spaces, with recipes for ambient swells, vocal throws, synced echoes and drones.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [reverb, delay, ambient, free, plugin]

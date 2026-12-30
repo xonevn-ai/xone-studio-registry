@@ -2,7 +2,7 @@
 name: massive
 description: How to use the original Native Instruments Massive in XONE Studio - wave scanning, Performer and Stepper, macros and feedback, with recipes for wobbles, Reese basses, leads and pads.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synth, wavetable, dubstep, plugin, bass]

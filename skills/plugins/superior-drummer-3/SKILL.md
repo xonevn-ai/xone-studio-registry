@@ -2,7 +2,7 @@
 name: superior-drummer-3
 description: How to use Toontrack Superior Drummer 3 in XONE Studio - kits, microphones, bleed and outputs, with recipes for rock, metal, jazz and pop drums and for replacing recorded drums.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [drums, acoustic, rock, metal, plugin]

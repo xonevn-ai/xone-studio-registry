@@ -2,7 +2,7 @@
 name: xln-xo
 description: How to use XLN XO in XONE Studio - exploring one-shots by similarity, building kits and beats, with recipes for hip-hop, house and trap kits and for exporting to XONE Studio.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [drums, sample-browser, beat, plugin, hip-hop]

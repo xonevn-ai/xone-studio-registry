@@ -2,7 +2,7 @@
 name: tech-house
 description: How to write tech house in XONE Studio with built-in devices - 124-128 BPM rolling four-on-the-floor, tight percussion grooves, a punchy rolling bassline, sparse stabs and vocal chops.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [house, tech-house, techno, electronic, dance, club]

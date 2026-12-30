@@ -2,7 +2,7 @@
 name: serato-sample
 description: How to use Serato Sample in XONE Studio - finding chops, key and tempo matching and stem separation, with recipes for boom-bap chops, vocal flips and drum loops.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [sampler, hip-hop, chop, plugin, stems]

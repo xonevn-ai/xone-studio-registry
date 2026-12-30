@@ -2,7 +2,7 @@
 name: gullfoss
 description: How to use Soundtheory Gullfoss in XONE Studio - an automatic EQ that reveals and tames, with recipes for masters, buses, dull recordings and spoken voice, and safe amounts.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [eq, automatic, mastering, mixing, plugin]

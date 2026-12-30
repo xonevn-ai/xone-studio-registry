@@ -2,7 +2,7 @@
 name: nota-chord
 description: How to turn single notes into chords with Chord — chord types, custom shifts, strum, spread and folding into a key.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [midi, chords, harmony]

@@ -2,7 +2,7 @@
 name: doo-wop
 description: How to write doo-wop with XONE Studio's built-ins - 1950s vocal-group songs over the I-vi-IV-V progression, 12/8 triplet feel, nonsense-syllable backing harmonies, a bass voice, light band and echo.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [doo-wop, 50s, vocal-group, rhythm-and-blues, harmony]

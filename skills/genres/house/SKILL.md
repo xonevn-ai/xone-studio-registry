@@ -2,7 +2,7 @@
 name: house
 description: How to write classic and modern house in XONE Studio with built-in devices - 120-128 BPM four-on-the-floor, off-beat hats, piano and organ stabs, a bouncing bass and DJ-friendly 8-bar blocks.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [house, electronic, dance, four-on-the-floor, club]

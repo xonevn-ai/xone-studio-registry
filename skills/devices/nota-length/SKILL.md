@@ -2,7 +2,7 @@
 name: nota-length
 description: How to set note lengths with Length — synced, fixed ms or a share of the held length — for staccato, legato and humanised gates.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [midi, length, gate, legato]

@@ -2,7 +2,7 @@
 name: bluegrass
 description: How to write bluegrass with XONE Studio's built-ins - 100-200 BPM acoustic string-band music, banjo rolls, mandolin chop on the off-beat, boom-chick bass, fiddle and dobro breaks and high harmonies.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [bluegrass, acoustic, banjo, mandolin, string-band]

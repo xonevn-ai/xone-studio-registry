@@ -2,7 +2,7 @@
 name: decent-sampler
 description: How to use Decent Sampler in XONE Studio - loading free community libraries and shaping them, with recipes for felt pianos, textures, small ensembles and lo-fi parts.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [sampler, free, keys, texture, plugin]

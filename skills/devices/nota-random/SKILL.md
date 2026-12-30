@@ -2,7 +2,7 @@
 name: nota-random
 description: How to add controlled randomness with Random — pitch, velocity, timing, drops and octaves, per note or per bar, with a lockable seed.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [midi, random, generative, humanize]

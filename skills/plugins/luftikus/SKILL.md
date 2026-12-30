@@ -2,7 +2,7 @@
 name: luftikus
 description: How to use the free Luftikus EQ in XONE Studio - fixed bands and a high boost for air, with recipes for vocals, guitars, drums and mix bus, and level pitfalls.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [eq, air, free, open-source, plugin]

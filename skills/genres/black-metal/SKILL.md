@@ -2,7 +2,7 @@
 name: black-metal
 description: How to write black metal in XONE Studio with built-in devices - 140-240 BPM blast beats, tremolo-picked minor riffs, shrieked vocals, thin cold guitars, atmospheric keyboards and a raw or epic mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [black-metal, metal, extreme, atmospheric, raw]

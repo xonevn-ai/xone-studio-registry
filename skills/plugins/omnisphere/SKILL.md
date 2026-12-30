@@ -2,7 +2,7 @@
 name: omnisphere
 description: How to use Spectrasonics Omnisphere in XONE Studio - patches, multis and layers, the Orb and macro controls, with recipes for cinematic pads, keys, plucks and textures.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synth, sample-based, cinematic, plugin, pad]

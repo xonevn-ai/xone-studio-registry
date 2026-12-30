@@ -2,7 +2,7 @@
 name: mixing-order
 description: A practical order for mixing a song in XONE Studio - from cleanup and static balance through EQ, dynamics, space and automation - and what to check at each step.
 kind: workflow
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [mixing, workflow, balance, eq, compression]

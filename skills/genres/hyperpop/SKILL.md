@@ -2,7 +2,7 @@
 name: hyperpop
 description: How to write hyperpop with XONE Studio's built-ins - 140-170 BPM maximalist pop with pitched-up autotuned vocals, distorted 808s, bright supersaws, glitches, bitcrush and sudden genre switches.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [hyperpop, pop, electronic, glitch, maximalist]

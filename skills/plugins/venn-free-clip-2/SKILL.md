@@ -2,7 +2,7 @@
 name: venn-free-clip-2
 description: How to use the free Venn Audio Free Clip 2 in XONE Studio - choosing a clip shape and ceiling, with recipes for drum peaks, bass drive, parallel dirt and pre-limiter clipping.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [clipper, loudness, drums, free, plugin]

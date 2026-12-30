@@ -2,7 +2,7 @@
 name: soundtoys-decapitator
 description: How to use Soundtoys Decapitator in XONE Studio - five analog styles with punish and tone, with recipes for bass, vocals, drums, synths and parallel dirt.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [saturation, distortion, analog, mixing, plugin]

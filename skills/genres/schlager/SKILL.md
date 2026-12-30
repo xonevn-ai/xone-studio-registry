@@ -2,7 +2,7 @@
 name: schlager
 description: How to write Schlager and Europop in XONE Studio with built-in devices - 100-135 BPM discofox beats, simple major-key singalong choruses, bright synths, key changes and a party-ready mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [schlager, europop, discofox, german, party]

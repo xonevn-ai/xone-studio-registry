@@ -2,7 +2,7 @@
 name: youlean-loudness-meter-2
 description: How to use the free Youlean Loudness Meter 2 in XONE Studio - integrated, short-term and true peak with a history, with recipes for streaming, dynamics and broadcast checks.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [loudness, lufs, metering, free, plugin]

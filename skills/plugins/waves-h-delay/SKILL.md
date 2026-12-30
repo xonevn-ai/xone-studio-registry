@@ -2,7 +2,7 @@
 name: waves-h-delay
 description: How to use Waves H-Delay in XONE Studio - filtered echoes with analog modes and modulation, with recipes for vocals, slapback, dub, flanging and lo-fi repeats.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [delay, analog, vocal, modulation, plugin]

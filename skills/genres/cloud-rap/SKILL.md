@@ -2,7 +2,7 @@
 name: cloud-rap
 description: How to make cloud rap in XONE Studio with built-in devices - 60-80 BPM half-time hazy beats, ethereal pads and vocal samples drowned in reverb, soft 808s, sparse trap drums and dreamy, lazy flows.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [cloud-rap, hip-hop, trap, ethereal, internet-rap]

@@ -2,7 +2,7 @@
 name: massive-x
 description: How to use Native Instruments Massive X in XONE Studio - wavetable modes, the routing page and Performers, with recipes for basses, evolving pads, plucks and rhythmic parts.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synth, wavetable, plugin, bass, lead]

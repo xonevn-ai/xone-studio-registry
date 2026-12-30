@@ -2,7 +2,7 @@
 name: cymatics-origin
 description: How to use the free Cymatics Origin in XONE Studio - resample, tape saturation, noise, movement and chorus, with recipes for lo-fi melodies, trap loops, vocals and keys.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [lo-fi, tape, free, hip-hop, plugin]

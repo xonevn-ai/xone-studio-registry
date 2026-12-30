@@ -2,7 +2,7 @@
 name: downtempo
 description: How to write downtempo and chillout in XONE Studio with built-in devices - 80-110 BPM laid-back breakbeats, warm basses, jazzy and cinematic chords, vocal samples and lush, spacious production.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [downtempo, chillout, trip-hop, electronic, chill]

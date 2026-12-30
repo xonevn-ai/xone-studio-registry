@@ -3,6 +3,7 @@
 """Self-test for tools/check.py: copies devices/ and one genre skill into a temporary registry,
 breaks them one way at a time, and expects check.py to report each break."""
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -50,7 +51,7 @@ CASES = [
     ("missing license", lambda t, f: t.replace("license: CC-BY-4.0\n", ""), "license:"),
     ("other license", lambda t, f: t.replace("license: CC-BY-4.0", "license: MIT"), "license:"),
     ("missing author", lambda t, f: t.replace("author: Nota contributors\n", ""), "author: required"),
-    ("bad version", lambda t, f: t.replace("version: 1.0.0", "version: 1.0"), "version:"),
+    ("bad version", lambda t, f: re.sub(r"(?m)^version: .*$", "version: 1.0", t), "version:"),
     ("name differs from folder", lambda t, f: t.replace("name: deep-house", "name: deep-house-2"), "must equal the folder name"),
     ("wrong kind", lambda t, f: t.replace("kind: genre", "kind: workflow"), "kind:"),
     ("missing section", lambda t, f: t.replace("## Common mistakes", "## Pitfalls"), "## Common mistakes"),
@@ -78,7 +79,7 @@ def version_case(name, bump, expect):
         with open(path, encoding="utf-8") as f:
             text = f.read() + "\nOne more line.\n"
         if bump:
-            text = text.replace("version: 1.0.0", "version: 1.0.1")
+            text = re.sub(r"(?m)^version: .*$", "version: 9.9.9", text)  # XONE: any new version
         with open(path, "w", encoding="utf-8") as f:
             f.write(text)
         git(root, "commit", "-q", "-am", "change")

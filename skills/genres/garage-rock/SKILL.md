@@ -2,7 +2,7 @@
 name: garage-rock
 description: How to write garage rock in XONE Studio with built-in devices - 120-170 BPM raw, simple three-chord songs, fuzzy cranked amps, cheap organ, loose pounding drums and a lo-fi, live-in-a-room recording.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [garage-rock, rock, lo-fi, 60s, raw]

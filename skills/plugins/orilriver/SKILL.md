@@ -2,7 +2,7 @@
 name: orilriver
 description: How to use the free OrilRiver reverb in XONE Studio - early reflection types and tail styles with EQ, with recipes for rooms, vocals, halls, drums and depth.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [reverb, room, free, mixing, plugin]

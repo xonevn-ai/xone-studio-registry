@@ -2,7 +2,7 @@
 name: tal-reverb-4
 description: How to use the free TAL-Reverb-4 in XONE Studio - a modulated vintage plate with few controls, with recipes for synths, vocals, snares, ambient sends and dub.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [reverb, plate, vintage, free, plugin]

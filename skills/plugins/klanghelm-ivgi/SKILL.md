@@ -2,7 +2,7 @@
 name: klanghelm-ivgi
 description: How to use the free Klanghelm IVGI in XONE Studio - soft, level-dependent saturation, with recipes for vocals, drums, bass, buses and masters and good input level.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [saturation, free, mixing, warmth, plugin]

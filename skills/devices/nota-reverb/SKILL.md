@@ -2,7 +2,7 @@
 name: nota-reverb
 description: How to place sounds in a space with Reverb — size, decay, pre-delay, damping and a send setup that keeps the mix clear.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [reverb, space, ambience, mixing]

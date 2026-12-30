@@ -2,7 +2,7 @@
 name: vital
 description: How to use Vital, the free spectral wavetable synth, in XONE Studio - warping, stereo unison and visual modulation, with recipes for basses, supersaws, plucks and pads.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synth, wavetable, free, plugin, bass]

@@ -2,7 +2,7 @@
 name: boom-bap
 description: How to make boom bap beats in XONE Studio with built-in devices - 84-96 BPM swung MPC-style drums, a hard kick and cracking snare, chopped soul and jazz samples, filtered basslines and dusty texture.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [boom-bap, hip-hop, rap, sampling, 90s]

@@ -2,7 +2,7 @@
 name: americana
 description: How to write Americana with XONE Studio's built-ins - 70-130 BPM roots songs blending country, folk, blues and rock, acoustic and twangy electric guitars, pedal steel, upright bass and honest vocals.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [americana, roots, country, folk, alt-country]

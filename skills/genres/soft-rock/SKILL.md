@@ -2,7 +2,7 @@
 name: soft-rock
 description: How to write soft rock in XONE Studio with built-in devices - 70-110 BPM mellow grooves, clean and chorused guitars, electric piano, smooth vocal harmonies, gentle drums and a polished, warm mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [soft-rock, yacht-rock, rock, 70s, mellow]

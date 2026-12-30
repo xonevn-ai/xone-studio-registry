@@ -2,7 +2,7 @@
 name: fabfilter-timeless-3
 description: How to use FabFilter Timeless 3 in XONE Studio - multi-tap delay with filters and modulation, with recipes for dub, stereo rhythm, chorus-like widening, reverse and pads.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [delay, modulation, filter, sound-design, plugin]

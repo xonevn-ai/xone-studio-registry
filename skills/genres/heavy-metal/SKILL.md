@@ -2,7 +2,7 @@
 name: heavy-metal
 description: How to write traditional heavy metal in XONE Studio with built-in devices - 100-180 BPM galloping riffs, twin harmonised lead guitars, high-gain tones, pounding drums, operatic vocals and big solos.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [heavy-metal, metal, nwobhm, guitar, classic-metal]

@@ -91,14 +91,20 @@ Readability pairings below their minimum are shown as warnings on the card. XONE
 ### skills/index.json
 
 `{"skills": [{"id", "kind", "version", "title", "summary", "tags", "targets", "requires": {"plugins", "packs"},
-"license", "author", "url", "size", "sha256"}]}`. `kind` is device|plugin|genre|workflow; an entry
+"license", "author", "notice", "url", "size", "sha256"}]}`. `kind` is device|plugin|genre|workflow; an entry
 without a version, with a size over 2 MB or a sha256 that isn't 64 characters is skipped. The
 archive is a zip of the skill folder: only `.md`, `.json`, `.txt`, no hidden files, links or
 escaping paths, ≤ 256 KB a file and 1 MB in all, and a `SKILL.md` at the root whose front matter
 `name:` is the id. The format is the Agent Skills `SKILL.md` with XONE Studio's keys — see
 `skills/CONTRIBUTING.md` and the contract in the app (`specs/143-mcp-skill-registry/contracts/skill-format.md`).
 Archives are stored (no compression) with fixed timestamps, so the same files give the same bytes:
-**a changed skill needs a new `version`** (the check enforces it on pull requests).
+**a changed skill needs a new `version`** (the check enforces it on pull requests). `publish.py`
+adds a `NOTICE.txt` to every archive (author, licence link, and for skills listed in
+`skills/upstream.json` their Nota source commit and "Modified by XONE") and the same text as the
+entry's `notice` (an extra key the app ignores). The skills from Nota are at 1.0.1, one above the
+1.0.0 they had there: the app uses an installed skill in place of its built-in one when the
+installed version is the same or higher (and, for a device skill, written for the device version
+installed); a registry entry whose version the built-in skill already has is shown as built in.
 
 Device skills (`skills/devices/`) mirror the app's built-in ones; genre, plug-in and workflow
 skills name built-in devices by their skill id in backticks (`nota-keys`, `nota-eq-8.band[2].gainDb`)
@@ -157,15 +163,17 @@ Nota (the app's name; devices by their own word) and leaves credit lines alone.
   libraries, ROMs or records. A download behind a form or login is not listed.
 - **Skills:** CC-BY-4.0 or CC0-1.0, your own words (no text copied from manuals or other sites),
   text and data only.
-- **Themes:** your own work. Themes from the Nota registry are CC0-1.0; XONE's themes and themes
-  contributed here are CC-BY-4.0 unless the pull request says CC0-1.0.
+- **Themes:** your own work. Themes from the Nota registry are CC0-1.0; XONE's themes are
+  CC-BY-4.0 (c) XONE and contributors; themes contributed here are CC-BY-4.0 (c) their
+  contributors unless the contribution says CC0-1.0 (LICENSE, point 1).
 - Every plug-in and pack keeps its own licence and authors; this repository holds only the
   manifests, never the files.
 
 ## Licence
 
-See [LICENSE](LICENSE): index data and XONE's themes CC-BY-4.0, XONE's scripts MIT, skills
-CC-BY-4.0 from Nota, and the material from the other Nota registries credited in [NOTICE](NOTICE).
+See [LICENSE](LICENSE): XONE's own contributions (its themes, edits and selection) CC-BY-4.0,
+XONE's scripts MIT, skills CC-BY-4.0 from Nota, and the data from the other Nota registries
+credited in [NOTICE](NOTICE) and not relicensed by XONE.
 
 ---
 

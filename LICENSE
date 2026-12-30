@@ -4,11 +4,16 @@ This repository holds different kinds of material under different licences. The 
 in LICENSES/. Where a file names its own licence (an SPDX line, a skill's `license:` field, a
 plug-in's or sample pack's `license`), that licence applies to it.
 
-1. Index data and XONE's themes — CC-BY-4.0
-   The published indexes as compiled by XONE, the XONE themes (themes/themes/xone-*.json),
-   themes/catalogue.json and the documentation written by XONE are licensed under the
-   Creative Commons Attribution 4.0 International licence (LICENSES/CC-BY-4.0.txt).
-   Copyright (c) 2026 XONE and contributors.
+1. What XONE contributes — CC-BY-4.0
+   Only XONE's own contributions are licensed by XONE under the Creative Commons Attribution
+   4.0 International licence (LICENSES/CC-BY-4.0.txt), Copyright (c) 2026 XONE and
+   contributors: the XONE themes (themes/themes/xone-*.json), themes/catalogue.json, the
+   documentation written by XONE, XONE's edits to entries, and XONE's selection of entries
+   (which entries were kept, removed or added). Themes contributed to this repository are
+   CC-BY-4.0, (c) their contributors, unless the contribution says CC0-1.0.
+   The data taken from Nota's registries (the Nota themes, the skills, and most of the
+   plug-in and sample-pack manifests, so most of what the published indexes contain) is not
+   relicensed by XONE: see points 3 and 4.
 
 2. Scripts written by XONE — MIT
    tools/ (build.py, xone_text.py, app-check/) and themes/scripts/xone_themes.py are licensed
@@ -18,8 +23,10 @@ plug-in's or sample pack's `license`), that licence applies to it.
 3. Skills — CC-BY-4.0 (or CC0-1.0 where a skill says so)
    skills/ is based on nota-daw/nota-skill-registry, licensed CC-BY-4.0
    (skills/LICENSE, LICENSES/CC-BY-4.0.txt). Copyright (c) Nota DAW Team and contributors;
-   XONE's changes (the product name, see NOTICE) are under the same licence. The skill tools
-   (skills/tools/) are CC0-1.0, as upstream marks them.
+   XONE's changes (the product name, see NOTICE) are under the same licence. Every published
+   skill archive carries a NOTICE.txt naming its author, its source and commit, that XONE
+   modified it, and its licence; the index entry carries the same text in `notice`. The skill
+   tools (skills/tools/) are CC0-1.0, as upstream marks them.
 
 4. Material from the other Nota registries
    themes/ (except XONE's own themes), samples/ and plugins/ are based on

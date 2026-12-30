@@ -2,7 +2,7 @@
 name: nexus
 description: How to use reFX Nexus in XONE Studio - choosing presets, trimming layers and effects, and using its arpeggiator, with recipes for EDM leads, pianos, plucks and pads.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [presets, edm, rompler, plugin, lead]

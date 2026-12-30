@@ -2,7 +2,7 @@
 name: lo-fi-hip-hop
 description: How to write lo-fi hip-hop in XONE Studio with built-in devices - 70-90 BPM swung boom bap drums, jazzy 7th and 9th chords on a worn Rhodes, a soft bass, vinyl and tape colour, and a quiet, warm mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [hip-hop, lo-fi, chill, beats, jazz]

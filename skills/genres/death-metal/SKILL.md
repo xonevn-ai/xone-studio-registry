@@ -2,7 +2,7 @@
 name: death-metal
 description: How to write death metal in XONE Studio with built-in devices - 100-260 BPM blast beats and double kick, down-tuned tremolo and chromatic riffs, growled vocals, dense high-gain guitars.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [death-metal, metal, extreme, blast-beat, growl]

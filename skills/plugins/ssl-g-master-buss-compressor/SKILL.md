@@ -2,7 +2,7 @@
 name: ssl-g-master-buss-compressor
 description: How to use the SSL G-Master Buss Compressor in XONE Studio - bus glue with stepped settings, with recipes for mix bus, drum bus, parallel drums and piano.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [compressor, bus, glue, mixing, plugin]

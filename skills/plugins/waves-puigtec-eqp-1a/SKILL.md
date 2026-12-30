@@ -2,7 +2,7 @@
 name: waves-puigtec-eqp-1a
 description: How to use a Pultec-style EQP-1A (Waves PuigTec; also UAD and Kiive) in XONE Studio - boost and attenuate together, with recipes for kick, bass, vocals and mix bus.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [eq, analog, bass, kick, plugin]

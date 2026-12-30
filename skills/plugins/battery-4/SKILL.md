@@ -2,7 +2,7 @@
 name: battery-4
 description: How to use Native Instruments Battery 4 in XONE Studio - cells, buses and choke groups, with recipes for electronic, hip-hop and layered kits and for tuned percussion.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [drums, sampler, electronic, plugin, hip-hop]

@@ -2,7 +2,7 @@
 name: r-and-b
 description: How to write contemporary R&B with XONE Studio's built-ins - 60-100 BPM laid-back grooves, lush 7th and 9th chords, deep sub basses, layered vocal harmonies and runs, and a smooth, intimate mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [r-and-b, rnb, soul, vocal, neo-soul]

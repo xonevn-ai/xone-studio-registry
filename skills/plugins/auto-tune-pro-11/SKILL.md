@@ -2,7 +2,7 @@
 name: auto-tune-pro-11
 description: How to use Antares Auto-Tune Pro 11 in XONE Studio - key, retune speed and humanize, graph mode and harmonies, with recipes for natural, pop, hard-tuned and doubled vocals.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [pitch-correction, vocal, tuning, plugin, harmony]

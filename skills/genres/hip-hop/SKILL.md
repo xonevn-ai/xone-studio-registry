@@ -2,7 +2,7 @@
 name: hip-hop
 description: How to write hip-hop and rap beats with XONE Studio's built-ins - 80-100 BPM boom bap and modern grooves, sampled loops, hard kicks and snares, a bass that follows the kick, and room for the rap.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [hip-hop, rap, boom-bap, beats, sampling]

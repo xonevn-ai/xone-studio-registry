@@ -2,7 +2,7 @@
 name: video-game-music
 description: How to write video game music with XONE Studio's built-ins - seamless loops, adaptive layers and stems, chiptune and orchestral palettes, memorable short themes, stingers and game-ready loudness.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [video-game-music, game-audio, chiptune, loop, adaptive]

@@ -2,7 +2,7 @@
 name: cableguys-halftime
 description: How to use Cableguys HalfTime in XONE Studio - instant slow-motion loops, with recipes for trap melodies, drum fills, bass textures, transitions and resampling.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [half-speed, hip-hop, trap, sound-design, plugin]

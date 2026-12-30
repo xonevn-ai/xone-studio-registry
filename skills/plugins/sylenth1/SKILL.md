@@ -2,7 +2,7 @@
 name: sylenth1
 description: How to use LennarDigital Sylenth1 in XONE Studio - its two-part structure, unison and filters, with recipes for trance supersaws, plucks, basses and house chords.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synth, analog, trance, plugin, lead]

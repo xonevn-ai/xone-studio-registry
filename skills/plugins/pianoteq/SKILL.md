@@ -2,7 +2,7 @@
 name: pianoteq
 description: How to use Modartt Pianoteq in XONE Studio - physical models, condition, microphones and pedalling, with recipes for classical, pop, jazz and cinematic pianos.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [piano, physical-modelling, keys, plugin, classical]

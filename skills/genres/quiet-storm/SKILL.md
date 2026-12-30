@@ -2,7 +2,7 @@
 name: quiet-storm
 description: How to write quiet storm R&B in XONE Studio with built-in devices - 60-80 BPM smooth late-night ballads, soft drums, lush electric piano and strings, fretless-style bass, sax lines and sensual vocals.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [quiet-storm, r-and-b, soul, ballad, smooth]

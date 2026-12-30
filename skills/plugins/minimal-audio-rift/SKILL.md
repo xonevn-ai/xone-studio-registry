@@ -2,7 +2,7 @@
 name: minimal-audio-rift
 description: How to use Minimal Audio Rift in XONE Studio - bipolar distortion, tuned feedback and filters, with recipes for growls, metallic drums, vocal textures and moving pads.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [distortion, sound-design, modulation, bass, plugin]

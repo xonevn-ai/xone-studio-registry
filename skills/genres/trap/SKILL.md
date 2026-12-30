@@ -2,7 +2,7 @@
 name: trap
 description: How to write trap in XONE Studio with built-in devices - 130-170 BPM half-time beats, rolling hi-hat triplets and 1/32 rolls, long gliding 808s, sparse dark melodies and a loud, low-heavy mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [trap, hip-hop, rap, 808, southern]

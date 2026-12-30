@@ -9,7 +9,8 @@ the archives from GitHub Pages next to the index: `--base-url` is the public fol
 served from (dist/archives), e.g.
 https://xonevn-ai.github.io/xone-studio-registry/skills/archives
 
-- Each skill becomes `<id>-<version>.zip`: its files at the archive root, stored (no
+- Each skill becomes `<id>-<version>.zip`: its files at the archive root plus a NOTICE.txt
+  (author, source, changes, licence; XONE), stored (no
   compression) with fixed timestamps and in sorted order, so the same files always give the
   same bytes and the same sha256.
 - `dist/index.json` lists every skill with its kind, version, title, summary, tags, targets,
@@ -51,14 +52,56 @@ def clean(v):
     return number(v)
 
 
-def archive(folder):
+LICENSE_URLS = {"CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/",
+                "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/"}
+NOTICE_NAME = "NOTICE.txt"
+
+
+def upstream():
+    """skills/upstream.json: the skills taken from Nota's registry (XONE)."""
+    path = os.path.join(check.ROOT, "upstream.json")
+    if not os.path.isfile(path):
+        return None
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def front_matter(folder):
+    with open(os.path.join(folder, "SKILL.md"), encoding="utf-8") as f:
+        header, body = check.split_front_matter(f.read())
+    return check.read_front_matter(header), body
+
+
+def notice(top, sid, fm, up):
+    """The NOTICE.txt shipped in each archive (CC-BY-4.0 section 3(a)): who wrote the skill, where it
+    comes from, whether it was changed, and its licence."""
+    lic = fm["license"]
+    lines = [f"{sid} {fm['version']}", f"Author: {fm['author']}", f"Licence: {lic} {LICENSE_URLS.get(lic, '')}".rstrip()]
+    if up and f"{top}/{sid}" in up["skills"]:
+        lines += [f"Source: {up['repository']}/tree/{up['commit']}/{top}/{sid}",
+                  f"Copyright (c) {up['copyright']}.",
+                  up["modified"]]
+    lines.append(f"Published by the XONE Studio registry: https://github.com/{REPO}")
+    return "\n".join(lines) + "\n"
+
+
+def archive(folder, extra=None):
     buf = io.BytesIO()
+    files = {name: os.path.join(folder, name) for name in os.listdir(folder)}
+    if extra:
+        for name in extra:
+            if name in files:
+                raise SystemExit(f"{folder}: {name} is written by publish.py; remove it from the skill folder")
+    entries = {**{n: None for n in files}, **(extra or {})}
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_STORED) as z:
-        for name in sorted(os.listdir(folder)):
+        for name in sorted(entries):
             info = zipfile.ZipInfo(name, STAMP)
             info.external_attr = 0o644 << 16
-            with open(os.path.join(folder, name), "rb") as f:
-                z.writestr(info, f.read())
+            if name in files:
+                with open(files[name], "rb") as f:
+                    z.writestr(info, f.read())
+            else:
+                z.writestr(info, entries[name].encode("utf-8"))
     return buf.getvalue()
 
 
@@ -73,10 +116,8 @@ def skills():
                 yield top, sid, folder
 
 
-def entry(sid, folder, data, base_url):
-    with open(os.path.join(folder, "SKILL.md"), encoding="utf-8") as f:
-        header, body = check.split_front_matter(f.read())
-    fm = check.read_front_matter(header)
+def entry(sid, folder, data, base_url, note):
+    fm, body = front_matter(folder)
     title = next((l[2:].strip() for l in body.split("\n") if l.startswith("# ")), sid)
     requires = fm.get("requires") or {}
     return {
@@ -90,6 +131,7 @@ def entry(sid, folder, data, base_url):
         "requires": {"plugins": requires.get("plugins") or [], "packs": requires.get("packs") or []},
         "license": fm["license"],
         "author": fm["author"],
+        "notice": note,
         "url": f"{base_url}/{sid}-{fm['version']}.zip",
         "size": len(data),
         "sha256": hashlib.sha256(data).hexdigest(),
@@ -119,10 +161,14 @@ def build(out, tag, base=None):
                 else pathlib.Path(os.path.abspath(os.path.join(out, "archives"))).as_uri())
     existing = release_assets(tag) if tag else set()
     entries, failures = [], 0
+    up = upstream()
     with tempfile.TemporaryDirectory() as tmp:
         for top, sid, folder in skills():
-            data = archive(folder)
-            e = entry(sid, folder, data, base_url)
+            fm, _ = front_matter(folder)
+            text = notice(top, sid, fm, up)
+            data = archive(folder, {NOTICE_NAME: text})
+            # The index carries the same credit in one line (extra keys are ignored by the app).
+            e = entry(sid, folder, data, base_url, " ".join(text.strip().split("\n")[1:]))
             name = f"{sid}-{e['version']}.zip"
             path = os.path.join(tmp, name)
             with open(path, "wb") as f:

@@ -2,7 +2,7 @@
 name: tdr-nova
 description: How to use the free TDR Nova in XONE Studio - four dynamic EQ bands with side-chain, with recipes for de-essing, boom control, vocal polish and bus compression.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [eq, dynamic-eq, free, mixing, plugin]

@@ -2,7 +2,7 @@
 name: phase-plant
 description: How to use Kilohearts Phase Plant in XONE Studio - stacking generators, Snapin effect lanes and deep modulation, with recipes for basses, growls, plucks and risers.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synth, modular, sound-design, plugin, bass]

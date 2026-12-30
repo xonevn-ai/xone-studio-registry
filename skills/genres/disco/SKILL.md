@@ -2,7 +2,7 @@
 name: disco
 description: How to write disco and nu-disco in XONE Studio with built-in devices - 110-128 BPM four-on-the-floor with open hats, octave basslines, funky guitars, lush strings, brass stabs and soaring vocals.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [disco, nu-disco, funk, dance, 70s]

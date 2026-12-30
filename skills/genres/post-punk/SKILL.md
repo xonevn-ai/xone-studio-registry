@@ -2,7 +2,7 @@
 name: post-punk
 description: How to write post-punk in XONE Studio with built-in devices - 110-160 BPM driving bass-led grooves, angular chorused guitars, motorik or dance drums, cold synths and detached baritone vocals.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [post-punk, punk, new-wave, goth, dark]

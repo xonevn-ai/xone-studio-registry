@@ -2,7 +2,7 @@
 name: arturia-pigments
 description: How to use Arturia Pigments in XONE Studio - its engines and filters, colour-coded modulation, macros and sequencer, with recipes for evolving pads, plucks and basses.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synth, wavetable, granular, plugin, pad]

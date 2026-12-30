@@ -2,7 +2,7 @@
 name: grime
 description: How to make grime beats in XONE Studio with built-in devices - 140 BPM sparse, jagged drums, square-wave and Eski-style synths, sub-bass stabs, eight-bar MC sections and a raw, cold East London sound.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [grime, uk, rap, electronic, 140]

@@ -2,7 +2,7 @@
 name: melodyne-5
 description: How to use Celemony Melodyne 5 in XONE Studio - transferring audio, editing pitch, timing and level by note, with recipes for vocals, doubles, bass and samples and its limits.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [pitch-correction, vocal, editing, timing, plugin]

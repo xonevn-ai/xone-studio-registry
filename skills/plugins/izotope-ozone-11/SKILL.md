@@ -2,7 +2,7 @@
 name: izotope-ozone-11
 description: How to use iZotope Ozone 11 in XONE Studio - Master Assistant and modules in a sensible order, with recipes for streaming masters, EDM, mix fixes and vocal balance.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [mastering, assistant, limiter, multiband, plugin]

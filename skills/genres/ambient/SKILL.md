@@ -2,7 +2,7 @@
 name: ambient
 description: How to write ambient music with XONE Studio's built-ins - free or slow tempo, evolving pads and drones, long reverbs and delays, generative patterns, slow harmonic change and a quiet, dynamic mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [ambient, electronic, drone, generative, atmospheric]

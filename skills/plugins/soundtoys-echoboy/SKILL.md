@@ -2,7 +2,7 @@
 name: soundtoys-echoboy
 description: How to use Soundtoys EchoBoy in XONE Studio - echo styles, modes and groove, with recipes for vocal slap, dub, rhythm patterns, widening and ducked throws.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [delay, tape, vocal, rhythm, plugin]

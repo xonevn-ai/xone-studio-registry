@@ -2,7 +2,7 @@
 name: fabfilter-pro-l-2
 description: How to use FabFilter Pro-L 2 in XONE Studio - limiting styles, lookahead, true peak and loudness metering, with recipes for streaming masters, loud EDM, buses and peaks.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [limiter, mastering, loudness, true-peak, plugin]

@@ -2,7 +2,7 @@
 name: stem-preparation
 description: How to prepare and render stems from XONE Studio for mixing, mastering, remixes, sync or live use - grouping, naming, levels, effects and checks that the stems sum to the mix.
 kind: workflow
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [stems, export, delivery, mixing, mastering]

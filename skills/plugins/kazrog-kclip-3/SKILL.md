@@ -2,7 +2,7 @@
 name: kazrog-kclip-3
 description: How to use Kazrog KClip 3 in XONE Studio - eight clipping modes, multiband and mid/side, with recipes for loud masters, guitars, drums and bass and for clean results.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [clipper, mastering, loudness, multiband, plugin]

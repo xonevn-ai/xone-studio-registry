@@ -2,7 +2,7 @@
 name: bus-processing
 description: How to process group buses and the mix bus in XONE Studio - glue compression, parallel compression, bus EQ and saturation, and low-end control - with starting settings.
 kind: workflow
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [bus, glue, parallel-compression, mixing, groups]

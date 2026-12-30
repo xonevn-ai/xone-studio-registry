@@ -2,7 +2,7 @@
 name: xln-rc-20-retro-color
 description: How to use XLN RC-20 Retro Color in XONE Studio - six wear modules and magnitude, with recipes for lo-fi keys, trap melodies, vocals, drums and breakdown filters.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [lo-fi, vinyl, tape, texture, plugin]

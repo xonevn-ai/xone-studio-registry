@@ -2,7 +2,7 @@
 name: doom-metal
 description: How to write doom metal with XONE Studio's built-ins - 50-80 BPM crushing slow riffs, down-tuned fuzz guitars, huge drums with space, sorrowful melodies, clean or growled vocals and a thick mix.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [doom-metal, metal, stoner, sludge, slow]

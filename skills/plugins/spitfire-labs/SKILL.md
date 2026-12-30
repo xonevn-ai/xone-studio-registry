@@ -2,7 +2,7 @@
 name: spitfire-labs
 description: How to use Spitfire Audio LABS (discontinued, now in Splice INSTRUMENT) in XONE Studio - expression and dynamics, with recipes for soft pianos, strings, textures and lo-fi keys.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [sampled, piano, strings, free, plugin]

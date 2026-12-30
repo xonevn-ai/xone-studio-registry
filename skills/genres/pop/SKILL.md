@@ -2,7 +2,7 @@
 name: pop
 description: How to write modern pop with XONE Studio's built-ins - 90-130 BPM verse-pre-chorus-chorus songs, a vocal-first mix, four-chord loops, a punchy beat, hooks in every section and loud, polished masters.
 kind: genre
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [pop, mainstream, songwriting, vocal]

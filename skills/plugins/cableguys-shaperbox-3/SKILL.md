@@ -2,7 +2,7 @@
 name: cableguys-shaperbox-3
 description: How to use Cableguys ShaperBox 3 in XONE Studio - drawn, tempo-synced effects per band, with recipes for ducking, gates, filter rhythm, stutters and moving pads.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [multi-fx, sidechain, rhythm, modulation, plugin]

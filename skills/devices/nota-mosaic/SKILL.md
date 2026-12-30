@@ -2,7 +2,7 @@
 name: nota-mosaic
 description: How to shape a Mosaic multisample instrument — voices, release samples, velocity, envelope, filter — and inspect its zones.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [instrument, multisample, sampler, sfz, soundfont]

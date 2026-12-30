@@ -2,7 +2,7 @@
 name: nota-auto-shift
 description: How to set up Auto Shift for natural or hard-tuned vocal pitch correction, by key, learned scale or MIDI.
 kind: device
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [pitch, vocal, tuning, correction]

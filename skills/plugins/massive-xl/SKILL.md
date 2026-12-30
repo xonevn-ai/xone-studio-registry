@@ -2,7 +2,7 @@
 name: massive-xl
 description: How to use Native Instruments Massive XL in XONE Studio - wavetable modes, open routing, Performers, Morpher and macros, with recipes for basses, leads, pads and patches from a sample.
 kind: plugin
-version: 1.0.0
+version: 1.0.1
 author: Nota contributors
 license: CC-BY-4.0
 tags: [synth, wavetable, mpe, plugin, bass]
