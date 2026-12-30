@@ -11,7 +11,7 @@ when the outer archive has no bundle), then read the VST3 bundles themselves:
   * platform key from the binaries, not the file name: Mach-O slices (universal /
     arm64 / x64), Contents/<arch>-win|linux folders, PE machine of a single-file .vst3
   * plugin names + instrument/effect from Contents/Resources/moduleinfo.json, or by
-    loading the bundle in Nota's scan worker (--worker, macOS) when there is none
+    loading the bundle in XONE Studio's scan worker (--worker, macOS) when there is none
 
 and writes plugins/<id>.json — a new manifest, or a new version prepended to an
 existing one. Descriptions come from the repo and deserve a human pass before merging.

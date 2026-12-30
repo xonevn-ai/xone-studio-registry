@@ -1,0 +1,32 @@
+# Weekly: every pinned download still exists with the same bytes, and which upstream projects
+# have a newer release. A failure here means an entry must be updated or removed.
+name: weekly
+
+on:
+  schedule:
+    - cron: "29 2 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: macos-15
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Upstream releases
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 plugins/scripts/registry.py outdated | tee -a "$GITHUB_STEP_SUMMARY"
+          python3 samples/scripts/registry.py outdated | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Verify every plug-in
+        run: python3 plugins/scripts/registry.py verify
+      - name: Verify every sample pack
+        if: always()
+        run: python3 samples/scripts/registry.py verify

@@ -19,7 +19,7 @@ contracts/skill-format.md) and the rules Nota itself applies when it installs a 
 
 Usage: python3 tools/check.py [--changed-from <git ref>] [--allow-devices]
 Without --allow-devices, a change under devices/ since <git ref> fails: device skills are
-published by Nota's release job, not edited here.
+published from XONE Studio's built-in device skills, not edited by hand.
 """
 import json
 import os
@@ -363,13 +363,14 @@ def has_devices(ref):
 
 
 def changed_paths(ref):
-    out = subprocess.run(["git", "diff", "--name-only", f"{ref}...HEAD"], cwd=ROOT, capture_output=True, text=True, check=True)
+    # XONE: the skills live in skills/ of a larger repository; paths are relative to ROOT.
+    out = subprocess.run(["git", "diff", "--name-only", "--relative", f"{ref}...HEAD"], cwd=ROOT, capture_output=True, text=True, check=True)
     return [p for p in out.stdout.splitlines() if p]
 
 
 def version_at(ref, path):
     """The version in SKILL.md at <ref>, or None when the skill is new."""
-    out = subprocess.run(["git", "show", f"{ref}:{path}"], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
+    out = subprocess.run(["git", "show", f"{ref}:./{path}"], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
     if out.returncode != 0:
         return None
     header, _ = split_front_matter(out.stdout)
@@ -406,11 +407,11 @@ def main(argv):
     allow_devices = "--allow-devices" in argv
     ref = argv[argv.index("--changed-from") + 1] if "--changed-from" in argv else None
     failures = 0
-    # The first import of devices/ (none on the base yet) is allowed; later edits come from Nota.
+    # The first import of devices/ (none on the base yet) is allowed; later edits come from XONE Studio's built-in skills.
     if ref and not allow_devices and has_devices(ref):
         touched = [p for p in changed_paths(ref) if p.startswith("devices/")]
         if touched:
-            print(f"devices/: written by Nota's release job only; this change edits {', '.join(touched[:5])}")
+            print(f"devices/: copied from XONE Studio's built-in skills only; this change edits {', '.join(touched[:5])}")
             failures += 1
     if ref:
         for error in check_versions(ref):

@@ -1,0 +1,20 @@
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Reads the four indexes with XONE Studio's own readers (the built app's DLLs, not a copy of them).
+     XoneAppBin: a folder with a built XONE Studio (Nota.App.dll and its dependencies), e.g.
+     <xone-studio-desktop>/src/managed/Nota.App/bin/Release/net10.0 -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <XoneAppBin Condition="'$(XoneAppBin)' == ''">$(XONE_APP_BIN)</XoneAppBin>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(XoneAppBin)/Nota.Application.dll" />
+    <Reference Include="$(XoneAppBin)/Nota.Infrastructure.dll" />
+    <Reference Include="$(XoneAppBin)/Nota.Mcp.dll" />
+    <Reference Include="$(XoneAppBin)/Nota.App.dll" />
+    <Reference Include="$(XoneAppBin)/Nota.Engine.dll" />
+  </ItemGroup>
+</Project>

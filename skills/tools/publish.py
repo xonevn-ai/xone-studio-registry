@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: CC0-1.0
-"""Builds the registry index Nota reads, and the archive of every skill version.
+"""Builds the registry index XONE Studio reads, and the archive of every skill version.
 
-    python3 tools/publish.py build --out dist [--release skills]
+    python3 tools/publish.py build --out dist [--base-url URL | --release skills]
+
+XONE: based on nota-daw/nota-skill-registry tools/publish.py (CC0-1.0). The XONE registry serves
+the archives from GitHub Pages next to the index: `--base-url` is the public folder they are
+served from (dist/archives), e.g.
+https://xonevn-ai.github.io/xone-studio-registry/skills/archives
 
 - Each skill becomes `<id>-<version>.zip`: its files at the archive root, stored (no
   compression) with fixed timestamps and in sorted order, so the same files always give the
@@ -30,7 +35,7 @@ import zipfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import check  # noqa: E402  (the same front-matter reader and rules)
 
-REPO = os.environ.get("GITHUB_REPOSITORY", "nota-daw/nota-skill-registry")
+REPO = os.environ.get("GITHUB_REPOSITORY", "xonevn-ai/xone-studio-registry")
 STAMP = (1980, 1, 1, 0, 0, 0)
 
 
@@ -104,12 +109,13 @@ def release_assets(tag):
     return {a["name"] for a in json.loads(out.stdout)["assets"]}
 
 
-def build(out, tag):
+def build(out, tag, base=None):
     if check.main([]) != 0:
         print("publish: the registry does not pass tools/check.py")
         return 1
     os.makedirs(out, exist_ok=True)
     base_url = (f"https://github.com/{REPO}/releases/download/{tag}" if tag
+                else base.rstrip("/") if base
                 else pathlib.Path(os.path.abspath(os.path.join(out, "archives"))).as_uri())
     existing = release_assets(tag) if tag else set()
     entries, failures = [], 0
@@ -154,7 +160,11 @@ def main(argv):
         return 2
     out = argv[argv.index("--out") + 1]
     tag = argv[argv.index("--release") + 1] if "--release" in argv else None
-    return build(out, tag)
+    base = argv[argv.index("--base-url") + 1] if "--base-url" in argv else None
+    if tag and base:
+        print("publish: --release and --base-url exclude each other")
+        return 2
+    return build(out, tag, base)
 
 
 if __name__ == "__main__":

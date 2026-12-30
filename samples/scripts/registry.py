@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Nota sample registry tool (stdlib only).
+"""XONE Studio sample packs tool (stdlib only).
+XONE: based on nota-daw/nota-samples-registry scripts/ (commit 1f5fafe2), (c) Nota DAW Team and contributors.
 
   validate            static checks on every manifest in packs/
-  build [--out DIR]   write DIR/index.json (what Nota downloads)
+  build [--out DIR]   write DIR/index.json (what XONE Studio downloads)
   verify [ID ...]     download each pack, check size + sha256, unpack, and check that its
                       contents match the manifest (file count, unpacked size, formats)
   inspect URL|FILE    download + hash + unpack one archive and print a draft "asset" block
@@ -33,14 +34,14 @@ CACHE = Path(os.environ.get("NOTA_REGISTRY_CACHE", ROOT / ".cache"))
 SCHEMA_VERSION = 1
 KINDS = {"one-shots", "loops", "multisample", "mixed"}
 ARCHIVES = {"zip", "tar"}
-# Audio Nota's engine decodes (by extension); these are counted as the pack's samples. Other
-# audio (aiff, ogg) is skipped like any other file until Nota can load it.
+# Audio XONE Studio's engine decodes (by extension); these are counted as the pack's samples. Other
+# audio (aiff, ogg) is skipped like any other file until XONE Studio can load it.
 AUDIO = {"wav", "flac", "mp3"}
-# What else Nota installs alongside the samples. Anything outside AUDIO + EXTRAS (synth presets,
+# What else XONE Studio installs alongside the samples. Anything outside AUDIO + EXTRAS (synth presets,
 # DAW projects, an .exe) is skipped when installing and doesn't count towards unpackedSize.
 EXTRAS = {"txt", "md", "pdf", "rtf", "html", "htm", "sfz", "mid", "midi", "png", "jpg", "jpeg",
           "json", "xml", "csv", "nfo", ""}
-# Archive cruft that Nota drops when installing and that doesn't count towards unpackedSize.
+# Archive cruft that XONE Studio drops when installing and that doesn't count towards unpackedSize.
 JUNK_DIRS = {"__MACOSX"}
 JUNK_FILES = {".DS_Store", "Thumbs.db", "desktop.ini"}
 # Licenses that let anyone use the samples in any music, commercial included. No NC/ND.
@@ -56,7 +57,7 @@ URL_RES = [
     re.compile(r"^https://archive\.org/download/[^/]+/.+$"),
 ]
 PREVIEW_RES = URL_RES + [re.compile(r"^https://raw\.githubusercontent\.com/[^/]+/[^/]+/[0-9a-f]{40}/.+\.(ogg|mp3|wav|flac)$")]
-UA = "nota-samples-registry"
+UA = "xone-studio-registry"
 
 
 # --- manifests ------------------------------------------------------------------
@@ -211,9 +212,9 @@ def _html(packs: list[dict]) -> str:
         f"<td>{escape(m['kind'])}</td><td>{m['versions'][0]['asset']['files']}</td>"
         f"<td>{_mb(m['versions'][0]['asset']['size'])}</td><td>{escape(m['license'])}</td></tr>"
         for m in packs)
-    return ("<!doctype html><meta charset=utf-8><title>Nota sample registry</title>"
+    return ("<!doctype html><meta charset=utf-8><title>XONE Studio sample packs</title>"
             "<style>body{font:14px system-ui;margin:2em}td,th{padding:4px 10px;text-align:left}</style>"
-            "<h1>Nota sample registry</h1><p>Free sample packs installable from Nota. "
+            "<h1>XONE Studio sample packs</h1><p>Free sample packs installable from XONE Studio (based on the Nota registry, nota-daw). "
             "Machine-readable: <a href='index.json'>index.json</a>.</p>"
             f"<table><tr><th>Pack</th><th>Author</th><th>Kind</th><th>Samples</th><th>Download</th><th>License</th></tr>{rows}</table>\n")
 
@@ -314,7 +315,7 @@ def suggest_root(top: Path) -> str | None:
 
 
 def expand_asset(asset: dict, work: Path) -> Path:
-    """Download + check + unpack an asset. Returns the folder Nota would install."""
+    """Download + check + unpack an asset. Returns the folder XONE Studio would install."""
     path = download(asset["url"])
     size = path.stat().st_size
     if size != asset["size"]:
@@ -379,7 +380,7 @@ def cmd_inspect(args) -> int:
     asset.update(files=s["files"], unpackedSize=s["unpackedSize"], formats=s["formats"])
     print(json.dumps({"asset": asset}, indent=2))
     if s["skipped"]:
-        print(f"note: {len(s['skipped'])} file(s) Nota won't install, e.g. {s['skipped'][:5]}", file=sys.stderr)
+        print(f"note: {len(s['skipped'])} file(s) XONE Studio won't install, e.g. {s['skipped'][:5]}", file=sys.stderr)
     return 0
 
 

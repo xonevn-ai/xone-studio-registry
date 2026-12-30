@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Nota plugin registry tool (stdlib only).
+"""XONE Studio plug-ins tool (stdlib only).
+XONE: based on nota-daw/nota-plugins-registry scripts/ (commit ae002bbf), (c) Nota DAW Team and contributors.
 
   validate            static checks on every manifest in plugins/
-  build [--out DIR]   write DIR/index.json (what Nota downloads)
+  build [--out DIR]   write DIR/index.json (what XONE Studio downloads)
   verify [ID ...]     download assets, check size + sha256, unpack, check bundles exist
   inspect URL|FILE    download + hash + unpack one release asset and list its .vst3 bundles
                       (the quickest way to fill in a new manifest version)
@@ -54,7 +55,7 @@ LICENSES = {
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{1,48}[a-z0-9]$")
 SHA_RE = re.compile(r"^[0-9a-f]{64}$")
 URL_RE = re.compile(r"^https://github\.com/[^/]+/[^/]+/releases/download/[^/]+/[^/]+$")
-UA = "nota-plugins-registry"
+UA = "xone-studio-registry"
 
 
 # --- manifests ------------------------------------------------------------------
@@ -75,7 +76,7 @@ def repo_key(url_or_slug: str) -> str:
 
 def manifest_keys(m: dict) -> tuple[set[str], set[tuple[str, str]]]:
     """The repos (source and binaries) and
-    the scanned plugin names, which Nota uses to offer installing a missing plugin."""
+    the scanned plugin names, which XONE Studio uses to offer installing a missing plugin."""
     repos = {repo_key(m.get("repo", ""))}
     if m.get("releases"):
         repos.add(repo_key(m["releases"]))
@@ -286,9 +287,9 @@ def _html(plugins: list[dict]) -> str:
         f"<td>{escape(m['kind'])}</td><td>{escape(m['versions'][0]['version'])}</td><td>{escape(m['license'])}</td>"
         f"<td>{escape(', '.join(sorted(m['versions'][0]['assets'])))}</td></tr>"
         for m in plugins)
-    return ("<!doctype html><meta charset=utf-8><title>Nota plugin registry</title>"
+    return ("<!doctype html><meta charset=utf-8><title>XONE Studio plug-ins</title>"
             "<style>body{font:14px system-ui;margin:2em}td,th{padding:4px 10px;text-align:left}</style>"
-            "<h1>Nota plugin registry</h1><p>Open-source plugins installable from Nota. "
+            "<h1>XONE Studio plug-ins</h1><p>Open-source plugins installable from XONE Studio (based on the Nota registry, nota-daw). "
             "Machine-readable: <a href='index.json'>index.json</a>.</p>"
             f"<table><tr><th>Plugin</th><th>Developer</th><th>Kind</th><th>Version</th><th>License</th><th>Platforms</th></tr>{rows}</table>\n")
 

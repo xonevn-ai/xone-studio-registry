@@ -1,13 +1,17 @@
 #!/usr/bin/env python3
-"""Nota theme registry tool (stdlib only).
+"""XONE Studio theme registry tool (stdlib only). Based on nota-daw/nota-themes-registry
+scripts/registry.py (commit 1f61b566), (c) Nota DAW Team and contributors; XONE changes MIT.
 
   validate [ID ...]   check every theme in themes/ (or only the given ids) against the
-                      theme-file rules of the released Nota
+                      theme-file rules of the released XONE Studio
   build [--out DIR]   validate, then write DIR/index.json (what Nota downloads) and index.html
 
-The colour-token catalogue comes from the built-in Studio Dark theme of the released Nota
-(the nota repo's main branch), because every theme must define exactly those tokens. Set
-NOTA_THEME_CATALOGUE to a local theme file (or another URL) to check against a different build.
+The colour-token catalogue is catalogue.json next to themes/: the tokens and translucent tokens of
+the released XONE Studio, read from the built app (tools/app-check). Every theme must define exactly
+those tokens. Set XONE_THEME_CATALOGUE to another catalogue.json, or to a theme file of a build
+(its colour keys are the catalogue), to check against a different build.
+
+XONE's own themes (ids starting with "xone-") come first in the index; the rest follow by name.
 """
 
 from __future__ import annotations
@@ -33,27 +37,34 @@ MIN_ROUNDNESS, MAX_ROUNDNESS = 0, 2
 MIN_STEP, MAX_STEP = 0, 24
 RADIUS_STEPS = {"card", "group", "field", "cell", "valueBar", "switch", "fine"}
 FORMATS = {1, 2, 3}
-# Ids Nota keeps for itself: the built-in themes and the "follow system" choice.
+# Ids the app keeps for itself: the built-in themes and the "follow system" choice.
 RESERVED_IDS = {"system", "studio-dark", "studio-light", "ember-graphite", "ember-paper"}
+CATALOGUE = ROOT / "catalogue.json"
 # Tokens that may be translucent (NotaThemes.AlphaTokens); every other colour must be opaque.
+# Read from catalogue.json by catalogue(); this is the value of XONE Studio 0.1.0.
 ALPHA_TOKENS = {"ShadowBevel", "ShadowPopover", "ShadowModal", "Well", "WellTrack", "KnobTrack",
                 "DeviceSectionEdge", "Bevel"}
+XONE_PREFIX = "xone-"
 TOP_LEVEL = {"formatVersion", "id", "name", "kind", "font", "radius", "colors"}
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 HEX_RE = re.compile(r"^#([0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})$")
-CATALOGUE_URL = "https://raw.githubusercontent.com/nota-daw/nota/main/src/managed/Nota.App/Theme/Themes/studio-dark.json"
-UA = "nota-themes-registry"
+UA = "xone-studio-registry"
 
 
 def catalogue() -> list[str]:
-    source = os.environ.get("NOTA_THEME_CATALOGUE", CATALOGUE_URL)
+    global ALPHA_TOKENS
+    source = os.environ.get("XONE_THEME_CATALOGUE", str(CATALOGUE))
     if "://" in source:
         req = urllib.request.Request(source, headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=30) as r:
             data = json.loads(r.read().decode("utf-8"))
     else:
         data = json.loads(Path(source).read_text(encoding="utf-8"))
-    tokens = list(data["colors"])
+    if "tokens" in data:
+        tokens = list(data["tokens"])
+        ALPHA_TOKENS = set(data.get("translucent", ALPHA_TOKENS))
+    else:
+        tokens = list(data["colors"])
     if not tokens:
         raise SystemExit(f"no colour tokens in {source}")
     return tokens
@@ -102,7 +113,7 @@ def validate_theme(path: Path, tokens: list[str]) -> tuple[list[str], dict | Non
     if not isinstance(tid, str) or not ID_RE.match(tid) or len(tid) > 50:
         err("id must be lowercase letters and digits in dash-separated groups, at most 50 characters")
     elif tid in RESERVED_IDS:
-        err(f"id '{tid}' is reserved for Nota")
+        err(f"id '{tid}' is reserved for the app's built-in themes")
     elif path.stem != tid:
         err(f"file name must be '{tid}.json'")
 
@@ -124,7 +135,7 @@ def validate_theme(path: Path, tokens: list[str]) -> tuple[list[str], dict | Non
         known = set(tokens)
         for key, value in colors.items():
             if key not in known:
-                err(f"colors.{key} is not a Nota colour token")
+                err(f"colors.{key} is not a colour token of XONE Studio")
             elif not isinstance(value, str) or not HEX_RE.match(value):
                 err(f"colors.{key} must be #RRGGBB or #AARRGGBB")
             elif len(value) == 9 and value[1:3].upper() != "FF" and key not in ALPHA_TOKENS:
@@ -198,7 +209,10 @@ def cmd_build(args) -> int:
         for e in errs:
             print("error:", e)
         return 1
-    themes.sort(key=lambda t: (t["name"].lower(), t["id"]))
+    # XONE's own first (dark before light), then everything else by name.
+    themes.sort(key=lambda t: (not t["id"].startswith(XONE_PREFIX),
+                               t["kind"] == "light" if t["id"].startswith(XONE_PREFIX) else False,
+                               t["name"].lower(), t["id"]))
     index = {
         "schema": SCHEMA_VERSION,
         "generated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -224,11 +238,12 @@ def _html(themes: list[dict]) -> str:
         f"<tr><td>{escape(t['name'])}</td><td><code>{escape(t['id'])}</code></td><td>{escape(t['kind'])}</td>"
         f"<td class=s>{swatch(t)}</td></tr>"
         for t in themes)
-    return ("<!doctype html><meta charset=utf-8><title>Nota theme registry</title>"
+    return ("<!doctype html><meta charset=utf-8><title>XONE Studio themes</title>"
             "<style>body{font:14px system-ui;margin:2em}td,th{padding:4px 10px;text-align:left}"
             ".s span{display:inline-block;width:18px;height:18px;border:1px solid #8884}</style>"
-            "<h1>Nota theme registry</h1><p>Community colour themes installable from Nota "
-            "(Settings ▸ Downloads ▸ Themes). Machine-readable: <a href='index.json'>index.json</a>.</p>"
+            "<h1>XONE Studio themes</h1><p>Colour themes installable from XONE Studio "
+            "(Settings ▸ Downloads ▸ Themes). Machine-readable: <a href='index.json'>index.json</a>. "
+            "Based on the Nota theme registry (nota-daw/nota-themes-registry).</p>"
             f"<table><tr><th>Theme</th><th>Id</th><th>Kind</th><th>Colours</th></tr>{rows}</table>\n")
 
 
