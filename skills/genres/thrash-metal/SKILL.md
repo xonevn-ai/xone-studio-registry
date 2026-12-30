@@ -1,6 +1,6 @@
 ---
 name: thrash-metal
-description: How to write thrash metal in Nota with built-in devices - 160-250 BPM fast palm-muted tremolo riffs, skank and double-kick beats, tight high-gain guitars, shouted vocals and shredding solos.
+description: How to write thrash metal in XONE Studio with built-in devices - 160-250 BPM fast palm-muted tremolo riffs, skank and double-kick beats, tight high-gain guitars, shouted vocals and shredding solos.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -44,7 +44,7 @@ Hat    x . x . x . x . x . x . x . x .     crash-ride
 Dbl    x x x x x x x x x x x x x x x x     double-kick 1/16 in sections
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Brass Room* or *Foundry* kit; tight kicks.
+- In XONE Studio, use **Drum Rack** with the *Brass Room* or *Foundry* kit; tight kicks.
 
 ## Bass and harmony
 
@@ -57,7 +57,7 @@ Dbl    x x x x x x x x x x x x x x x x     double-kick 1/16 in sections
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Brass Room* or *Foundry* | tight, double kick |
+| Drums | Drum Rack, kit *Brass Room* or *Foundry* | tight, double kick |
 | Rhythm guitars | recorded, 2–4 takes, through `nota-valve` | `nota-valve.Model` Heavy (5), `nota-valve.Gain` 7, `nota-valve.Middle` 4, `nota-valve.Gate` on |
 | Tightening | `nota-eq-8` before the amp | cut below 120 Hz before distortion |
 | Leads | `nota-valve` | Lead (4), `nota-delay` short |
@@ -67,7 +67,7 @@ Dbl    x x x x x x x x x x x x x x x x     double-kick 1/16 in sections
 
 ## Plug-in alternatives
 
-Nota's built-ins cover amp and effects. No plug-in skill is required.
+XONE Studio's built-ins cover amp and effects. No plug-in skill is required.
 
 ## Arrangement
 

@@ -1,6 +1,6 @@
 ---
 name: cymatics-origin
-description: How to use the free Cymatics Origin in Nota - resample, tape saturation, noise, movement and chorus, with recipes for lo-fi melodies, trap loops, vocals and keys.
+description: How to use the free Cymatics Origin in XONE Studio - resample, tape saturation, noise, movement and chorus, with recipes for lo-fi melodies, trap loops, vocals and keys.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -22,7 +22,7 @@ Choose it for one-knob results on a melody. `nota-vintage` together with `nota-c
 `nota-crush` does the same with separate controls.
 
 **Install:** free of charge, but only from Cymatics (cymatics.fm); its licence does not allow
-redistribution, so it is not in Nota's plug-in store.
+redistribution, so it is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -31,7 +31,7 @@ output.
 
 ## Parameters that matter
 
-Cymatics Origin has no adapter profile in Nota yet. Find each control below by name in the list
+Cymatics Origin has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

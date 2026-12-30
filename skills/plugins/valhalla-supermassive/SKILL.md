@@ -1,6 +1,6 @@
 ---
 name: valhalla-supermassive
-description: How to use the free Valhalla Supermassive in Nota - warped delay networks for huge spaces, with recipes for ambient swells, vocal throws, synced echoes and drones.
+description: How to use the free Valhalla Supermassive in XONE Studio - warped delay networks for huge spaces, with recipes for ambient swells, vocal throws, synced echoes and drones.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -22,7 +22,7 @@ Choose it for sounds larger than any room. `nota-chamber` with shimmer and freez
 built-in for ambient tails, and `nota-delay` with diffusion for soft echoes.
 
 **Install:** free of charge, but only from Valhalla DSP (valhalladsp.com); its licence does not
-allow redistribution, so it is not in Nota's plug-in store.
+allow redistribution, so it is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -31,7 +31,7 @@ Input → pre-delay network of feedback delays → warp turns echoes into reverb
 
 ## Parameters that matter
 
-Valhalla Supermassive has no adapter profile in Nota yet. Find each control below by name in
+Valhalla Supermassive has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

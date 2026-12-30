@@ -1,6 +1,6 @@
 ---
 name: nota-scale
-description: How to keep MIDI in key with Nota Scale — root and scale, custom notes, folding direction, range and Learn.
+description: How to keep MIDI in key with Scale — root and scale, custom notes, folding direction, range and Learn.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: midi, kind: 2, version: 1 }
 ---
 
-# Nota Scale
+# Scale
 
 ## What it is for
 

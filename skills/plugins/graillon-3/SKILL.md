@@ -1,6 +1,6 @@
 ---
 name: graillon-3
-description: How to use Auburn Sounds Graillon 3 in Nota - free live pitch correction and shifting, with recipes for hard tune, octave doubles, robotic voices and light tuning.
+description: How to use Auburn Sounds Graillon 3 in XONE Studio - free live pitch correction and shifting, with recipes for hard tune, octave doubles, robotic voices and light tuning.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,10 +19,10 @@ effects. The free edition corrects and shifts pitch; the full edition adds pitch
 modulation, a doubler and microtuning.
 
 Choose it for its voice effects. `nota-auto-shift` corrects by key or MIDI and shifts formants
-in Nota.
+in XONE Studio.
 
 **Install:** free edition and a paid full edition, from Auburn Sounds (auburnsounds.com). It is
-not in Nota's plug-in store.
+not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -32,7 +32,7 @@ mix.
 
 ## Parameters that matter
 
-Auburn Sounds Graillon 3 has no adapter profile in Nota yet. Find each control below by name in
+Auburn Sounds Graillon 3 has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

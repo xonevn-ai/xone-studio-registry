@@ -1,6 +1,6 @@
 ---
 name: dexed
-description: How to use Dexed, the free DX7-style FM synth, in Nota - loading SysEx banks and editing operators, with recipes for electric pianos, basses, bells and pads.
+description: How to use Dexed, the free DX7-style FM synth, in XONE Studio - loading SysEx banks and editing operators, with recipes for electric pianos, basses, bells and pads.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -18,11 +18,11 @@ A free, open-source (GPL-3.0) FM synthesizer closely modelled on the Yamaha DX7:
 32 algorithms and support for the original's SysEx patch banks. It gives authentic 1980s
 electric pianos, basses, bells and brass.
 
-Choose it for real DX7 patches or six-operator sounds. Nota Operator has four operators and a
+Choose it for real DX7 patches or six-operator sounds. Operator has four operators and a
 filter and is quicker to program from scratch; `nota-keys` is the choice for a struck, not FM,
 electric piano.
 
-**Install:** from Nota's plug-in store (id `dexed`). It loads DX7 SysEx banks (.syx), which are
+**Install:** from XONE Studio's plug-in store (id `dexed`). It loads DX7 SysEx banks (.syx), which are
 a separate download.
 
 ## Signal flow
@@ -34,7 +34,7 @@ operators.
 
 ## Parameters that matter
 
-Dexed has no adapter profile in Nota yet. Find each control below by name in the list
+Dexed has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

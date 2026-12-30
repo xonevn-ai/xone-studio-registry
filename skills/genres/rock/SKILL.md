@@ -1,6 +1,6 @@
 ---
 name: rock
-description: How to write rock in Nota with built-in devices - 100-150 BPM live drums with a backbeat, driven electric guitars through an amp, bass locked to the kick, power chords and riffs, and a band mix.
+description: How to write rock with XONE Studio's built-ins - 100-150 BPM live drums with a backbeat, driven electric guitars through an amp, bass locked to the kick, power chords and riffs, and a band mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -52,7 +52,7 @@ Ride   x . x . x . x . x . x . x . x .     ride or open hat in choruses; crash o
 - **Fills:** a tom or snare fill on the last beat of every 4th or 8th bar; a crash on the
   next downbeat.
 - **Sound:** an acoustic kit with room ambience; the snare big and bright.
-- In Nota, use **Nota Drum Rack** with the *Brass Room* (live rock kit in a big room) or
+- In XONE Studio, use **Drum Rack** with the *Brass Room* (live rock kit in a big room) or
   *Atelier* kit; humanise with `nota-random` (`nota-random.timingMaxMs` 5, `nota-random.velocityRange` 15).
 
 ## Bass and harmony
@@ -68,12 +68,12 @@ Ride   x . x . x . x . x . x . x . x .     ride or open hat in choruses; crash o
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Brass Room* or *Atelier* | humanised |
+| Drums | Drum Rack, kit *Brass Room* or *Atelier* | humanised |
 | Guitars | recorded DI guitar (or a sampled guitar in `nota-mosaic`) through `nota-valve` | rhythm: `nota-valve.Model` Rock (3), `nota-valve.Gain` 5–7; lead: Lead (4), `nota-valve.Gain` 7–8, `nota-valve.Gate` on |
 | Guitar cabinet | `nota-valve` | `nota-valve.Cab On` on, `nota-valve.Mic` on-axis for bite |
 | Double-tracking | two guitar takes panned hard left and right | different `nota-valve.Mic Position` for each |
 | Bass | recorded bass or `nota-sampler` through `nota-valve` | `nota-valve.Model` Bass (6), `nota-valve.Mix` 0.5 |
-| Organ and keys | Nota Volt (organ-like) or `nota-keys` | `nota-keys.model` Reed for a Wurlitzer |
+| Organ and keys | Volt (organ-like) or `nota-keys` | `nota-keys.model` Reed for a Wurlitzer |
 | Drum bus | `nota-compressor` | `nota-compressor.Ratio` 4:1, parallel via `nota-compressor.Mix` 40 % |
 | Vocal | `nota-compressor`, `nota-eq-8`, `nota-dynamic-eq` | strong compression, presence at 3–5 kHz |
 | Space | `nota-reverb` on returns | room on drums, plate on vocals |
@@ -81,7 +81,7 @@ Ride   x . x . x . x . x . x . x . x .     ride or open hat in choruses; crash o
 
 ## Plug-in alternatives
 
-Nota's built-ins cover amp and effects. Guitar amp, cabinet impulse and drum sampler
+XONE Studio's built-ins cover amp and effects. Guitar amp, cabinet impulse and drum sampler
 plug-ins are common in rock. No plug-in skill is required.
 
 ## Arrangement

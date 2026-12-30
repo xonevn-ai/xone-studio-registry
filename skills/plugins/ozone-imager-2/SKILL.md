@@ -1,6 +1,6 @@
 ---
 name: ozone-imager-2
-description: How to use the free iZotope Ozone Imager 2 in Nota - width and stereoize with metering, with recipes for synths, buses, mono sources and mono-safe masters.
+description: How to use the free iZotope Ozone Imager 2 in XONE Studio - width and stereoize with metering, with recipes for synths, buses, mono sources and mono-safe masters.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ Choose it for the visual meters. `nota-utility` has width, mono below a frequenc
 with named values, and is safer on low end.
 
 **Install:** free of charge, but only from iZotope (izotope.com); its licence does not allow
-redistribution, so it is not in Nota's plug-in store.
+redistribution, so it is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ Input → width by mid/side level → optional stereoize (two modes: delay-based
 
 ## Parameters that matter
 
-iZotope Ozone Imager 2 has no adapter profile in Nota yet. Find each control below by name in
+iZotope Ozone Imager 2 has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

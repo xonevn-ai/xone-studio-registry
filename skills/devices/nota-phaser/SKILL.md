@@ -1,6 +1,6 @@
 ---
 name: nota-phaser
-description: How to get classic and modern phasing from Nota Phaser — stages, sweep range, feedback and sync — and what to listen for.
+description: How to get classic and modern phasing from Phaser — stages, sweep range, feedback and sync — and what to listen for.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: audio, kind: 24, version: 1 }
 ---
 
-# Nota Phaser
+# Phaser
 
 ## What it is for
 

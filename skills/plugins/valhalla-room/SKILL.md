@@ -1,6 +1,6 @@
 ---
 name: valhalla-room
-description: How to use Valhalla Room in Nota - separate early and late reverb with damping, with recipes for drum rooms, vocals, orchestral halls, ambience and depth layers.
+description: How to use Valhalla Room in XONE Studio - separate early and late reverb with damping, with recipes for drum rooms, vocals, orchestral halls, ambience and depth layers.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -20,7 +20,7 @@ sections. It places sounds in a believable space and has modulated modes for big
 Choose it for natural depth in a mix. `nota-reverb` with its early reflections and
 `nota-chamber` with impulse responses cover this.
 
-**Install:** commercial, from Valhalla DSP (valhalladsp.com) only. It is not in Nota's plug-in
+**Install:** commercial, from Valhalla DSP (valhalladsp.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -31,7 +31,7 @@ mix.
 
 ## Parameters that matter
 
-Valhalla Room has no adapter profile in Nota yet. Find each control below by name in the list
+Valhalla Room has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

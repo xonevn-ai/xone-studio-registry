@@ -1,6 +1,6 @@
 ---
 name: cytomic-the-glue
-description: How to use Cytomic The Glue in Nota - a circuit-modelled console bus compressor with range and clipper, with recipes for mix glue, drums, parallel smash and ducking.
+description: How to use Cytomic The Glue in XONE Studio - a circuit-modelled console bus compressor with range and clipper, with recipes for mix glue, drums, parallel smash and ducking.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,9 +19,9 @@ range, dry/wet mix, side-chain filter, external side-chain, a soft peak clipper 
 oversampling.
 
 Choose it for accurate behaviour of that circuit. `nota-compressor` with the glue character,
-range and mix gives a near result in Nota.
+range and mix gives a near result in XONE Studio.
 
-**Install:** commercial, from Cytomic (cytomic.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from Cytomic (cytomic.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ clipper → dry/wet → output.
 
 ## Parameters that matter
 
-Cytomic The Glue has no adapter profile in Nota yet. Find each control below by name in the
+Cytomic The Glue has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

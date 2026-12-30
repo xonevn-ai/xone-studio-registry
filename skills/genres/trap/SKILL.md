@@ -1,6 +1,6 @@
 ---
 name: trap
-description: How to write trap in Nota with built-in devices - 130-170 BPM half-time beats, rolling hi-hat triplets and 1/32 rolls, long gliding 808s, sparse dark melodies and a loud, low-heavy mix.
+description: How to write trap in XONE Studio with built-in devices - 130-170 BPM half-time beats, rolling hi-hat triplets and 1/32 rolls, long gliding 808s, sparse dark melodies and a loud, low-heavy mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -46,7 +46,7 @@ OH     . . . . . . . . . . . . . . x .
 
 - **Hat rolls:** change rate inside a bar (1/8 → 1/16T → 1/32), with pitch and velocity ramps.
 - **Snare:** layered clap and snare; a rim or snap on ghost positions.
-- In Nota, use **Nota Drum Rack** or **Nota Rhythm** with the *Neon* (modern, tuned 808) kit.
+- In XONE Studio, use **Drum Rack** or **Rhythm** with the *Neon* (modern, tuned 808) kit.
   `nota-arp` step lanes can write ratchets for rolls (`nota-arp.step[13].ratchet` 2–4).
 
 ## Bass and harmony
@@ -62,11 +62,11 @@ OH     . . . . . . . . . . . . . . x .
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack or Nota Rhythm, kit *Neon* | straight, hat rolls |
+| Drums | Drum Rack or Rhythm, kit *Neon* | straight, hat rolls |
 | 808 | `nota-sampler` with an 808 one-shot | `nota-sampler.voices` mono, `nota-sampler.glideMs` 60–100, `nota-sampler.releaseMs` long |
 | 808 distortion | `nota-forge` | `nota-forge.routing` Multiband, mids driven for audibility on phones |
-| Bells and plucks | `nota-physical` or Nota Operator | bright, short |
-| Dark pads and choirs | Nota Aurora or `nota-mosaic` with a choir multisample | slow attack |
+| Bells and plucks | `nota-physical` or Operator | bright, short |
+| Dark pads and choirs | Aurora or `nota-mosaic` with a choir multisample | slow attack |
 | Melody variations | `nota-scale` | `nota-scale.scale` minor or phrygian |
 | Vocal | `nota-auto-shift` | key set, `nota-auto-shift.Speed` fast for the modern autotune sound |
 | Space | `nota-reverb` and `nota-delay` | wide reverbs on melodies; 1/8 dotted delays |
@@ -74,7 +74,7 @@ OH     . . . . . . . . . . . . . . x .
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

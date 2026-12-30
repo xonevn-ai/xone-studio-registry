@@ -1,6 +1,6 @@
 ---
 name: nota-mosaic
-description: How to shape a Nota Mosaic multisample instrument — voices, release samples, velocity, envelope, filter — and inspect its zones.
+description: How to shape a Mosaic multisample instrument — voices, release samples, velocity, envelope, filter — and inspect its zones.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: instrument, kind: 17, version: 1 }
 ---
 
-# Nota Mosaic
+# Mosaic
 
 ## What it is for
 

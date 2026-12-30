@@ -1,6 +1,6 @@
 ---
 name: amapiano
-description: How to write amapiano in Nota with built-in devices - 110-115 BPM South African house with gliding log-drum basslines, shakers, jazzy piano chords, soft pads and airy vocals.
+description: How to write amapiano in XONE Studio with built-in devices - 110-115 BPM South African house with gliding log-drum basslines, shakers, jazzy piano chords, soft pads and airy vocals.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -44,7 +44,7 @@ Log    x . . x . . x . . . x . . x . .     log drum bass pattern, pitched and gl
 Perc   . . x . . . . x . . x . . . . x     congas, wood blocks
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Lagoon* (amapiano log drums) kit; Swing 56 %.
+- In XONE Studio, use **Drum Rack** with the *Lagoon* (amapiano log drums) kit; Swing 56 %.
 
 ## Bass and harmony
 
@@ -57,16 +57,16 @@ Perc   . . x . . . . x . . x . . . . x     congas, wood blocks
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums and log drum | Nota Drum Rack, kit *Lagoon* | Swing 56 % |
+| Drums and log drum | Drum Rack, kit *Lagoon* | Swing 56 % |
 | Log drum as an instrument | `nota-sampler` with the log-drum one-shot | `nota-sampler.voices` mono, `nota-sampler.glideMs` 40–80, `nota-sampler.pitchKeytrackPercent` 100 |
 | Log drum drive | `nota-forge` | `nota-forge.stage[1].type` Tube, light |
 | Piano | `nota-mosaic` with a piano, or `nota-keys` | jazzy voicings |
-| Pads | Nota Aurora | soft |
+| Pads | Aurora | soft |
 | Vocal | `nota-reverb`, `nota-delay` | airy |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

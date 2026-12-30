@@ -1,6 +1,6 @@
 ---
 name: bx-console-ssl-4000-e
-description: How to use bx_console SSL 4000 E in Nota - a modelled 1980s console channel with channel variation, with recipes for punchy drums, rock vocals, bass and guitars.
+description: How to use bx_console SSL 4000 E in XONE Studio - a modelled 1980s console channel with channel variation, with recipes for punchy drums, rock vocals, bass and guitars.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ rock, pop and hip-hop mixes a forward, punchy tone.
 Choose it for colour from the console itself. For clean processing with the same sections, use
 `nota-eq-8`, `nota-compressor` and `nota-shutter`.
 
-**Install:** commercial, from Plugin Alliance (plugin-alliance.com) only. It is not in Nota's
+**Install:** commercial, from Plugin Alliance (plugin-alliance.com) only. It is not in XONE Studio's
 plug-in store.
 
 ## Signal flow
@@ -31,7 +31,7 @@ THD and noise → output fader. Side-chain filters are available for the dynamic
 
 ## Parameters that matter
 
-bx_console SSL 4000 E has no adapter profile in Nota yet. Find each control below by name in
+bx_console SSL 4000 E has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

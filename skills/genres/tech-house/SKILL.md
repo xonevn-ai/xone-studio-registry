@@ -1,6 +1,6 @@
 ---
 name: tech-house
-description: How to write tech house in Nota with built-in devices - 124-128 BPM rolling four-on-the-floor, tight percussion grooves, a punchy rolling bassline, sparse stabs and vocal chops.
+description: How to write tech house in XONE Studio with built-in devices - 124-128 BPM rolling four-on-the-floor, tight percussion grooves, a punchy rolling bassline, sparse stabs and vocal chops.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -51,7 +51,7 @@ Perc2  . . . . . . . . . . x . . . . .     a sparse shaker or snap
 - **Percussion:** the main source of groove — 2–4 syncopated layers that interlock; each
   change every 8–16 bars.
 - **Fills:** a percussion roll or a reversed hit into a new section; avoid big snare builds.
-- In Nota, use **Nota Rhythm** with the *Kompakt* or *Pixel* (minimal) kit; tighten decays.
+- In XONE Studio, use **Rhythm** with the *Kompakt* or *Pixel* (minimal) kit; tighten decays.
 
 ## Bass and harmony
 
@@ -66,10 +66,10 @@ Perc2  . . . . . . . . . . x . . . . .     a sparse shaker or snap
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Rhythm, kit *Kompakt* or *Pixel* | short decays, Swing 54 % |
-| Bass | Nota Volt, saw or square through a 24 dB low-pass | Mono, fast filter envelope, a little glide |
+| Drums | Rhythm, kit *Kompakt* or *Pixel* | short decays, Swing 54 % |
+| Bass | Volt, saw or square through a 24 dB low-pass | Mono, fast filter envelope, a little glide |
 | Bass grit | `nota-forge` on the bass | `nota-forge.routing` Multiband, `nota-forge.stage[2].drivePercent` 40 (mids only) |
-| Stabs | Nota Volt or Nota Operator | short, filtered with `nota-auto-filter` |
+| Stabs | Volt or Operator | short, filtered with `nota-auto-filter` |
 | Vocal chops | `nota-sampler` | `nota-sampler.trimSilence`, `nota-sampler.releaseMs` short |
 | Glitch moments | `nota-beat-repeat` on a vocal or percussion | `nota-beat-repeat.Chance` low, `nota-beat-repeat.Grid` 1/16 |
 | Space | `nota-reverb` on a return | short room, `nota-reverb.Low Cut` 400 Hz |
@@ -78,7 +78,7 @@ Perc2  . . . . . . . . . . x . . . . .     a sparse shaker or snap
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the whole palette. A dedicated bass synth plug-in can replace Nota Volt
+XONE Studio's built-ins cover the whole palette. A dedicated bass synth plug-in can replace Volt
 for the bassline. No plug-in skill is required.
 
 ## Arrangement

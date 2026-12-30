@@ -1,6 +1,6 @@
 ---
 name: auto-tune-pro-11
-description: How to use Antares Auto-Tune Pro 11 in Nota - key, retune speed and humanize, graph mode and harmonies, with recipes for natural, pop, hard-tuned and doubled vocals.
+description: How to use Antares Auto-Tune Pro 11 in XONE Studio - key, retune speed and humanize, graph mode and harmonies, with recipes for natural, pop, hard-tuned and doubled vocals.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -18,9 +18,9 @@ The standard real-time pitch corrector. Auto mode moves notes to a scale at a ch
 Graph mode edits single notes. Version 11 adds a harmony player and multi-view.
 
 Choose it for its known hard-tune sound or for note editing. `nota-auto-shift` has key, scale,
-speed, humanize, formant and MIDI control in Nota.
+speed, humanize, formant and MIDI control in XONE Studio.
 
-**Install:** commercial, from Antares (antarestech.com) only. It is not in Nota's plug-in
+**Install:** commercial, from Antares (antarestech.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -30,7 +30,7 @@ and throat, vibrato → harmonies → output.
 
 ## Parameters that matter
 
-Antares Auto-Tune Pro 11 has no adapter profile in Nota yet. Find each control below by name in
+Antares Auto-Tune Pro 11 has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

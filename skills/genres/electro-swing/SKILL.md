@@ -1,6 +1,6 @@
 ---
 name: electro-swing
-description: How to write electro swing in Nota with built-in devices - 115-130 BPM swung house beats under 1920s-40s jazz, brass and clarinet riffs, walking or slap bass, chopped vintage vocals and crackle.
+description: How to write electro swing with XONE Studio's built-ins - 115-130 BPM swung house beats under 1920s-40s jazz, brass and clarinet riffs, walking or slap bass, chopped vintage vocals and crackle.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -47,7 +47,7 @@ Ride   x . . . x . . x x . . . x . . x
 ```
 
 - **Sounds:** a modern punchy kick under vintage-sounding snares, rides and brushes.
-- In Nota, use **Nota Drum Rack** or **Nota Rhythm** with the *Velvet* (jazz brushes) kit,
+- In XONE Studio, use **Drum Rack** or **Rhythm** with the *Velvet* (jazz brushes) kit,
   layered with *Kompakt* for the kick.
 
 ## Bass and harmony
@@ -64,11 +64,11 @@ Ride   x . . . x . . x x . . . x . . x
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack or Nota Rhythm, kit *Velvet* plus a house kick | Swing 64–66 % |
+| Drums | Drum Rack or Rhythm, kit *Velvet* plus a house kick | Swing 64–66 % |
 | Vintage samples | `nota-sampler` | Slice a phrase; `nota-sampler.detectRoot` for tuning |
 | Piano | `nota-mosaic` with a piano program, or `nota-keys` | short stride chords |
-| Brass and clarinet | `nota-sampler` with brass hits, or Nota Volt (bright saw, filter envelope) | short stabs |
-| Upright bass | `nota-sampler` with an upright bass sample, or Nota Volt (triangle, fast decay) | `nota-sampler.releaseMs` short, `nota-sampler.velocityPercent` 60–80 |
+| Brass and clarinet | `nota-sampler` with brass hits, or Volt (bright saw, filter envelope) | short stabs |
+| Upright bass | `nota-sampler` with an upright bass sample, or Volt (triangle, fast decay) | `nota-sampler.releaseMs` short, `nota-sampler.velocityPercent` 60–80 |
 | Gramophone sound | `nota-vintage` | `nota-vintage.Crackle` medium, `nota-vintage.Noise` low, `nota-vintage.Tone` narrow band |
 | Telephone filter | `nota-auto-filter` or `nota-eq-8` on vocals | band-pass 500 Hz–3 kHz |
 | Swing in MIDI | `nota-arp` groove | `nota-arp.swingPercent` 60–66 on arpeggiated parts |
@@ -77,7 +77,7 @@ Ride   x . . . x . . x x . . . x . . x
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. Sampled brass, upright bass and piano plug-ins add
+XONE Studio's built-ins cover the palette. Sampled brass, upright bass and piano plug-ins add
 realism. No plug-in skill is required.
 
 ## Arrangement

@@ -1,6 +1,6 @@
 ---
 name: edm
-description: How to write mainstream EDM (big room and festival progressive) in Nota with built-in devices - 124-130 BPM build-ups, drops with huge leads, supersaws, risers, sidechain and loud festival masters.
+description: How to write mainstream EDM (big room and festival progressive) with XONE Studio's built-ins - 124-130 BPM build-ups, drops with huge leads, supersaws, risers, sidechain and loud festival masters.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -48,7 +48,7 @@ Snare  x . . . x . . . x . x . x x x x     build-up roll: 1/4 → 1/8 → 1/16 �
 ```
 
 - Big room drops use tom-like kick patterns and a short, punchy lead.
-- In Nota, use **Nota Rhythm** or **Nota Drum Rack** with the *Kompakt*, *Neon* or *Titan*
+- In XONE Studio, use **Rhythm** or **Drum Rack** with the *Kompakt*, *Neon* or *Titan*
   kit (for impacts and percussion).
 
 ## Bass and harmony
@@ -63,19 +63,19 @@ Snare  x . . . x . . . x . x . x x x x     build-up roll: 1/4 → 1/8 → 1/16 �
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Rhythm or Nota Drum Rack, kit *Kompakt*, *Neon* or *Titan* | straight |
-| Supersaw chords and leads | Nota Volt (7-voice unison) or Nota Aurora | wide, bright |
-| Big room lead | Nota Volt (detuned square and saw) with `nota-forge` | short decay, `nota-forge.amountDb` 10 |
-| Risers | Nota Volt noise through `nota-auto-filter` | `nota-auto-filter.Freq` rising over the build |
+| Drums | Rhythm or Drum Rack, kit *Kompakt*, *Neon* or *Titan* | straight |
+| Supersaw chords and leads | Volt (7-voice unison) or Aurora | wide, bright |
+| Big room lead | Volt (detuned square and saw) with `nota-forge` | short decay, `nota-forge.amountDb` 10 |
+| Risers | Volt noise through `nota-auto-filter` | `nota-auto-filter.Freq` rising over the build |
 | Build effects | `nota-beat-repeat` | stutters in the last bar of the build |
 | Sidechain pump | `nota-compressor` keyed from the kick, or `nota-shutter` pattern | heavy, release 100–150 ms |
-| Bass | Nota Volt | Mono, off-beat |
+| Bass | Volt | Mono, off-beat |
 | Vocal | `nota-auto-shift`, `nota-compressor` | |
 | Space | `nota-reverb` and `nota-delay` | big hall on leads in breakdowns, drier in drops |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. Supersaw and wavetable synth plug-ins are popular for
+XONE Studio's built-ins cover the palette. Supersaw and wavetable synth plug-ins are popular for
 leads. No plug-in skill is required.
 
 ## Arrangement

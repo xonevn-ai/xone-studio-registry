@@ -1,6 +1,6 @@
 ---
 name: fabfilter-pro-c-2
-description: How to use FabFilter Pro-C 2 in Nota - eight styles, side-chain EQ and range, with recipes for vocals, drum punch, bus glue, ducking and mastering.
+description: How to use FabFilter Pro-C 2 in XONE Studio - eight styles, side-chain EQ and range, with recipes for vocals, drum punch, bus glue, ducking and mastering.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ Choose it for its styles and display. `nota-compressor` has five characters, sid
 filters, range, hold and external key, and covers the same recipes.
 
 **Install:** commercial, from FabFilter (fabfilter.com) only. Pro-C 3 is the current version;
-this skill targets Pro-C 2. It is not in Nota's plug-in store.
+this skill targets Pro-C 2. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ ratio, knee, range) → attack, hold and release → wet and dry gain → output
 
 ## Parameters that matter
 
-FabFilter Pro-C 2 has no adapter profile in Nota yet. Find each control below by name in the
+FabFilter Pro-C 2 has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

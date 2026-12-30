@@ -1,6 +1,6 @@
 ---
 name: psychedelic-rock
-description: How to write psychedelic rock in Nota with built-in devices - 70-130 BPM hypnotic grooves, fuzz and phased guitars, modal drones, swirling organ, tape echo and long jams.
+description: How to write psychedelic rock in XONE Studio with built-in devices - 70-130 BPM hypnotic grooves, fuzz and phased guitars, modal drones, swirling organ, tape echo and long jams.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -44,7 +44,7 @@ Hat    x . x . x . x . x . x . x . x .
 Tom    . . . . . . . . . . . . x . x x     tom-heavy grooves in jams
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Brass Room* or *Micron* kit; `nota-flanger` on
+- In XONE Studio, use **Drum Rack** with the *Brass Room* or *Micron* kit; `nota-flanger` on
   the drum bus for jet sweeps.
 
 ## Bass and harmony
@@ -58,10 +58,10 @@ Tom    . . . . . . . . . . . . x . x x     tom-heavy grooves in jams
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Brass Room* or *Micron* | |
+| Drums | Drum Rack, kit *Brass Room* or *Micron* | |
 | Fuzz guitar | recorded guitar through `nota-forge` and `nota-valve` | `nota-forge.stage[1].type` Fuzz; `nota-valve.Model` Rock (3) |
 | Phaser and flanger | `nota-phaser`, `nota-flanger` | slow sweeps on guitars, organ and drums |
-| Organ | Nota Volt with `nota-orbit` | rotary-style tremolo |
+| Organ | Volt with `nota-orbit` | rotary-style tremolo |
 | Tape echo | `nota-delay` | `nota-delay.Tape Mode` on, `nota-delay.Feedback` 60–80 %, automated |
 | Stereo movement | `nota-orbit` | auto-pan |
 | Reverse effects | `nota-sampler` | `nota-sampler.reverse` on a cymbal or vocal |
@@ -70,7 +70,7 @@ Tom    . . . . . . . . . . . . x . x x     tom-heavy grooves in jams
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

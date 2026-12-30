@@ -1,6 +1,6 @@
 ---
 name: nota-delay
-description: How to use Nota Delay for synced echoes, ping-pong, slapback and tape-style feedback, and how to keep repeats out of the way.
+description: How to use Delay for synced echoes, ping-pong, slapback and tape-style feedback, and how to keep repeats out of the way.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: audio, kind: 3, version: 1 }
 ---
 
-# Nota Delay
+# Delay
 
 ## What it is for
 

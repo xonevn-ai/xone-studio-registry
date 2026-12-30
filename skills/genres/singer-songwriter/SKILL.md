@@ -1,6 +1,6 @@
 ---
 name: singer-songwriter
-description: How to record acoustic and singer-songwriter music in Nota with built-in devices - one voice and guitar or piano, lyric-first songs, natural tone, sparse added parts and a warm, dynamic mix.
+description: How to record acoustic and singer-songwriter music in XONE Studio with built-in devices - one voice and guitar or piano, lyric-first songs, natural tone, sparse added parts and a warm, dynamic mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -43,7 +43,7 @@ Kick   x . . . . . . . x . . . . . . .     a soft kick or a foot stomp
 Shaker x . x . x . x . x . x . x . x .
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Terra* or *Velvet* kit; very soft.
+- In XONE Studio, use **Drum Rack** with the *Terra* or *Velvet* kit; very soft.
 
 ## Bass and harmony
 
@@ -65,7 +65,7 @@ Shaker x . x . x . x . x . x . x . x .
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects; voice and instrument are recorded. No plug-in skill is
+XONE Studio's built-ins cover the effects; voice and instrument are recorded. No plug-in skill is
 required.
 
 ## Arrangement

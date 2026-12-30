@@ -1,6 +1,6 @@
 ---
 name: waves-j37-tape
-description: How to use Waves Abbey Road J37 in Nota - tape formula, speed, bias and delay, with recipes for vocals, drums, mix bus, slapback and wobble.
+description: How to use Waves Abbey Road J37 in XONE Studio - tape formula, speed, bias and delay, with recipes for vocals, drums, mix bus, slapback and wobble.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -20,7 +20,7 @@ formulas, two speeds, bias, wow and flutter and a tape delay.
 Choose it for that machine's colour. `nota-vintage` in reel mode with drive and wow, plus
 `nota-delay` in tape mode, is the built-in pair.
 
-**Install:** commercial, from Waves (waves.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from Waves (waves.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -29,7 +29,7 @@ feedback or sync) → output.
 
 ## Parameters that matter
 
-Waves Abbey Road J37 has no adapter profile in Nota yet. Find each control below by name in the
+Waves Abbey Road J37 has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

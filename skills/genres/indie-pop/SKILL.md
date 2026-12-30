@@ -1,6 +1,6 @@
 ---
 name: indie-pop
-description: How to write indie pop in Nota with built-in devices - 90-130 BPM jangly guitars, warm analog synths, live-feel drums, melodic bass, intimate vocals and a lo-fi-to-polished DIY sound.
+description: How to write indie pop in XONE Studio with built-in devices - 90-130 BPM jangly guitars, warm analog synths, live-feel drums, melodic bass, intimate vocals and a lo-fi-to-polished DIY sound.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -46,7 +46,7 @@ Shaker x x x x x x x x x x x x x x x x     soft, human
 ```
 
 - Live drum sounds, roomy and slightly compressed; or a vintage drum machine in bedroom pop.
-- In Nota, use **Nota Drum Rack** with the *Atelier* (acoustic studio) or *Micron* kit;
+- In XONE Studio, use **Drum Rack** with the *Atelier* (acoustic studio) or *Micron* kit;
   `nota-random` (`nota-random.timingMaxMs` 5–8, `nota-random.velocityRange` 12) for a played feel.
 
 ## Bass and harmony
@@ -61,19 +61,19 @@ Shaker x x x x x x x x x x x x x x x x     soft, human
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Atelier* or *Micron* | humanised |
+| Drums | Drum Rack, kit *Atelier* or *Micron* | humanised |
 | Guitars | recorded or sampled guitar through `nota-valve` | `nota-valve.Model` Clean (0), `nota-valve.Gain` 2–3, `nota-valve.Bright` on |
 | Jangle | `nota-chorus` on guitars | `nota-chorus.mode` Classic, `nota-chorus.mixPercent` 30 |
-| Analog synths | Nota Pentad or Nota Volt | warm saw pads, mono leads |
+| Analog synths | Pentad or Volt | warm saw pads, mono leads |
 | Keys | `nota-keys` | `nota-keys.model` Suitcase or Reed |
-| Bass | `nota-sampler` with a bass guitar, or Nota Volt | short release |
+| Bass | `nota-sampler` with a bass guitar, or Volt | short release |
 | Tape warmth | `nota-vintage` on the bus | `nota-vintage.Wow` low, `nota-vintage.Drive` low |
 | Space | `nota-reverb` on a return | room or spring-like plate |
 | Echoes | `nota-delay` on guitars | 1/8 dotted, `nota-delay.Tape Mode` on |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette; guitars are usually recorded. No plug-in skill is required.
+XONE Studio's built-ins cover the palette; guitars are usually recorded. No plug-in skill is required.
 
 ## Arrangement
 

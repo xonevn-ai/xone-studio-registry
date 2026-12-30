@@ -1,6 +1,6 @@
 ---
 name: reggae
-description: How to write reggae in Nota with built-in devices - 60-90 BPM one-drop grooves, off-beat guitar skank and organ bubble, deep melodic bass, dub-style delays and spring reverb, and conscious vocals.
+description: How to write reggae with XONE Studio's built-ins - 60-90 BPM one-drop grooves, off-beat guitar skank and organ bubble, deep melodic bass, dub-style delays and spring reverb, and conscious vocals.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -45,7 +45,7 @@ Skank  . . . . x . . . . . . . x . . .     guitar chop on 2 and 4 (off-beats of 
 ```
 
 - **Rockers** and **steppers** variants put the kick on more beats.
-- In Nota, use **Nota Drum Rack** or **Nota Rhythm** with the *Yard* kit.
+- In XONE Studio, use **Drum Rack** or **Rhythm** with the *Yard* kit.
 
 ## Bass and harmony
 
@@ -59,17 +59,17 @@ Skank  . . . . x . . . . . . . x . . .     guitar chop on 2 and 4 (off-beats of 
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack or Nota Rhythm, kit *Yard* | Swing 56 % |
+| Drums | Drum Rack or Rhythm, kit *Yard* | Swing 56 % |
 | Skank guitar | recorded through `nota-valve` | `nota-valve.Model` Clean (0), `nota-valve.Bass` 2, short, bright |
-| Organ bubble | Nota Volt with `nota-orbit` | short chords |
-| Bass | Nota Volt (sine-triangle) or `nota-sampler` | deep, low-passed |
+| Organ bubble | Volt with `nota-orbit` | short chords |
+| Bass | Volt (sine-triangle) or `nota-sampler` | deep, low-passed |
 | Dub delay | `nota-delay` | `nota-delay.Tape Mode` on, `nota-delay.Feedback` 60–75 %, 3/16 or 1/4 dotted, automated sends |
 | Spring reverb | `nota-reverb` | short, bright |
 | Dub filter | `nota-auto-filter` | sweeps on sends |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

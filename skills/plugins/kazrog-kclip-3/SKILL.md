@@ -1,6 +1,6 @@
 ---
 name: kazrog-kclip-3
-description: How to use Kazrog KClip 3 in Nota - eight clipping modes, multiband and mid/side, with recipes for loud masters, guitars, drums and bass and for clean results.
+description: How to use Kazrog KClip 3 in XONE Studio - eight clipping modes, multiband and mid/side, with recipes for loud masters, guitars, drums and bass and for clean results.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -20,7 +20,7 @@ optional multiband and mid/side operation, high oversampling and loudness meteri
 Choose it for final loudness when a colour is wanted from the clipper. For limiting and
 metering `nota-ceiling` follows it.
 
-**Install:** commercial, from Kazrog (kazrog.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from Kazrog (kazrog.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -29,7 +29,7 @@ output.
 
 ## Parameters that matter
 
-Kazrog KClip 3 has no adapter profile in Nota yet. Find each control below by name in the list
+Kazrog KClip 3 has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

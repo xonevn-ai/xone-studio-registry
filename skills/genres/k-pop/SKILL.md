@@ -1,6 +1,6 @@
 ---
 name: k-pop
-description: How to write K-pop in Nota with built-in devices - 90-130 BPM genre-switching songs, rap verses, a chant-like hook, a dance break, dense layered production and a loud, bright master.
+description: How to write K-pop in XONE Studio with built-in devices - 90-130 BPM genre-switching songs, rap verses, a chant-like hook, a dance break, dense layered production and a loud, bright master.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -48,7 +48,7 @@ Hat    x x x x x x x x x x x x r r r r     trap rolls in rap sections
 ```
 
 - Each section can use a different kit; layer kicks for weight.
-- In Nota, use **Nota Drum Rack** with the *Neon*, *Hyper* or *Kompakt* kits — one Drum Rack
+- In XONE Studio, use **Drum Rack** with the *Neon*, *Hyper* or *Kompakt* kits — one Drum Rack
   per section style.
 
 ## Bass and harmony
@@ -64,9 +64,9 @@ Hat    x x x x x x x x x x x x r r r r     trap rolls in rap sections
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kits *Neon*, *Hyper*, *Kompakt* | one rack per section style |
-| 808 | `nota-sampler` with an 808, or Nota Volt | `nota-sampler.glideMs` 50, `nota-forge` for grit |
-| Synth stabs and leads | Nota Volt or Nota Aurora | bright, unison |
+| Drums | Drum Rack, kits *Neon*, *Hyper*, *Kompakt* | one rack per section style |
+| 808 | `nota-sampler` with an 808, or Volt | `nota-sampler.glideMs` 50, `nota-forge` for grit |
+| Synth stabs and leads | Volt or Aurora | bright, unison |
 | Brass hits | `nota-sampler` with brass one-shots | short |
 | Vocal tuning | `nota-auto-shift` | tight correction, `nota-auto-shift.Speed` fast |
 | Vocal chain | `nota-compressor`, `nota-dynamic-eq`, `nota-eq-8` | bright and present |
@@ -75,7 +75,7 @@ Hat    x x x x x x x x x x x x r r r r     trap rolls in rap sections
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

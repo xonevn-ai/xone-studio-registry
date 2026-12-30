@@ -1,6 +1,6 @@
 ---
 name: doom-metal
-description: How to write doom metal in Nota with built-in devices - 50-80 BPM crushing slow riffs, down-tuned fuzz guitars, huge drums with space, sorrowful melodies, clean or growled vocals and a thick mix.
+description: How to write doom metal with XONE Studio's built-ins - 50-80 BPM crushing slow riffs, down-tuned fuzz guitars, huge drums with space, sorrowful melodies, clean or growled vocals and a thick mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -44,7 +44,7 @@ Ride   x . . . x . . . x . . . x . . .     crash-ride wash
 ```
 
 - Big, roomy, slow drums; long cymbal sustain.
-- In Nota, use **Nota Drum Rack** with the *Brass Room* kit, extra room reverb.
+- In XONE Studio, use **Drum Rack** with the *Brass Room* kit, extra room reverb.
 
 ## Bass and harmony
 
@@ -57,16 +57,16 @@ Ride   x . . . x . . . x . . . x . . .     crash-ride wash
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Brass Room* | heavy room |
+| Drums | Drum Rack, kit *Brass Room* | heavy room |
 | Fuzz guitars | recorded through `nota-forge` and `nota-valve` | `nota-forge.stage[1].type` Fuzz; `nota-valve.Model` Heavy (5), `nota-valve.Bass` 7, `nota-valve.Middle` 6 |
 | Bass | recorded bass through `nota-forge` | fuzzy, thick |
-| Organ or synth | Nota Volt | drones |
+| Organ or synth | Volt | drones |
 | Vocal | `nota-reverb`, `nota-delay` | long tails |
 | Space | `nota-reverb` | big hall |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

@@ -1,6 +1,6 @@
 ---
 name: ob-xd
-description: How to use discoDSP OB-Xd in Nota - an Oberheim-style poly with voice variation, with recipes for brass, pads, sync leads and synth-pop chords.
+description: How to use discoDSP OB-Xd in XONE Studio - an Oberheim-style poly with voice variation, with recipes for brass, pads, sync leads and synth-pop chords.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -18,12 +18,12 @@ A virtual analog synthesizer inspired by the big American polysynths of the earl
 oscillators per voice, a filter that sweeps between types and per-voice variation that makes
 chords loose and wide. It suits synth-pop, synthwave, rock and R&B.
 
-Choose it for that particular brass and pad sound. `nota-twin` and Nota Pentad are the built-in
-analog polys. OB-Xf, a community successor of the same design, is in Nota's plug-in store (id
+Choose it for that particular brass and pad sound. `nota-twin` and Pentad are the built-in
+analog polys. OB-Xf, a community successor of the same design, is in XONE Studio's plug-in store (id
 `ob-xf`) and is the better choice for a new project.
 
 **Install:** free or low-cost, from discoDSP (discodsp.com); check the current licence terms
-there. It is not in Nota's plug-in store, but its open-source successor OB-Xf is (id `ob-xf`).
+there. It is not in XONE Studio's plug-in store, but its open-source successor OB-Xf is (id `ob-xf`).
 
 ## Signal flow
 
@@ -33,7 +33,7 @@ one LFO, and voice variation on pan, detune, cutoff and glide.
 
 ## Parameters that matter
 
-discoDSP OB-Xd has no adapter profile in Nota yet. Find each control below by name in the list
+discoDSP OB-Xd has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 
@@ -57,7 +57,7 @@ versions. What the plug-in does not expose is set in its own editor.
 
 - **All variation at zero:** it becomes a plain digital synth. A little slop is the character.
 - **Voice pan left spread on a bass:** the low end wanders. Centre it.
-- **Expecting effects:** there are none inside; add Nota's.
+- **Expecting effects:** there are none inside; add XONE Studio's.
 
 ## What to check
 

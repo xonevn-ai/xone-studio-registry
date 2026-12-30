@@ -1,6 +1,6 @@
 ---
 name: disco
-description: How to write disco and nu-disco in Nota with built-in devices - 110-128 BPM four-on-the-floor with open hats, octave basslines, funky guitars, lush strings, brass stabs and soaring vocals.
+description: How to write disco and nu-disco in XONE Studio with built-in devices - 110-128 BPM four-on-the-floor with open hats, octave basslines, funky guitars, lush strings, brass stabs and soaring vocals.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -47,7 +47,7 @@ Perc   . . . x . . . . . . . x . . . .     congas, tambourine, cowbell
 
 - **Sounds:** live-sounding drums; a tight kick, a warm snare, crisp hats.
 - **Fills:** tom fills and snare pickups into choruses.
-- In Nota, use **Nota Drum Rack** or **Nota Rhythm** with the *Mirrorball* (70s disco) kit.
+- In XONE Studio, use **Drum Rack** or **Rhythm** with the *Mirrorball* (70s disco) kit.
 
 ## Bass and harmony
 
@@ -66,12 +66,12 @@ Perc   . . . x . . . . . . . x . . . .     congas, tambourine, cowbell
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack or Nota Rhythm, kit *Mirrorball* | Swing 53 %, Humanize medium |
-| Octave bass | Nota Volt (rounded saw, low-pass) or `nota-sampler` with a bass guitar | short decay, filter envelope |
-| Strings | Nota Consort (paraphonic, string-machine style) or Nota Aurora | slow attack for pads, fast for runs |
+| Drums | Drum Rack or Rhythm, kit *Mirrorball* | Swing 53 %, Humanize medium |
+| Octave bass | Volt (rounded saw, low-pass) or `nota-sampler` with a bass guitar | short decay, filter envelope |
+| Strings | Consort (paraphonic, string-machine style) or Aurora | slow attack for pads, fast for runs |
 | Rhodes and clav | `nota-keys` | `nota-keys.model` Tine for chords, Clav with `nota-keys.phaser` on for funk |
 | Funk guitar | `nota-sampler` with a guitar one-shot | short `nota-sampler.releaseMs` |
-| Brass stabs | Nota Volt (bright saw, filter envelope) or `nota-sampler` | short |
+| Brass stabs | Volt (bright saw, filter envelope) or `nota-sampler` | short |
 | Filter house (nu-disco) | `nota-auto-filter` on a sampled loop | automate `nota-auto-filter.Freq` |
 | Phaser | `nota-phaser` on strings or the clav | `nota-phaser.sync` on, slow |
 | Space | `nota-reverb` on a return | plate on vocals and strings |
@@ -79,7 +79,7 @@ Perc   . . . x . . . . . . . x . . . .     congas, tambourine, cowbell
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. Sampled strings, brass and guitars add realism. No
+XONE Studio's built-ins cover the palette. Sampled strings, brass and guitars add realism. No
 plug-in skill is required.
 
 ## Arrangement

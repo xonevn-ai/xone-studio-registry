@@ -1,6 +1,6 @@
 ---
 name: fabfilter-pro-q-4
-description: How to use FabFilter Pro-Q 4 in Nota - dynamic and spectral bands, mid/side and phase modes, with recipes for vocals, bass, drum bus and mastering EQ.
+description: How to use FabFilter Pro-Q 4 in XONE Studio - dynamic and spectral bands, mid/side and phase modes, with recipes for vocals, bass, drum bus and mastering EQ.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -22,7 +22,7 @@ Choose it for more than eight bands, spectral bands or matching to a reference. 
 covers static, mid/side and linear-phase EQ and `nota-dynamic-eq` covers eight dynamic bands,
 with named values an agent can set reliably.
 
-**Install:** commercial, from FabFilter (fabfilter.com) only. It is not in Nota's plug-in
+**Install:** commercial, from FabFilter (fabfilter.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -32,7 +32,7 @@ optional dynamics) → character → output gain. A side-chain input can drive d
 
 ## Parameters that matter
 
-FabFilter Pro-Q 4 has no adapter profile in Nota yet. Find each control below by name in the
+FabFilter Pro-Q 4 has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

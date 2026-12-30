@@ -1,6 +1,6 @@
 ---
 name: venn-free-clip-2
-description: How to use the free Venn Audio Free Clip 2 in Nota - choosing a clip shape and ceiling, with recipes for drum peaks, bass drive, parallel dirt and pre-limiter clipping.
+description: How to use the free Venn Audio Free Clip 2 in XONE Studio - choosing a clip shape and ceiling, with recipes for drum peaks, bass drive, parallel dirt and pre-limiter clipping.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -17,11 +17,11 @@ targets:
 A free, simple clipper with several curve shapes from hard to very soft, a movable ceiling and
 oversampling. It gives a mix headroom by trimming peaks.
 
-Choose it for no-cost peak control that you can see. In Nota's plug-in store `peakeater` does
+Choose it for no-cost peak control that you can see. In XONE Studio's plug-in store `peakeater` does
 the same as open source; `nota-forge` can clip and shape.
 
 **Install:** free of charge, but only from Venn Audio (vennaudio.com); its licence does not
-allow redistribution, so it is not in Nota's plug-in store.
+allow redistribution, so it is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ oversampling → output gain.
 
 ## Parameters that matter
 
-Venn Audio Free Clip 2 has no adapter profile in Nota yet. Find each control below by name in
+Venn Audio Free Clip 2 has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

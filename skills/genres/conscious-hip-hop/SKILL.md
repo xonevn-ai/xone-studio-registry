@@ -1,6 +1,6 @@
 ---
 name: conscious-hip-hop
-description: How to make conscious hip-hop beats in Nota with built-in devices - 80-100 BPM soulful, warm production with live instruments and samples, space for dense lyrics, gospel and jazz colours.
+description: How to make conscious hip-hop beats in XONE Studio with built-in devices - 80-100 BPM soulful, warm production with live instruments and samples, space for dense lyrics, gospel and jazz colours.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -41,7 +41,7 @@ Hat    x . x . x . x . x . x . x . x .
 ```
 
 - Soft, warm, live-sounding drums.
-- In Nota, use **Nota Drum Rack** with the *Crate*, *Cellar* or *Atelier* kit.
+- In XONE Studio, use **Drum Rack** with the *Crate*, *Cellar* or *Atelier* kit.
 
 ## Bass and harmony
 
@@ -54,10 +54,10 @@ Hat    x . x . x . x . x . x . x . x .
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Crate* or *Atelier* | Swing 57 % |
+| Drums | Drum Rack, kit *Crate* or *Atelier* | Swing 57 % |
 | Keys | `nota-keys` or `nota-mosaic` with a piano | `nota-keys.model` Tine |
 | Samples | `nota-sampler` | soul and jazz chops |
-| Strings and choir | `nota-mosaic` with multisamples, or Nota Aurora | |
+| Strings and choir | `nota-mosaic` with multisamples, or Aurora | |
 | Bass | `nota-sampler` with a bass | warm |
 | Warmth | `nota-vintage` | `nota-vintage.Drive` low |
 | Vocal | `nota-compressor`, `nota-dynamic-eq` | clear diction |
@@ -65,7 +65,7 @@ Hat    x . x . x . x . x . x . x . x .
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

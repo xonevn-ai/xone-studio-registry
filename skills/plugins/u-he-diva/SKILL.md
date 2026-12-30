@@ -1,6 +1,6 @@
 ---
 name: u-he-diva
-description: How to use u-he Diva in Nota - picking oscillator and filter models, keeping its CPU use in check, and recipes for analog basses, brass, pads and leads.
+description: How to use u-he Diva in XONE Studio - picking oscillator and filter models, keeping its CPU use in check, and recipes for analog basses, brass, pads and leads.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,11 +19,11 @@ envelopes modelled on several classic hardware families, mixed freely in one voi
 behave like circuits when pushed, which is why it is chosen for warm basses, brass and pads
 that sit in a mix without much processing.
 
-Choose it over Nota Volt or `nota-twin` when the drive and resonance character of the filter is
+Choose it over Volt or `nota-twin` when the drive and resonance character of the filter is
 the point of the sound. For a plain saw bass or a layered pad in a busy project the built-ins
 cost far less CPU.
 
-**Install:** commercial, from u-he (u-he.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from u-he (u-he.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -33,7 +33,7 @@ Two LFOs and a small modulation section drive pitch, pulse width and cutoff.
 
 ## Parameters that matter
 
-u-he Diva has no adapter profile in Nota yet. Find each control below by name in the list
+u-he Diva has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

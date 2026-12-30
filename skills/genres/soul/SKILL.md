@@ -1,6 +1,6 @@
 ---
 name: soul
-description: How to write soul music in Nota with built-in devices - 70-110 BPM live grooves, gospel-rooted chords, horn sections, Rhodes and organ, melodic bass and passionate, call-and-response vocals.
+description: How to write soul music in XONE Studio with built-in devices - 70-110 BPM live grooves, gospel-rooted chords, horn sections, Rhodes and organ, melodic bass and passionate, call-and-response vocals.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -46,7 +46,7 @@ Tamb   . . . . x . . . . . . . x . . .
 ```
 
 - Warm, dry, slightly compressed drums; tambourine on the backbeat (Motown).
-- In Nota, use **Nota Drum Rack** with the *Atelier* or *Velvet* kit, humanised.
+- In XONE Studio, use **Drum Rack** with the *Atelier* or *Velvet* kit, humanised.
 
 ## Bass and harmony
 
@@ -61,8 +61,8 @@ Tamb   . . . . x . . . . . . . x . . .
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Atelier* or *Velvet* | humanised with `nota-random` |
-| Organ | Nota Volt (organ patch) with `nota-orbit` | `nota-orbit.Rate` for a rotary-like tremolo |
+| Drums | Drum Rack, kit *Atelier* or *Velvet* | humanised with `nota-random` |
+| Organ | Volt (organ patch) with `nota-orbit` | `nota-orbit.Rate` for a rotary-like tremolo |
 | Piano | `nota-mosaic` with a piano multisample | |
 | Rhodes and Wurlitzer | `nota-keys` | `nota-keys.model` Tine or Reed |
 | Horns | `nota-sampler` or `nota-mosaic` with brass multisamples | short stabs, swells |
@@ -73,7 +73,7 @@ Tamb   . . . . x . . . . . . . x . . .
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects; soul relies on live or sampled instruments (organ, piano,
+XONE Studio's built-ins cover the effects; soul relies on live or sampled instruments (organ, piano,
 horns). No plug-in skill is required.
 
 ## Arrangement

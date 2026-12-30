@@ -1,6 +1,6 @@
 ---
 name: fabfilter-timeless-3
-description: How to use FabFilter Timeless 3 in Nota - multi-tap delay with filters and modulation, with recipes for dub, stereo rhythm, chorus-like widening, reverse and pads.
+description: How to use FabFilter Timeless 3 in XONE Studio - multi-tap delay with filters and modulation, with recipes for dub, stereo rhythm, chorus-like widening, reverse and pads.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ and moving textures.
 Choose it for echoes that change as they repeat. `nota-delay` followed by `nota-auto-filter` on
 a return covers the simple cases.
 
-**Install:** commercial, from FabFilter (fabfilter.com) only. It is not in Nota's plug-in
+**Install:** commercial, from FabFilter (fabfilter.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -31,7 +31,7 @@ lo-fi, diffuse, dynamics, pitch) → filters → feedback and cross-feedback →
 
 ## Parameters that matter
 
-FabFilter Timeless 3 has no adapter profile in Nota yet. Find each control below by name in the
+FabFilter Timeless 3 has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

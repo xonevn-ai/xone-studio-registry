@@ -1,6 +1,6 @@
 ---
 name: nexus
-description: How to use reFX Nexus in Nota - choosing presets, trimming layers and effects, and using its arpeggiator, with recipes for EDM leads, pianos, plucks and pads.
+description: How to use reFX Nexus in XONE Studio - choosing presets, trimming layers and effects, and using its arpeggiator, with recipes for EDM leads, pianos, plucks and pads.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,9 +19,9 @@ wide and processed, ready for EDM, trance, dance-pop and hip-hop. Newer versions
 layers and wavetable content.
 
 Choose it for speed when a finished commercial sound is wanted. When the sound must be shaped
-to the song, start from Nota Volt or Nota Aurora instead.
+to the song, start from Volt or Aurora instead.
 
-**Install:** commercial, from reFX (refx.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from reFX (refx.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -31,7 +31,7 @@ after the voices.
 
 ## Parameters that matter
 
-reFX Nexus has no adapter profile in Nota yet. Find each control below by name in the list
+reFX Nexus has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

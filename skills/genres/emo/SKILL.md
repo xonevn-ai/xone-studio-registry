@@ -1,6 +1,6 @@
 ---
 name: emo
-description: How to write emo in Nota with built-in devices - 100-180 BPM twinkly clean guitar arpeggios, odd tunings, dynamic shifts to distorted choruses, busy drums, confessional and screamed vocals.
+description: How to write emo in XONE Studio with built-in devices - 100-180 BPM twinkly clean guitar arpeggios, odd tunings, dynamic shifts to distorted choruses, busy drums, confessional and screamed vocals.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -42,7 +42,7 @@ Hat    x . x . x . x . x . x . x . x .     ride in loud sections
 ```
 
 - Busy, melodic, fill-heavy drumming.
-- In Nota, use **Nota Drum Rack** with the *Brass Room* or *Atelier* kit.
+- In XONE Studio, use **Drum Rack** with the *Brass Room* or *Atelier* kit.
 
 ## Bass and harmony
 
@@ -55,7 +55,7 @@ Hat    x . x . x . x . x . x . x . x .     ride in loud sections
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Brass Room* or *Atelier* | humanised |
+| Drums | Drum Rack, kit *Brass Room* or *Atelier* | humanised |
 | Twinkly guitar | recorded guitar through `nota-valve` | `nota-valve.Model` Clean (0), `nota-valve.Bright` on, `nota-valve.Treble` 7 |
 | Distorted guitar | `nota-valve` | `nota-valve.Model` Lead (4), `nota-valve.Gain` 6 |
 | Bass | recorded bass through `nota-valve` | `nota-valve.Model` Bass (6) |
@@ -64,7 +64,7 @@ Hat    x . x . x . x . x . x . x . x .     ride in loud sections
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

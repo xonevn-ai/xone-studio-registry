@@ -1,6 +1,6 @@
 ---
 name: bossa-nova
-description: How to write bossa nova in Nota with built-in devices - 120-140 BPM gentle samba-derived groove, nylon-guitar batida, jazz harmony, soft brushes and intimate, whispered vocals.
+description: How to write bossa nova in XONE Studio with built-in devices - 120-140 BPM gentle samba-derived groove, nylon-guitar batida, jazz harmony, soft brushes and intimate, whispered vocals.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -46,7 +46,7 @@ Kick    x . . x x . . x x . . x x . . x | (same)                           the s
 Brush   x x x x x x x x x x x x x x x x | (same)                           brushed 1/16
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Velvet* (jazz brushes) kit; soft velocities.
+- In XONE Studio, use **Drum Rack** with the *Velvet* (jazz brushes) kit; soft velocities.
 
 ## Bass and harmony
 
@@ -60,18 +60,18 @@ Brush   x x x x x x x x x x x x x x x x | (same)                           brush
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Velvet* | soft |
+| Drums | Drum Rack, kit *Velvet* | soft |
 | Nylon guitar | recorded, or `nota-mosaic` with a nylon multisample | |
 | Piano | `nota-mosaic` with a piano | sparse |
 | Flute and sax | `nota-mosaic` with multisamples | |
 | Bass | `nota-mosaic` or `nota-sampler` with an upright bass | |
-| Strings | `nota-mosaic` or Nota Consort | soft pads |
+| Strings | `nota-mosaic` or Consort | soft pads |
 | Chord shapes | `nota-chord` | maj7, min7, m7b5 types |
 | Space | `nota-reverb` | small room, soft plate |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects; guitar and acoustic instruments are recorded or sampled.
+XONE Studio's built-ins cover the effects; guitar and acoustic instruments are recorded or sampled.
 No plug-in skill is required.
 
 ## Arrangement

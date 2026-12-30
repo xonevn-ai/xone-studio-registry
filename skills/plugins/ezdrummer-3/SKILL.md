@@ -1,6 +1,6 @@
 ---
 name: ezdrummer-3
-description: How to use Toontrack EZdrummer 3 in Nota - presets, Bandmate and the grid editor, with recipes for songwriter demos, pop-rock, funk and soft ballad drums.
+description: How to use Toontrack EZdrummer 3 in XONE Studio - presets, Bandmate and the grid editor, with recipes for songwriter demos, pop-rock, funk and soft ballad drums.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,9 +19,9 @@ Bandmate, which suggests grooves from an audio or MIDI idea. It is quicker and l
 Superior Drummer 3, with less control of microphones.
 
 Choose it for acoustic drums in a demo or a release where the preset sound fits. For programmed
-electronic drums use Nota Rhythm.
+electronic drums use Rhythm.
 
-**Install:** commercial, from Toontrack (toontrack.com) only. It is not in Nota's plug-in
+**Install:** commercial, from Toontrack (toontrack.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -32,7 +32,7 @@ MIDI.
 
 ## Parameters that matter
 
-Toontrack EZdrummer 3 has no adapter profile in Nota yet. Find each control below by name in
+Toontrack EZdrummer 3 has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 
@@ -44,7 +44,7 @@ between versions. What the plug-in does not expose is set in its own editor.
 ## Recipes
 
 - **Demo in minutes:** use Bandmate on the guitar part, choose verse and chorus grooves, drag
-  them to a Nota MIDI clip and edit the fills there.
+  them to a XONE Studio MIDI clip and edit the fills there.
 - **Pop-rock chorus:** power hand to crash or ride, ambience up 3 dB, `nota-compressor` on the
   output.
 - **Ballad:** cross-stick instead of snare, velocities under 80, hats closed.

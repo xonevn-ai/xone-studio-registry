@@ -1,6 +1,6 @@
 ---
 name: latin-pop
-description: How to write Latin pop in Nota with built-in devices - 90-120 BPM pop songs with Latin percussion, nylon and acoustic guitars, reggaeton or tropical grooves, Spanish-language hooks and a bright mix.
+description: How to write Latin pop with XONE Studio's built-ins - 90-120 BPM pop songs with Latin percussion, nylon and acoustic guitars, reggaeton or tropical grooves, Spanish-language hooks and a bright mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -43,7 +43,7 @@ Perc   x . x x . x x . x . x x . x x .     congas, bongos, shakers
 Hat    x . x . x . x . x . x . x . x .
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Neon* kit plus the *Terra* kit for hand
+- In XONE Studio, use **Drum Rack** with the *Neon* kit plus the *Terra* kit for hand
   percussion.
 
 ## Bass and harmony
@@ -58,7 +58,7 @@ Hat    x . x . x . x . x . x . x . x .
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums and percussion | Nota Drum Rack, kits *Neon* and *Terra* | humanised percussion |
+| Drums and percussion | Drum Rack, kits *Neon* and *Terra* | humanised percussion |
 | Nylon / acoustic guitar | recorded, or `nota-mosaic` with a multisample | |
 | Piano | `nota-mosaic` with a piano | |
 | Brass | `nota-mosaic` or `nota-sampler` | stabs |
@@ -68,7 +68,7 @@ Hat    x . x . x . x . x . x . x . x .
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

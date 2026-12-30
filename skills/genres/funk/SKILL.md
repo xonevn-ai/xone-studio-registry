@@ -1,6 +1,6 @@
 ---
 name: funk
-description: How to write funk in Nota with built-in devices - 95-120 BPM syncopated grooves on "the one", slap and pick bass, chicken-scratch guitar, clavinet, horn stabs and tight 16th-note interplay.
+description: How to write funk in XONE Studio with built-in devices - 95-120 BPM syncopated grooves on "the one", slap and pick bass, chicken-scratch guitar, clavinet, horn stabs and tight 16th-note interplay.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -47,7 +47,7 @@ OH     . . . . . . . . . . . . . . x .
 ```
 
 - Ghost notes on the snare are essential.
-- In Nota, use **Nota Drum Rack** with the *Atelier* or *Mirrorball* kit, ghost notes at
+- In XONE Studio, use **Drum Rack** with the *Atelier* or *Mirrorball* kit, ghost notes at
   velocity 25–45.
 
 ## Bass and harmony
@@ -63,20 +63,20 @@ OH     . . . . . . . . . . . . . . x .
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Atelier* or *Mirrorball* | Swing 54 %, ghost notes |
+| Drums | Drum Rack, kit *Atelier* or *Mirrorball* | Swing 54 %, ghost notes |
 | Clavinet | `nota-keys` | `nota-keys.model` Clav, `nota-keys.pickup` Upper, `nota-keys.damperPercent` 70 |
 | Clav wah | `nota-auto-filter` on the clav or guitar | `nota-auto-filter.Env On` on, `nota-auto-filter.Env Amt` high (envelope filter) |
 | Guitar | recorded guitar through `nota-valve` | `nota-valve.Model` Clean (0), `nota-valve.Treble` 7 |
-| Bass | recorded bass, `nota-sampler`, or Nota Volt (synth bass, P-funk) | short, punchy |
+| Bass | recorded bass, `nota-sampler`, or Volt (synth bass, P-funk) | short, punchy |
 | Bass compression | `nota-compressor` | `nota-compressor.Ratio` 4:1, fast attack |
 | Horns | `nota-sampler` or `nota-mosaic` with brass | tight stabs |
-| Synth lead | Nota Volt (square, glide) | P-funk style lead |
+| Synth lead | Volt (square, glide) | P-funk style lead |
 | Phaser | `nota-phaser` on the clav or Rhodes | |
 | Space | `nota-reverb` | short room, mostly dry |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

@@ -1,6 +1,6 @@
 ---
 name: nota-vintage
-description: How to age a sound with Nota Vintage — vinyl, cassette, reel, VHS, tube or analog character with wow, flutter, noise and wear.
+description: How to age a sound with Vintage — vinyl, cassette, reel, VHS, tube or analog character with wow, flutter, noise and wear.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: audio, kind: 8, version: 1 }
 ---
 
-# Nota Vintage
+# Vintage
 
 ## What it is for
 

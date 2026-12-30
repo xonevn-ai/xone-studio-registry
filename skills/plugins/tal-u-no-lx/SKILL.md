@@ -1,6 +1,6 @@
 ---
 name: tal-u-no-lx
-description: How to use TAL-U-NO-LX in Nota - a precise Juno-60 model with chorus and arpeggiator, with recipes for pads, house chords, basses and arpeggios.
+description: How to use TAL-U-NO-LX in XONE Studio - a precise Juno-60 model with chorus and arpeggiator, with recipes for pads, house chords, basses and arpeggios.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -18,10 +18,10 @@ TAL's model of the Roland Juno-60: one oscillator with sub, a round filter that 
 self-oscillate, a fast envelope and the stereo chorus with its slight noise. It is light on CPU
 and is used across house, synth-pop, indie and lo-fi.
 
-Choose it for an accurate Juno-60 and its presets. In Nota's store, Ultramaster KR-106 (id
+Choose it for an accurate Juno-60 and its presets. In XONE Studio's store, Ultramaster KR-106 (id
 `ultramaster-kr106`) is a free relative; `nota-twin` with `nota-chorus` is the built-in route.
 
-**Install:** commercial, from TAL Software (tal-software.com) only. It is not in Nota's plug-in
+**Install:** commercial, from TAL Software (tal-software.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -31,7 +31,7 @@ DCO (saw + pulse + sub + noise) → high-pass → low-pass filter → amplifier 
 
 ## Parameters that matter
 
-TAL-U-NO-LX has no adapter profile in Nota yet. Find each control below by name in the list
+TAL-U-NO-LX has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

@@ -1,6 +1,6 @@
 ---
 name: audio-damage-rough-rider-3
-description: How to use the free Audio Damage RoughRider 3 in Nota - extreme pumping compression, with recipes for drum loops, room mics, parallel smash and side-chained pads.
+description: How to use the free Audio Damage RoughRider 3 in XONE Studio - extreme pumping compression, with recipes for drum loops, room mics, parallel smash and side-chained pads.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ Choose it to destroy a drum loop pleasantly. `nota-compressor` with the punch or
 plus `nota-forge` can do it with more control.
 
 **Install:** free of charge, but only from Audio Damage (audiodamage.com); its licence does not
-allow redistribution, so it is not in Nota's plug-in store.
+allow redistribution, so it is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ full-bandwidth switch (off darkens the tone) → mix → output.
 
 ## Parameters that matter
 
-Audio Damage RoughRider 3 has no adapter profile in Nota yet. Find each control below by name
+Audio Damage RoughRider 3 has no adapter profile in XONE Studio yet. Find each control below by name
 in the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

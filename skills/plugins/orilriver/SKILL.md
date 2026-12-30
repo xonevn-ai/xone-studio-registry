@@ -1,6 +1,6 @@
 ---
 name: orilriver
-description: How to use the free OrilRiver reverb in Nota - early reflection types and tail styles with EQ, with recipes for rooms, vocals, halls, drums and depth.
+description: How to use the free OrilRiver reverb in XONE Studio - early reflection types and tail styles with EQ, with recipes for rooms, vocals, halls, drums and depth.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ CPU.
 Choose it when a project shared with others needs a free reverb. `nota-reverb` has the same
 control set and named parameters.
 
-**Install:** free, from Denis Tihanov through its KVR Audio page. It is not in Nota's plug-in
+**Install:** free, from Denis Tihanov through its KVR Audio page. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -31,7 +31,7 @@ diffusion, modulation) mixed by level → damping and EQ → dry and wet.
 
 ## Parameters that matter
 
-OrilRiver has no adapter profile in Nota yet. Find each control below by name in the list
+OrilRiver has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

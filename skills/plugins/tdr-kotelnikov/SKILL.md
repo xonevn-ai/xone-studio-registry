@@ -1,6 +1,6 @@
 ---
 name: tdr-kotelnikov
-description: How to use the free TDR Kotelnikov in Nota - transparent wideband compression for masters and buses, with recipes for mastering, mix bus, vocals and classical dynamics.
+description: How to use the free TDR Kotelnikov in XONE Studio - transparent wideband compression for masters and buses, with recipes for mastering, mix bus, vocals and classical dynamics.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -22,7 +22,7 @@ Choose it on a master where colour is unwanted. `nota-compressor` with the clean
 slow times comes close.
 
 **Install:** free of charge, but only from Tokyo Dawn Labs (tokyodawn.net); its licence does
-not allow redistribution, so it is not in Nota's plug-in store.
+not allow redistribution, so it is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -31,7 +31,7 @@ computer (threshold, soft knee, ratio) → make-up → dry mix → output.
 
 ## Parameters that matter
 
-TDR Kotelnikov has no adapter profile in Nota yet. Find each control below by name in the list
+TDR Kotelnikov has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

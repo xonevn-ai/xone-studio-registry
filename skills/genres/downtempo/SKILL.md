@@ -1,6 +1,6 @@
 ---
 name: downtempo
-description: How to write downtempo and chillout in Nota with built-in devices - 80-110 BPM laid-back breakbeats, warm basses, jazzy and cinematic chords, vocal samples and lush, spacious production.
+description: How to write downtempo and chillout in XONE Studio with built-in devices - 80-110 BPM laid-back breakbeats, warm basses, jazzy and cinematic chords, vocal samples and lush, spacious production.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -51,7 +51,7 @@ Perc   . . . x . . . . . . x . . . . .     shakers, congas, hand drums
 - **Drums:** soft and warm, often from a dusty break or a sampled kit; trip-hop uses heavy,
   slow, compressed breaks.
 - **Percussion:** organic downtempo adds hand drums (congas, djembe, tabla-like hits).
-- In Nota, use **Nota Rhythm** or **Nota Drum Rack** with the *Cellar*, *Velvet* or *Terra*
+- In XONE Studio, use **Rhythm** or **Drum Rack** with the *Cellar*, *Velvet* or *Terra*
   (hand percussion) kit.
 
 ## Bass and harmony
@@ -69,11 +69,11 @@ Perc   . . . x . . . . . . x . . . . .     shakers, congas, hand drums
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Rhythm or Nota Drum Rack, kit *Cellar*, *Velvet* or *Terra* | Swing 56 %, Humanize medium |
+| Drums | Rhythm or Drum Rack, kit *Cellar*, *Velvet* or *Terra* | Swing 56 %, Humanize medium |
 | Rhodes | `nota-keys` | `nota-keys.model` Tine or Suitcase, `nota-keys.tremolo` slow |
-| Pads | Nota Aurora or Nota Pentad | slow attack, low-pass 2–4 kHz |
-| Bass | Nota Volt (sine or triangle) or `nota-sampler` with a bass sample | `nota-sampler.filter` LP |
-| Plucks and leads | `nota-physical` or Nota Volt | soft attack |
+| Pads | Aurora or Pentad | slow attack, low-pass 2–4 kHz |
+| Bass | Volt (sine or triangle) or `nota-sampler` with a bass sample | `nota-sampler.filter` LP |
+| Plucks and leads | `nota-physical` or Volt | soft attack |
 | Dusty colour | `nota-vintage` | `nota-vintage.Wow` low, `nota-vintage.Crackle` low (trip-hop) |
 | Space | `nota-reverb` on a return | hall or plate, `nota-reverb.Decay` 2–4 s |
 | Echoes | `nota-delay` on a return | 1/4 dotted, `nota-delay.Tape Mode` on, `nota-delay.Feedback` 40 % |
@@ -82,7 +82,7 @@ Perc   . . . x . . . . . . x . . . . .     shakers, congas, hand drums
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. Sampled acoustic instruments (strings, flutes, guitars)
+XONE Studio's built-ins cover the palette. Sampled acoustic instruments (strings, flutes, guitars)
 are common plug-in additions. No plug-in skill is required.
 
 ## Arrangement

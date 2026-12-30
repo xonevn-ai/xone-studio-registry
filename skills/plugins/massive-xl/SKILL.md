@@ -1,6 +1,6 @@
 ---
 name: massive-xl
-description: How to use Native Instruments Massive XL in Nota - wavetable modes, open routing, Performers, Morpher and macros, with recipes for basses, leads, pads and patches from a sample.
+description: How to use Native Instruments Massive XL in XONE Studio - wavetable modes, open routing, Performers, Morpher and macros, with recipes for basses, leads, pads and patches from a sample.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,11 +21,11 @@ Generator that turns an audio file into editable patches. Massive X presets and 
 in it.
 
 Choose it for aggressive or moving wavetable sounds and for existing Massive X content. For one
-clean wavetable and a filter, Nota Aurora is lighter; for a plain analog bass, Nota Volt.
+clean wavetable and a filter, Aurora is lighter; for a plain analog bass, Volt.
 
 **Install:** commercial, from Native Instruments (native-instruments.com) only. A free Massive
 XL Player plays presets with the Morpher and Animator but has no Mutator or Preset Generator.
-It needs a processor with AVX, or Apple silicon. It is not in Nota's plug-in store.
+It needs a processor with AVX, or Apple silicon. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -36,7 +36,7 @@ aftertouch are sources from version 2.1.
 
 ## Parameters that matter
 
-NI Massive XL has no adapter profile in Nota yet. Find each control below by name in the list
+NI Massive XL has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 
@@ -68,7 +68,7 @@ versions. What the plug-in does not expose is set in its own editor.
   plug-in's window, by the user. The agent can adjust macros and exposed controls afterwards.
 - **A module that does nothing:** it is probably not connected on the routing page.
 - **Preset effects left at full:** Raum and Shimmer fill the mix. Lower them before adding
-  Nota's sends.
+  XONE Studio's sends.
 - **Loading presets of the original Massive:** compatibility covers Massive X content only.
 - **Swapping it for Massive X in an old project:** it is a separate plug-in, so the old track
   still looks for Massive X. Save the preset there, load it here, then redo the automation.

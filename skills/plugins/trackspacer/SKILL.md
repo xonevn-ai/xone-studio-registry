@@ -1,6 +1,6 @@
 ---
 name: trackspacer
-description: How to use Wavesfactory Trackspacer in Nota - spectral ducking from a side-chain, with recipes for vocal over music, kick and bass, dialogue and reverb control.
+description: How to use Wavesfactory Trackspacer in XONE Studio - spectral ducking from a side-chain, with recipes for vocal over music, kick and bass, dialogue and reverb control.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -22,7 +22,7 @@ Choose it when the masking area changes, as with a vocal over dense music. For a
 a keyed band in `nota-dynamic-eq`; for full-range ducking, `nota-shutter` or `nota-compressor`
 with its external key.
 
-**Install:** commercial, from Wavesfactory (wavesfactory.com) only. It is not in Nota's plug-in
+**Install:** commercial, from Wavesfactory (wavesfactory.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -32,7 +32,7 @@ filters → inverse EQ on the track → output.
 
 ## Parameters that matter
 
-Wavesfactory Trackspacer has no adapter profile in Nota yet. Find each control below by name in
+Wavesfactory Trackspacer has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 
@@ -52,7 +52,7 @@ between versions. What the plug-in does not expose is set in its own editor.
 
 ## Common mistakes
 
-- **No key routed:** the plug-in does nothing. Set the side-chain input in Nota first.
+- **No key routed:** the plug-in does nothing. Set the side-chain input in XONE Studio first.
 - **High amounts on full music:** you hear holes that follow the voice.
 - **Placing it on the key track:** it belongs on the track that gives way.
 

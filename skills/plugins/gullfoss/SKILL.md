@@ -1,6 +1,6 @@
 ---
 name: gullfoss
-description: How to use Soundtheory Gullfoss in Nota - an automatic EQ that reveals and tames, with recipes for masters, buses, dull recordings and spoken voice, and safe amounts.
+description: How to use Soundtheory Gullfoss in XONE Studio - an automatic EQ that reveals and tames, with recipes for masters, buses, dull recordings and spoken voice, and safe amounts.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ clarity without choosing frequencies.
 Choose it as a final polish on a good mix. For a problem you can name, use `nota-eq-8` or
 `nota-dynamic-eq`, where the change is known and repeatable.
 
-**Install:** commercial, from Soundtheory (soundtheory.com) only. It is not in Nota's plug-in
+**Install:** commercial, from Soundtheory (soundtheory.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -31,7 +31,7 @@ bias, brighten and boost offsets → output gain.
 
 ## Parameters that matter
 
-Soundtheory Gullfoss has no adapter profile in Nota yet. Find each control below by name in the
+Soundtheory Gullfoss has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

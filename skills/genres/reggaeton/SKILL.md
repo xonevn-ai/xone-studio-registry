@@ -1,6 +1,6 @@
 ---
 name: reggaeton
-description: How to write reggaeton in Nota with built-in devices - 88-100 BPM dembow rhythm, deep 808 and sub bass, minor-key synth and guitar loops, Spanish vocal flows with autotune and a loud, punchy mix.
+description: How to write reggaeton with XONE Studio's built-ins - 88-100 BPM dembow rhythm, deep 808 and sub bass, minor-key synth and guitar loops, Spanish vocal flows with autotune and a loud, punchy mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -47,7 +47,7 @@ Hat    x . x . x . x . x . x . x . x .     1/8 hats; trap rolls in modern tracks
 Perc   . . . . . . . . . . . . . . x .     timbales, rims, shakers
 ```
 
-- In Nota, use **Nota Drum Rack** or **Nota Rhythm** with the *Neon* kit, or *Yard* for a
+- In XONE Studio, use **Drum Rack** or **Rhythm** with the *Neon* kit, or *Yard* for a
   dancehall flavour.
 
 ## Bass and harmony
@@ -61,9 +61,9 @@ Perc   . . . . . . . . . . . . . . x .     timbales, rims, shakers
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack or Nota Rhythm, kit *Neon* or *Yard* | straight |
+| Drums | Drum Rack or Rhythm, kit *Neon* or *Yard* | straight |
 | 808 | `nota-sampler` with an 808 | `nota-sampler.voices` mono, `nota-sampler.glideMs` 50 |
-| Synth plucks and leads | Nota Volt or Nota Aurora | short, with delay |
+| Synth plucks and leads | Volt or Aurora | short, with delay |
 | Nylon guitar or piano | `nota-mosaic` with a multisample | |
 | Vocal autotune | `nota-auto-shift` | key set, `nota-auto-shift.Speed` fast |
 | Vocal chain | `nota-compressor`, `nota-dynamic-eq` | bright and dense |
@@ -72,7 +72,7 @@ Perc   . . . . . . . . . . . . . . x .     timbales, rims, shakers
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

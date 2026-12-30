@@ -1,6 +1,6 @@
 ---
 name: youlean-loudness-meter-2
-description: How to use the free Youlean Loudness Meter 2 in Nota - integrated, short-term and true peak with a history, with recipes for streaming, dynamics and broadcast checks.
+description: How to use the free Youlean Loudness Meter 2 in XONE Studio - integrated, short-term and true peak with a history, with recipes for streaming, dynamics and broadcast checks.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -22,7 +22,7 @@ Choose it for the graph and reports. `nota-ceiling` and `nota-level` give integr
 and true peak as values that an agent can read.
 
 **Install:** free of charge, but only from Youlean (youlean.co); its licence does not allow
-redistribution, so it is not in Nota's plug-in store.
+redistribution, so it is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ Input → loudness measurement (ITU-R BS.1770) → statistics and graph; audio p
 
 ## Parameters that matter
 
-Youlean Loudness Meter 2 has no adapter profile in Nota yet. Find each control below by name in
+Youlean Loudness Meter 2 has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

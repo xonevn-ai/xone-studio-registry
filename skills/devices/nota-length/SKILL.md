@@ -1,6 +1,6 @@
 ---
 name: nota-length
-description: How to set note lengths with Nota Length — synced, fixed ms or a share of the held length — for staccato, legato and humanised gates.
+description: How to set note lengths with Length — synced, fixed ms or a share of the held length — for staccato, legato and humanised gates.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: midi, kind: 3, version: 1 }
 ---
 
-# Nota Length
+# Length
 
 ## What it is for
 

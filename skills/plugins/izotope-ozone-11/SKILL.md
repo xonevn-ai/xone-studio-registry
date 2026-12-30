@@ -1,6 +1,6 @@
 ---
 name: izotope-ozone-11
-description: How to use iZotope Ozone 11 in Nota - Master Assistant and modules in a sensible order, with recipes for streaming masters, EDM, mix fixes and vocal balance.
+description: How to use iZotope Ozone 11 in XONE Studio - Master Assistant and modules in a sensible order, with recipes for streaming masters, EDM, mix fixes and vocal balance.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -18,11 +18,11 @@ A mastering suite: EQ, dynamic EQ, multiband dynamics, exciter, imager, clarity,
 impact, low-end focus, vintage modules, Master Rebalance and the Maximizer, with an assistant
 that proposes a chain against a target.
 
-Choose it for all of mastering in one window or for Master Rebalance. With Nota's own devices:
+Choose it for all of mastering in one window or for Master Rebalance. With XONE Studio's own devices:
 `nota-eq-8`, `nota-compressor`, `nota-utility`, `nota-ceiling`.
 
 **Install:** commercial, from iZotope (izotope.com). Ozone 12 is the current version; this
-skill targets Ozone 11. Editions differ in modules. It is not in Nota's plug-in store.
+skill targets Ozone 11. Editions differ in modules. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -31,7 +31,7 @@ modules work by band and on mid/side or transient/sustain in the higher editions
 
 ## Parameters that matter
 
-iZotope Ozone 11 has no adapter profile in Nota yet. Find each control below by name in the
+iZotope Ozone 11 has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

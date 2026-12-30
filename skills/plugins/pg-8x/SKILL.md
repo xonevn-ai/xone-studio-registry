@@ -1,6 +1,6 @@
 ---
 name: pg-8x
-description: How to use ML-VST PG-8X in Nota - a free JX-8P-style poly that reads original SysEx patches, with recipes for strings, brass, glassy pads and synth-pop keys.
+description: How to use ML-VST PG-8X in XONE Studio - a free JX-8P-style poly that reads original SysEx patches, with recipes for strings, brass, glassy pads and synth-pop keys.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -22,8 +22,8 @@ Choose it for authentic mid-1980s strings, soft brass and glassy pads. `nota-twi
 built-in alternative for a similar pad.
 
 **Install:** free of charge, but only from ML-VST (Martin Lüders) (sites.google.com); its
-licence does not allow redistribution, so it is not in Nota's plug-in store. It is a VST2
-plug-in: Nota finds it only when the VST2 folder it is in is on the scan list in Preferences.
+licence does not allow redistribution, so it is not in XONE Studio's plug-in store. It is a VST2
+plug-in: XONE Studio finds it only when the VST2 folder it is in is on the scan list in Preferences.
 
 ## Signal flow
 
@@ -33,7 +33,7 @@ shared by pitch, mix, filter and level.
 
 ## Parameters that matter
 
-ML-VST PG-8X has no adapter profile in Nota yet. Find each control below by name in the list
+ML-VST PG-8X has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

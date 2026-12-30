@@ -1,6 +1,6 @@
 ---
 name: house
-description: How to write classic and modern house in Nota with built-in devices - 120-128 BPM four-on-the-floor, off-beat hats, piano and organ stabs, a bouncing bass and DJ-friendly 8-bar blocks.
+description: How to write classic and modern house in XONE Studio with built-in devices - 120-128 BPM four-on-the-floor, off-beat hats, piano and organ stabs, a bouncing bass and DJ-friendly 8-bar blocks.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -55,7 +55,7 @@ Perc   . . . . . . . x . . . . . . x .     shaker, tambourine or conga
 - **Clap:** layered clap and snare with a short plate.
 - **Fills:** a snare roll in 1/8 → 1/16 → 1/32 over the last 2–4 bars of a build; drop the kick
   for the last beat before a drop.
-- In Nota, use **Nota Rhythm** or **Nota Drum Rack** with the *Kompakt* kit (punchy analog
+- In XONE Studio, use **Rhythm** or **Drum Rack** with the *Kompakt* kit (punchy analog
   house) or *Volta*; for a disco-flavoured house track, *Mirrorball*.
 
 ## Bass and harmony
@@ -77,11 +77,11 @@ Perc   . . . . . . . x . . . . . . x .     shaker, tambourine or conga
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Rhythm or Nota Drum Rack, kit *Kompakt* | Swing 54 %, Glue compressor on |
+| Drums | Rhythm or Drum Rack, kit *Kompakt* | Swing 54 %, Glue compressor on |
 | Piano stabs | `nota-mosaic` with a piano program, or `nota-keys` | `nota-mosaic.releaseMs` short; or `nota-keys.model` Tine, `nota-keys.hardnessPercent` 55–70 |
-| Organ / M1-style stabs | Nota Volt or Nota Operator | short decay, a little chorus |
+| Organ / M1-style stabs | Volt or Operator | short decay, a little chorus |
 | Chord shapes | `nota-chord` | `nota-chord.type` min7, maj7 or dom7, `nota-chord.strumMs` 0 |
-| Bass | Nota Volt (square or saw through a low-pass) | Mono, short decay, filter envelope for the pluck |
+| Bass | Volt (square or saw through a low-pass) | Mono, short decay, filter envelope for the pluck |
 | Filter builds | `nota-auto-filter` on the music bus | automate `nota-auto-filter.Freq` up over the build |
 | Width | `nota-chorus` | `nota-chorus.mixPercent` 20–30 on stabs |
 | Space | `nota-reverb` on a return | `nota-reverb.Wet Only` on, plate, `nota-reverb.Low Cut` 300 Hz |
@@ -90,7 +90,7 @@ Perc   . . . . . . . x . . . . . . x .     shaker, tambourine or conga
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the whole palette. A sampled piano or organ plug-in can replace the
+XONE Studio's built-ins cover the whole palette. A sampled piano or organ plug-in can replace the
 stabs; a vocal chop sampler can replace `nota-sampler`. No plug-in skill is required.
 
 ## Arrangement
@@ -98,7 +98,7 @@ stabs; a vocal chop sampler can replace `nota-sampler`. No plug-in skill is requ
 - **Density:** 5–8 elements in a drop; 2–3 in the intro and outro.
 - **Energy curve:** rises in steps — intro, groove, build, drop, breakdown, bigger drop.
 - **Builds:** 8 bars of rising filter, a snare or clap roll and a white-noise riser
-  (Nota Volt noise through `nota-auto-filter`), then a beat of silence before the drop.
+  (Volt noise through `nota-auto-filter`), then a beat of silence before the drop.
 - **Hooks:** the main hook returns at least twice; vary it with an extra layer each time.
 
 ## Mix and loudness targets

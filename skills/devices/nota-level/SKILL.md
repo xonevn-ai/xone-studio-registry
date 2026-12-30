@@ -1,6 +1,6 @@
 ---
 name: nota-level
-description: How to ride a track or bus to a loudness target with Nota Level, follow a reference track, and match levels once.
+description: How to ride a track or bus to a loudness target with Level, follow a reference track, and match levels once.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: audio, kind: 18, version: 1 }
 ---
 
-# Nota Level
+# Level
 
 ## What it is for
 

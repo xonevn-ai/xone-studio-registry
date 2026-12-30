@@ -1,6 +1,6 @@
 ---
 name: waves-puigtec-eqp-1a
-description: How to use a Pultec-style EQP-1A (Waves PuigTec; also UAD and Kiive) in Nota - boost and attenuate together, with recipes for kick, bass, vocals and mix bus.
+description: How to use a Pultec-style EQP-1A (Waves PuigTec; also UAD and Kiive) in XONE Studio - boost and attenuate together, with recipes for kick, bass, vocals and mix bus.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -20,10 +20,10 @@ a dip just above it. Universal Audio and Kiive Audio make their own versions wit
 controls.
 
 Choose it for low-end weight and soft top on single sounds and buses. `nota-eq-8` can draw the
-same curve: a low shelf boost with a bell cut above it. Nota's plug-in store also has the
+same curve: a low shelf boost with a bell cut above it. XONE Studio's plug-in store also has the
 open-source `pult-eq`.
 
-**Install:** commercial, from Waves (waves.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from Waves (waves.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -32,7 +32,7 @@ with bandwidth → high attenuation shelf → tube gain stage → output.
 
 ## Parameters that matter
 
-Pultec EQP-1A (Waves PuigTec) has no adapter profile in Nota yet. Find each control below by
+Pultec EQP-1A (Waves PuigTec) has no adapter profile in XONE Studio yet. Find each control below by
 name in the list `describe_device` returns and address it by its stable id; exact names can
 differ between versions. What the plug-in does not expose is set in its own editor.
 

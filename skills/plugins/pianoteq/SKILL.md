@@ -1,6 +1,6 @@
 ---
 name: pianoteq
-description: How to use Modartt Pianoteq in Nota - physical models, condition, microphones and pedalling, with recipes for classical, pop, jazz and cinematic pianos.
+description: How to use Modartt Pianoteq in XONE Studio - physical models, condition, microphones and pedalling, with recipes for classical, pop, jazz and cinematic pianos.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -23,7 +23,7 @@ piano `nota-keys` is modelled too and needs no plug-in.
 
 **Install:** commercial, from Modartt (modartt.com) only; a trial with some silent keys exists.
 Version 9 is the current one, and this skill also applies to 8, whose name it targets. It is
-not in Nota's plug-in store.
+not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -33,7 +33,7 @@ output.
 
 ## Parameters that matter
 
-Modartt Pianoteq has no adapter profile in Nota yet. Find each control below by name in the
+Modartt Pianoteq has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 
@@ -58,7 +58,7 @@ versions. What the plug-in does not expose is set in its own editor.
 - **The sustain pedal never lifted:** change it with each chord, a little after the notes.
 - **Uniform velocity:** the model has 127 different sounds. Shape phrases and keep the melody
   10–20 above the accompaniment.
-- **Reverb inside and in Nota:** turn off the internal one when using a shared send.
+- **Reverb inside and in XONE Studio:** turn off the internal one when using a shared send.
 
 ## What to check
 

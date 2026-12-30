@@ -1,6 +1,6 @@
 ---
 name: addictive-drums-2
-description: How to use XLN Addictive Drums 2 in Nota - kit pieces, built-in processing and grooves, with recipes for tight pop, indie, heavy rock and processed drums.
+description: How to use XLN Addictive Drums 2 in XONE Studio - kit pieces, built-in processing and grooves, with recipes for tight pop, indie, heavy rock and processed drums.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,9 +19,9 @@ piece has pitch, envelope, filter, EQ, compression, saturation and transient con
 sold as separate packs.
 
 Choose it for controlled, modern acoustic drums or processed hybrids. For electronic kits use
-Nota Rhythm; for full microphone-level realism, Superior Drummer 3.
+Rhythm; for full microphone-level realism, Superior Drummer 3.
 
-**Install:** commercial, from XLN Audio (xlnaudio.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from XLN Audio (xlnaudio.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ channels → two delay or reverb units → master → stereo or separate outputs
 
 ## Parameters that matter
 
-XLN Addictive Drums 2 has no adapter profile in Nota yet. Find each control below by name in
+XLN Addictive Drums 2 has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

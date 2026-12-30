@@ -1,6 +1,6 @@
 ---
 name: phonk
-description: How to make phonk in Nota with built-in devices - 130-160 BPM drift phonk cowbell melodies, distorted 808s, Memphis rap vocal samples, lo-fi tape texture and heavy saturation, or slower Memphis phonk.
+description: How to make phonk with XONE Studio's built-ins - 130-160 BPM drift phonk cowbell melodies, distorted 808s, Memphis rap vocal samples, lo-fi tape texture and heavy saturation, or slower Memphis phonk.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -42,7 +42,7 @@ Hat    x x x x x x x x x x x x x x x x     1/16 hats, Memphis-style open hats
 Cowbel x . . x . . x . . . x . . x . .     the cowbell melody, pitched
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Neon* or *Crate* kit; a pitched cowbell sample
+- In XONE Studio, use **Drum Rack** with the *Neon* or *Crate* kit; a pitched cowbell sample
   played across a scale.
 
 ## Bass and harmony
@@ -56,7 +56,7 @@ Cowbel x . . x . . x . . . x . . x . .     the cowbell melody, pitched
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Neon* or *Crate* | |
+| Drums | Drum Rack, kit *Neon* or *Crate* | |
 | Cowbell melody | `nota-sampler` with a cowbell one-shot | `nota-sampler.pitchKeytrackPercent` 100, played as a melody |
 | 808 | `nota-sampler` with an 808 | long |
 | Distortion | `nota-forge` on the 808 and the bus | `nota-forge.stage[1].type` Fuzz, `nota-forge.amountDb` 20 |
@@ -66,7 +66,7 @@ Cowbel x . . x . . x . . . x . . x . .     the cowbell melody, pitched
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

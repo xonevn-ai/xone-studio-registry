@@ -1,6 +1,6 @@
 ---
 name: waves-h-delay
-description: How to use Waves H-Delay in Nota - filtered echoes with analog modes and modulation, with recipes for vocals, slapback, dub, flanging and lo-fi repeats.
+description: How to use Waves H-Delay in XONE Studio - filtered echoes with analog modes and modulation, with recipes for vocals, slapback, dub, flanging and lo-fi repeats.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ hip-hop vocal chains.
 Choose it if you already work with it. `nota-delay` covers all its main functions; for the
 flanger use `nota-flanger`.
 
-**Install:** commercial, from Waves (waves.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from Waves (waves.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ Input → delay (BPM, ms or host) → high-pass and low-pass → analog stage an
 
 ## Parameters that matter
 
-Waves H-Delay has no adapter profile in Nota yet. Find each control below by name in the list
+Waves H-Delay has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

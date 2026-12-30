@@ -1,6 +1,6 @@
 ---
 name: dance-pop
-description: How to write dance-pop in Nota with built-in devices - 115-128 BPM four-on-the-floor pop songs, club-ready drums, pumping synths, a big vocal chorus and a post-chorus drop or synth hook.
+description: How to write dance-pop in XONE Studio with built-in devices - 115-128 BPM four-on-the-floor pop songs, club-ready drums, pumping synths, a big vocal chorus and a post-chorus drop or synth hook.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -46,7 +46,7 @@ CH     x x x x x x x x x x x x x x x x
 Snare  . . . . . . . . . . . . x x x x     a snare roll at the end of the pre-chorus
 ```
 
-- In Nota, use **Nota Rhythm** or **Nota Drum Rack** with the *Kompakt* or *Neon* kit;
+- In XONE Studio, use **Rhythm** or **Drum Rack** with the *Kompakt* or *Neon* kit;
   *Mirrorball* for disco-flavoured dance-pop.
 
 ## Bass and harmony
@@ -62,19 +62,19 @@ Snare  . . . . . . . . . . . . x x x x     a snare roll at the end of the pre-ch
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Rhythm or Nota Drum Rack, kit *Kompakt*, *Neon* or *Mirrorball* | straight |
-| Chord stabs | Nota Volt or `nota-keys` with `nota-chord` | `nota-chord.type` min7 or maj7, short notes |
-| Pumping pads | Nota Aurora with `nota-compressor` keyed from the kick | `nota-compressor.External Key` on, release 100–150 ms |
-| Post-chorus lead | Nota Volt (supersaw or pluck) | unison, bright |
+| Drums | Rhythm or Drum Rack, kit *Kompakt*, *Neon* or *Mirrorball* | straight |
+| Chord stabs | Volt or `nota-keys` with `nota-chord` | `nota-chord.type` min7 or maj7, short notes |
+| Pumping pads | Aurora with `nota-compressor` keyed from the kick | `nota-compressor.External Key` on, release 100–150 ms |
+| Post-chorus lead | Volt (supersaw or pluck) | unison, bright |
 | Vocal chops | `nota-sampler` | slice a vocal; `nota-sampler.transposeSt` for melody |
-| Bass | Nota Volt | Mono, short decay |
+| Bass | Volt | Mono, short decay |
 | Builds | `nota-auto-filter` on the music bus | `nota-auto-filter.Freq` rising over 8 bars |
 | Vocal | `nota-auto-shift`, `nota-compressor`, `nota-dynamic-eq` | as in the `pop` skill |
 | Space | `nota-reverb` and `nota-delay` on returns | plate and 1/8 dotted |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

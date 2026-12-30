@@ -1,6 +1,6 @@
 ---
 name: waves-renaissance-compressor
-description: How to use Waves Renaissance Compressor in Nota - an easy compressor with opto and electro modes, with recipes for vocals, bass, drums, buses and gentle expansion.
+description: How to use Waves Renaissance Compressor in XONE Studio - an easy compressor with opto and electro modes, with recipes for vocals, bass, drums, buses and gentle expansion.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -20,7 +20,7 @@ a warm or smooth tone and a built-in output limiter that prevents overs.
 Choose it if you know its response. `nota-compressor` has the same functions with more
 characters.
 
-**Install:** commercial, from Waves (waves.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from Waves (waves.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -29,7 +29,7 @@ output stage → soft limiter → gain.
 
 ## Parameters that matter
 
-Waves Renaissance Compressor has no adapter profile in Nota yet. Find each control below by
+Waves Renaissance Compressor has no adapter profile in XONE Studio yet. Find each control below by
 name in the list `describe_device` returns and address it by its stable id; exact names can
 differ between versions. What the plug-in does not expose is set in its own editor.
 

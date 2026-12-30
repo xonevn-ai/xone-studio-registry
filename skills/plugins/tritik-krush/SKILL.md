@@ -1,6 +1,6 @@
 ---
 name: tritik-krush
-description: How to use the free Tritik Krush in Nota - bit and rate reduction with drive, filter and LFO, with recipes for drums, synths, vocals, chiptune and risers.
+description: How to use the free Tritik Krush in XONE Studio - bit and rate reduction with drive, filter and LFO, with recipes for drums, synths, vocals, chiptune and risers.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ Choose it for its modulation in one place. `nota-crush` has bits, rate, jitter, 
 anti-alias in named parameters, and `nota-auto-filter` adds the filter.
 
 **Install:** free of charge, but only from Tritik (tritik.com); its licence does not allow
-redistribution, so it is not in Nota's plug-in store.
+redistribution, so it is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ The LFO, free or synced, has an amount for each control.
 
 ## Parameters that matter
 
-Tritik Krush has no adapter profile in Nota yet. Find each control below by name in the list
+Tritik Krush has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

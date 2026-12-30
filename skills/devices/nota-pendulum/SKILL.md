@@ -1,6 +1,6 @@
 ---
 name: nota-pendulum
-description: How to make generative arpeggios with Nota Pendulum — balls swinging across a held chord, sync, motion and scale.
+description: How to make generative arpeggios with Pendulum — balls swinging across a held chord, sync, motion and scale.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: instrument, kind: 8, version: 1 }
 ---
 
-# Nota Pendulum
+# Pendulum
 
 ## What it is for
 

@@ -1,6 +1,6 @@
 ---
 name: jazz-rap
-description: How to make jazz rap beats in Nota with built-in devices - 85-100 BPM swung drums under jazz samples, upright bass lines, muted trumpet, Rhodes and vibraphone, extended chords and a relaxed flow.
+description: How to make jazz rap beats with XONE Studio's built-ins - 85-100 BPM swung drums under jazz samples, upright bass lines, muted trumpet, Rhodes and vibraphone, extended chords and a relaxed flow.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -40,7 +40,7 @@ Snare  . . . . x . . . . . . . x . . .
 Ride   x . . x x . . x x . . x x . . x     a jazz ride feel over the beat
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Velvet* (jazz brushes) or *Crate* kit, Swing 60 %.
+- In XONE Studio, use **Drum Rack** with the *Velvet* (jazz brushes) or *Crate* kit, Swing 60 %.
 
 ## Bass and harmony
 
@@ -53,7 +53,7 @@ Ride   x . . x x . . x x . . x x . . x     a jazz ride feel over the beat
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Velvet* or *Crate* | Swing 60 % |
+| Drums | Drum Rack, kit *Velvet* or *Crate* | Swing 60 % |
 | Rhodes | `nota-keys` | `nota-keys.model` Tine, soft |
 | Upright bass | `nota-mosaic` or `nota-sampler` with an upright bass | |
 | Horns | `nota-mosaic` with trumpet or sax multisamples | |
@@ -64,7 +64,7 @@ Ride   x . . x x . . x x . . x x . . x     a jazz ride feel over the beat
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

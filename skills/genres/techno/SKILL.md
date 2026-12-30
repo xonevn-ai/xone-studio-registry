@@ -1,6 +1,6 @@
 ---
 name: techno
-description: How to write techno in Nota with built-in devices - 125-140 BPM relentless four-on-the-floor, rumbling kick-bass, hypnotic loops, industrial textures and slow evolution over long DJ-oriented tracks.
+description: How to write techno with XONE Studio's built-ins - 125-140 BPM relentless four-on-the-floor, rumbling kick-bass, hypnotic loops, industrial textures and slow evolution over long DJ-oriented tracks.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -54,7 +54,7 @@ Perc   . . x . . x . . . . x . . x . .     metallic hits, toms or noise bursts
   kick to a reverb, low-pass and distort the return, and sidechain it to the kick so it fills
   the gaps (an off-beat low drone).
 - **Percussion:** metallic, industrial and noisy; panned and delayed.
-- In Nota, use **Nota Rhythm** with the *Bunker* (warehouse techno) or *Foundry* (industrial
+- In XONE Studio, use **Rhythm** with the *Bunker* (warehouse techno) or *Foundry* (industrial
   metal) kit; *Circuit* or *Micron* for Detroit and electro-leaning tracks.
 
 ## Bass and harmony
@@ -71,12 +71,12 @@ Perc   . . x . . x . . . . x . . x . .     metallic hits, toms or noise bursts
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Rhythm, kit *Bunker* or *Foundry* | straight, short decays on hats |
+| Drums | Rhythm, kit *Bunker* or *Foundry* | straight, short decays on hats |
 | Rumble | `nota-reverb` on the kick send, then `nota-forge` and `nota-auto-filter` | `nota-reverb.Wet Only` on; `nota-forge.amountDb` 10–20; low-pass at 150–250 Hz |
 | Rumble ducking | `nota-compressor` on the rumble keyed from the kick | `nota-compressor.External Key` on, fast attack, release 150–250 ms |
-| Sequenced synth | Nota Volt with `nota-arp` | `nota-arp.rate` 1/16, `nota-arp.order` as-played, `nota-arp.steps` 3, 5 or 7 for polymeters |
-| Acid line | Nota Volt, saw, 24 dB low-pass, high resonance | `nota-auto-filter.Freq` and `nota-auto-filter.Res` automated |
-| Stabs | Nota Operator (FM) or Nota Volt | short, with delay |
+| Sequenced synth | Volt with `nota-arp` | `nota-arp.rate` 1/16, `nota-arp.order` as-played, `nota-arp.steps` 3, 5 or 7 for polymeters |
+| Acid line | Volt, saw, 24 dB low-pass, high resonance | `nota-auto-filter.Freq` and `nota-auto-filter.Res` automated |
+| Stabs | Operator (FM) or Volt | short, with delay |
 | Industrial texture | `nota-forge` and `nota-crush` on percussion | `nota-forge.stage[1].type` Fuzz; `nota-crush.Bits` 8–10 |
 | Space | `nota-reverb` on a return | dark hall, `nota-reverb.High Cut` low |
 | Echoes | `nota-delay` on a return | 1/8 dotted or 3/16, `nota-delay.Feedback` 50 %, `nota-delay.Tape Mode` on |
@@ -84,7 +84,7 @@ Perc   . . x . . x . . . . x . . x . .     metallic hits, toms or noise bursts
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the whole palette. A 303-style bass plug-in can replace Nota Volt for
+XONE Studio's built-ins cover the whole palette. A 303-style bass plug-in can replace Volt for
 acid lines. No plug-in skill is required.
 
 ## Arrangement

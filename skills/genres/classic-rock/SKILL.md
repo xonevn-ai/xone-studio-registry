@@ -1,6 +1,6 @@
 ---
 name: classic-rock
-description: How to write 1960s-70s classic rock in Nota with built-in devices - 100-140 BPM live band grooves, crunchy amp guitars and riffs, Hammond-style organ, melodic bass, guitar solos and a warm analog mix.
+description: How to write 1960s-70s classic rock with XONE Studio's built-ins - 100-140 BPM live band grooves, crunchy amp guitars and riffs, Hammond-style organ, melodic bass, guitar solos and a warm analog mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -48,7 +48,7 @@ Crash  x . . . . . . . . . . . . . . .     on section downbeats
 
 - **Shuffle:** hats and kick on the first and third triplet of each beat.
 - **Fills:** tom rolls around the kit into choruses and solos.
-- In Nota, use **Nota Drum Rack** with the *Brass Room* (live rock in a big room) kit;
+- In XONE Studio, use **Drum Rack** with the *Brass Room* (live rock in a big room) kit;
   humanise with `nota-random` (`nota-random.timingMaxMs` 8, `nota-random.velocityRange` 20).
 
 ## Bass and harmony
@@ -64,10 +64,10 @@ Crash  x . . . . . . . . . . . . . . .     on section downbeats
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Brass Room* | humanised |
+| Drums | Drum Rack, kit *Brass Room* | humanised |
 | Rhythm guitar | recorded guitar through `nota-valve` | `nota-valve.Model` Rock (3), `nota-valve.Gain` 5–6, `nota-valve.Middle` 6 |
 | Lead guitar | `nota-valve` | `nota-valve.Model` Lead (4), `nota-valve.Gain` 6–7; `nota-delay` slapback |
-| Organ | Nota Volt (organ patch) with `nota-orbit` and `nota-valve` | `nota-orbit.Rate` fast for the rotary feel; `nota-valve.Model` Blues (2) low gain for grit |
+| Organ | Volt (organ patch) with `nota-orbit` and `nota-valve` | `nota-orbit.Rate` fast for the rotary feel; `nota-valve.Model` Blues (2) low gain for grit |
 | Piano | `nota-mosaic` with a piano multisample | |
 | Bass | recorded bass through `nota-valve` | `nota-valve.Model` Bass (6), `nota-valve.Mix` 0.5 |
 | Tape | `nota-vintage` on the bus | `nota-vintage.Drive` low, `nota-vintage.Wow` very low |
@@ -76,7 +76,7 @@ Crash  x . . . . . . . . . . . . . . .     on section downbeats
 
 ## Plug-in alternatives
 
-Nota's built-ins cover amp and effects; organ and piano sound best from samples or recordings.
+XONE Studio's built-ins cover amp and effects; organ and piano sound best from samples or recordings.
 No plug-in skill is required.
 
 ## Arrangement

@@ -1,6 +1,6 @@
 ---
 name: massive
-description: How to use the original Native Instruments Massive in Nota - wave scanning, Performer and Stepper, macros and feedback, with recipes for wobbles, Reese basses, leads and pads.
+description: How to use the original Native Instruments Massive in XONE Studio - wave scanning, Performer and Stepper, macros and feedback, with recipes for wobbles, Reese basses, leads and pads.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,11 +19,11 @@ wave-scanning oscillators, two filters, a feedback path and drawn rhythmic modul
 heavy basses and sharp leads from a compact, clear layout.
 
 Choose it for an old project, for its large pool of existing presets, or for that particular
-bass sound. For a new wavetable sound Nota Aurora needs no plug-in. Massive XL (`massive-xl`)
+bass sound. For a new wavetable sound Aurora needs no plug-in. Massive XL (`massive-xl`)
 is a different instrument and does not replace it in old projects.
 
 **Install:** commercial, from Native Instruments (native-instruments.com) only. It is not in
-Nota's plug-in store.
+XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -34,7 +34,7 @@ effects go at chosen points of the path, and any one oscillator can bypass the f
 
 ## Parameters that matter
 
-NI Massive has no adapter profile in Nota yet. Find each control below by name in the list
+NI Massive has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 
@@ -66,7 +66,7 @@ versions. What the plug-in does not expose is set in its own editor.
 - **Free-running phase on a bass:** each note hits differently. Turn on restart via gate.
 - **Feedback raised without watching the level:** it grows suddenly. Put `nota-ceiling` after
   it while designing.
-- **Mixing up Performers and Steppers with Nota's grid:** set their sync and restart so that
+- **Mixing up Performers and Steppers with XONE Studio's grid:** set their sync and restart so that
   the pattern begins on the bar.
 - **Loading Massive X or Massive XL presets here:** the formats differ.
 

@@ -1,6 +1,6 @@
 ---
 name: black-metal
-description: How to write black metal in Nota with built-in devices - 140-240 BPM blast beats, tremolo-picked minor riffs, shrieked vocals, thin cold guitars, atmospheric keyboards and a raw or epic mix.
+description: How to write black metal in XONE Studio with built-in devices - 140-240 BPM blast beats, tremolo-picked minor riffs, shrieked vocals, thin cold guitars, atmospheric keyboards and a raw or epic mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -44,7 +44,7 @@ Cymbal x . x . x . x . x . x . x . x .
 ```
 
 - Thin, distant drums in raw black metal; big in atmospheric styles.
-- In Nota, use **Nota Drum Rack** with the *Foundry* or *Brass Room* kit.
+- In XONE Studio, use **Drum Rack** with the *Foundry* or *Brass Room* kit.
 
 ## Bass and harmony
 
@@ -57,16 +57,16 @@ Cymbal x . x . x . x . x . x . x . x .
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Foundry* or *Brass Room* | |
+| Drums | Drum Rack, kit *Foundry* or *Brass Room* | |
 | Guitars | recorded, through `nota-valve` | `nota-valve.Model` Heavy (5), `nota-valve.Gain` 8, `nota-valve.Bass` 3, `nota-valve.Treble` 8 (thin, cold) |
 | Raw sound | `nota-crush` or `nota-vintage` on the bus | light lo-fi |
-| Keyboards | Nota Aurora or Nota Volt | choirs, strings, organ |
+| Keyboards | Aurora or Volt | choirs, strings, organ |
 | Bass | recorded bass | often low in the mix |
 | Space | `nota-reverb` | long halls on vocals and keys |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

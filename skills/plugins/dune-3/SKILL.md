@@ -1,6 +1,6 @@
 ---
 name: dune-3
-description: How to use Synapse Audio DUNE 3 in Nota - per-voice unison modulation, two layers and strong filters, with recipes for wide leads, basses and moving pads.
+description: How to use Synapse Audio DUNE 3 in XONE Studio - per-voice unison modulation, two layers and strong filters, with recipes for wide leads, basses and moving pads.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -20,9 +20,9 @@ matrix, so one note can be a chord, a stereo spread or a small ensemble. Two com
 can be stacked or split.
 
 Choose it for very wide, detailed leads and pads where each unison voice should differ. For
-ordinary unison, Nota Volt or Nota Aurora is simpler.
+ordinary unison, Volt or Aurora is simpler.
 
-**Install:** commercial, from Synapse Audio (synapse-audio.com) only. It is not in Nota's
+**Install:** commercial, from Synapse Audio (synapse-audio.com) only. It is not in XONE Studio's
 plug-in store.
 
 ## Signal flow
@@ -33,7 +33,7 @@ Envelopes, multi-segment envelopes and LFOs work per voice.
 
 ## Parameters that matter
 
-Synapse Audio DUNE 3 has no adapter profile in Nota yet. Find each control below by name in the
+Synapse Audio DUNE 3 has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

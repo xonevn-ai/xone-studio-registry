@@ -1,6 +1,6 @@
 ---
 name: tal-reverb-4
-description: How to use the free TAL-Reverb-4 in Nota - a modulated vintage plate with few controls, with recipes for synths, vocals, snares, ambient sends and dub.
+description: How to use the free TAL-Reverb-4 in XONE Studio - a modulated vintage plate with few controls, with recipes for synths, vocals, snares, ambient sends and dub.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ Choose it for that soft bloom at no cost. `nota-reverb` in plate mode with vinta
 modulation is close.
 
 **Install:** free of charge, but only from TAL Software (tal-software.com); its licence does
-not allow redistribution, so it is not in Nota's plug-in store.
+not allow redistribution, so it is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ and wet.
 
 ## Parameters that matter
 
-TAL-Reverb-4 has no adapter profile in Nota yet. Find each control below by name in the list
+TAL-Reverb-4 has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

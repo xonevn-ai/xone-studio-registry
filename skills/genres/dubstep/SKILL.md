@@ -1,6 +1,6 @@
 ---
 name: dubstep
-description: How to write dubstep in Nota with built-in devices - 140 BPM half-time drums, wobble and growl basses, deep subs, sparse intros and heavy drops, from UK deep dubstep to brostep.
+description: How to write dubstep in XONE Studio with built-in devices - 140 BPM half-time drums, wobble and growl basses, deep subs, sparse intros and heavy drops, from UK deep dubstep to brostep.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -50,7 +50,7 @@ Perc   . . . x . . . . . . x . . . . x     rims, shakers, metallic hits
   5 kHz crack.
 - **Kick:** short and deep, leaving space for the sub.
 - **Fills:** triplet hats, snare rolls at 1/16 and 1/32, pitched toms.
-- In Nota, use **Nota Rhythm** or **Nota Drum Rack** with the *Neon* or *Bunker* kit; *Yard*
+- In XONE Studio, use **Rhythm** or **Drum Rack** with the *Neon* or *Bunker* kit; *Yard*
   (dub and reggae) for UK deep dubstep.
 
 ## Bass and harmony
@@ -67,10 +67,10 @@ Perc   . . . x . . . . . . x . . . . x     rims, shakers, metallic hits
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Rhythm or Nota Drum Rack, kit *Neon*, *Bunker* or *Yard* | UK swing 55 %; brostep straight |
-| Sub | Nota Volt (sine) | Mono, no unison |
-| Wobble bass | Nota Volt (saw) with `nota-auto-filter` | `nota-auto-filter.LFO On` on, `nota-auto-filter.LFO Sync` on, `nota-auto-filter.LFO Amt` high, `nota-auto-filter.Res` medium; automate `nota-auto-filter.LFO Rate` per note |
-| Growl bass | Nota Operator (FM) | high modulation index, fast pitch envelope |
+| Drums | Rhythm or Drum Rack, kit *Neon*, *Bunker* or *Yard* | UK swing 55 %; brostep straight |
+| Sub | Volt (sine) | Mono, no unison |
+| Wobble bass | Volt (saw) with `nota-auto-filter` | `nota-auto-filter.LFO On` on, `nota-auto-filter.LFO Sync` on, `nota-auto-filter.LFO Amt` high, `nota-auto-filter.Res` medium; automate `nota-auto-filter.LFO Rate` per note |
+| Growl bass | Operator (FM) | high modulation index, fast pitch envelope |
 | Distortion | `nota-forge` | `nota-forge.stage[1].type` Fuzz, `nota-forge.amountDb` 15–25, `nota-forge.routing` Multiband to keep the sub clean |
 | Bitcrush grit | `nota-crush` | `nota-crush.Bits` 6–10, `nota-crush.Dry/Wet` 30–50 % |
 | Resampling | `nota-sampler` | render a bass to audio, chop and pitch it |
@@ -80,7 +80,7 @@ Perc   . . . x . . . . . . x . . . . x     rims, shakers, metallic hits
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. A wavetable synth plug-in is common for brostep growls.
+XONE Studio's built-ins cover the palette. A wavetable synth plug-in is common for brostep growls.
 No plug-in skill is required.
 
 ## Arrangement

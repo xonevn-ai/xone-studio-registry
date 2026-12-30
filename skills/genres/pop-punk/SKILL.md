@@ -1,6 +1,6 @@
 ---
 name: pop-punk
-description: How to write pop punk in Nota with built-in devices - 150-200 BPM fast punk beats, palm-muted power chords, catchy melodic choruses, gang vocals, double-tracked guitars and a bright, tight mix.
+description: How to write pop punk in XONE Studio with built-in devices - 150-200 BPM fast punk beats, palm-muted power chords, catchy melodic choruses, gang vocals, double-tracked guitars and a bright, tight mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -46,7 +46,7 @@ Hat    x . x . x . x . x . x . x . x .     crash-ride in choruses
 ```
 
 - Tight, punchy, sample-reinforced drums.
-- In Nota, use **Nota Drum Rack** with the *Brass Room* kit; tighter decays.
+- In XONE Studio, use **Drum Rack** with the *Brass Room* kit; tighter decays.
 
 ## Bass and harmony
 
@@ -59,7 +59,7 @@ Hat    x . x . x . x . x . x . x . x .     crash-ride in choruses
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Brass Room* | tight |
+| Drums | Drum Rack, kit *Brass Room* | tight |
 | Rhythm guitars | recorded, 2–4 takes panned hard, through `nota-valve` | `nota-valve.Model` Lead (4), `nota-valve.Gain` 6, `nota-valve.Gate` on |
 | Lead lines | `nota-valve` | Lead (4) |
 | Bass | recorded bass through `nota-valve` | `nota-valve.Model` Bass (6), punchy |
@@ -69,7 +69,7 @@ Hat    x . x . x . x . x . x . x . x .     crash-ride in choruses
 
 ## Plug-in alternatives
 
-Nota's built-ins cover amp and effects. No plug-in skill is required.
+XONE Studio's built-ins cover amp and effects. No plug-in skill is required.
 
 ## Arrangement
 

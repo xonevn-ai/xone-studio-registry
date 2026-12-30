@@ -1,6 +1,6 @@
 ---
 name: heavy-metal
-description: How to write traditional heavy metal in Nota with built-in devices - 100-180 BPM galloping riffs, twin harmonised lead guitars, high-gain tones, pounding drums, operatic vocals and big solos.
+description: How to write traditional heavy metal in XONE Studio with built-in devices - 100-180 BPM galloping riffs, twin harmonised lead guitars, high-gain tones, pounding drums, operatic vocals and big solos.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -42,7 +42,7 @@ Snare  . . . . x . . . . . . . x . . .
 Ride   x . x . x . x . x . x . x . x .     crash-ride
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Brass Room* kit, a punchy kick.
+- In XONE Studio, use **Drum Rack** with the *Brass Room* kit, a punchy kick.
 
 ## Bass and harmony
 
@@ -56,7 +56,7 @@ Ride   x . x . x . x . x . x . x . x .     crash-ride
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Brass Room* | tight |
+| Drums | Drum Rack, kit *Brass Room* | tight |
 | Rhythm guitars | recorded, two takes panned, through `nota-valve` | `nota-valve.Model` Lead (4), `nota-valve.Gain` 7, `nota-valve.Middle` 6, `nota-valve.Gate` on |
 | Twin leads | two lead takes, harmonised a 3rd apart | `nota-valve.Model` Lead (4); `nota-delay` 1/8 |
 | Bass | recorded bass through `nota-valve` | `nota-valve.Model` Bass (6) |
@@ -65,7 +65,7 @@ Ride   x . x . x . x . x . x . x . x .     crash-ride
 
 ## Plug-in alternatives
 
-Nota's built-ins cover amp and effects. No plug-in skill is required.
+XONE Studio's built-ins cover amp and effects. No plug-in skill is required.
 
 ## Arrangement
 

@@ -1,6 +1,6 @@
 ---
 name: alternative-rock
-description: How to write alternative rock in Nota with built-in devices - 90-150 BPM quiet-loud dynamics, clean arpeggiated verses and distorted choruses, alternate harmony, heavy bass and emotive vocals.
+description: How to write alternative rock in XONE Studio with built-in devices - 90-150 BPM quiet-loud dynamics, clean arpeggiated verses and distorted choruses, alternate harmony, heavy bass and emotive vocals.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -46,7 +46,7 @@ Ride   x . x . x . x . x . x . x . x .     chorus: crash-ride or open hats
 ```
 
 - Big, roomy acoustic drums; the snare heavy.
-- In Nota, use **Nota Drum Rack** with the *Brass Room* kit.
+- In XONE Studio, use **Drum Rack** with the *Brass Room* kit.
 
 ## Bass and harmony
 
@@ -60,7 +60,7 @@ Ride   x . x . x . x . x . x . x . x .     chorus: crash-ride or open hats
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Brass Room* | humanised |
+| Drums | Drum Rack, kit *Brass Room* | humanised |
 | Clean verse guitar | recorded guitar through `nota-valve` and `nota-chorus` | `nota-valve.Model` Clean (0); `nota-chorus.mode` Classic |
 | Distorted chorus guitar | `nota-valve` | `nota-valve.Model` Heavy (5) or Lead (4), `nota-valve.Gain` 7, `nota-valve.Middle` 4 |
 | Fuzz | `nota-forge` | `nota-forge.stage[1].type` Fuzz for grungy layers |
@@ -70,7 +70,7 @@ Ride   x . x . x . x . x . x . x . x .     chorus: crash-ride or open hats
 
 ## Plug-in alternatives
 
-Nota's built-ins cover amp and effects. No plug-in skill is required.
+XONE Studio's built-ins cover amp and effects. No plug-in skill is required.
 
 ## Arrangement
 

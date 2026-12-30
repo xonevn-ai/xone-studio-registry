@@ -1,6 +1,6 @@
 ---
 name: soundtoys-decapitator
-description: How to use Soundtoys Decapitator in Nota - five analog styles with punish and tone, with recipes for bass, vocals, drums, synths and parallel dirt.
+description: How to use Soundtoys Decapitator in XONE Studio - five analog styles with punish and tone, with recipes for bass, vocals, drums, synths and parallel dirt.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ reacts to playing dynamics.
 Choose it when one knob should give a convincing analog edge. `nota-forge` offers three
 routable stages, and `nota-valve` amp tones.
 
-**Install:** commercial, from Soundtoys (soundtoys.com) only. It is not in Nota's plug-in
+**Install:** commercial, from Soundtoys (soundtoys.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -31,7 +31,7 @@ option) → mix → output with optional auto gain.
 
 ## Parameters that matter
 
-Soundtoys Decapitator has no adapter profile in Nota yet. Find each control below by name in
+Soundtoys Decapitator has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

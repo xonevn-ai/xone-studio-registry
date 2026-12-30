@@ -1,6 +1,6 @@
 ---
 name: nota-eq-8
-description: How to shape tone with Nota EQ-8 — cuts, shelves and bells per band, mid/side and linear phase — and how to check the result.
+description: How to shape tone with EQ-8 — cuts, shelves and bells per band, mid/side and linear phase — and how to check the result.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: audio, kind: 0, version: 1 }
 ---
 
-# Nota EQ-8
+# EQ-8
 
 ## What it is for
 

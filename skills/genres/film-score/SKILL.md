@@ -1,6 +1,6 @@
 ---
 name: film-score
-description: How to write a soundtrack or film score in Nota with built-in devices - themes and leitmotifs, scoring to picture and hit points, orchestral and hybrid palettes and broadcast loudness.
+description: How to write a soundtrack or film score in XONE Studio with built-in devices - themes and leitmotifs, scoring to picture and hit points, orchestral and hybrid palettes and broadcast loudness.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -50,7 +50,7 @@ Hits   x . . . . . . . . . . . . . . .     impacts on downbeats and hit points
 Pulse  x x x x x x x x x x x x x x x x     a string or synth ostinato
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Titan* (trailer percussion) or *Pit* (orchestral)
+- In XONE Studio, use **Drum Rack** with the *Titan* (trailer percussion) or *Pit* (orchestral)
   kit.
 
 ## Bass and harmony
@@ -67,11 +67,11 @@ Pulse  x x x x x x x x x x x x x x x x     a string or synth ostinato
 | Role | Device | Settings |
 |---|---|---|
 | Orchestra | `nota-mosaic` with orchestral multisamples, one track per section | `nota-mosaic.releaseTriggers` on |
-| Hybrid synths | Nota Aurora, Nota Volt | pulses, drones, risers |
+| Hybrid synths | Aurora, Volt | pulses, drones, risers |
 | Ostinatos | `nota-arp` | `nota-arp.rate` 1/16, `nota-arp.order` as-played |
-| Percussion | Nota Drum Rack, kit *Titan* or *Pit* | |
-| Textures | Nota Grain | granular drones |
-| Risers and impacts | Nota Volt noise through `nota-auto-filter`; `nota-reverb` tails | |
+| Percussion | Drum Rack, kit *Titan* or *Pit* | |
+| Textures | Grain | granular drones |
+| Risers and impacts | Volt noise through `nota-auto-filter`; `nota-reverb` tails | |
 | Hall | `nota-chamber` | `nota-chamber.Conv On` with a hall IR |
 | Loudness | `nota-level` | `nota-level.targetLufs` −24 for broadcast |
 

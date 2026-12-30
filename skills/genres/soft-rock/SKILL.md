@@ -1,6 +1,6 @@
 ---
 name: soft-rock
-description: How to write soft rock in Nota with built-in devices - 70-110 BPM mellow grooves, clean and chorused guitars, electric piano, smooth vocal harmonies, gentle drums and a polished, warm mix.
+description: How to write soft rock in XONE Studio with built-in devices - 70-110 BPM mellow grooves, clean and chorused guitars, electric piano, smooth vocal harmonies, gentle drums and a polished, warm mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -42,7 +42,7 @@ Hat    x . x . x . x . x . x . x . x .     1/8 or light 1/16
 ```
 
 - Dry, tight, damped drums (the 1970s "dead" sound).
-- In Nota, use **Nota Drum Rack** with the *Atelier* kit; short decays.
+- In XONE Studio, use **Drum Rack** with the *Atelier* kit; short decays.
 
 ## Bass and harmony
 
@@ -55,18 +55,18 @@ Hat    x . x . x . x . x . x . x . x .     1/8 or light 1/16
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Atelier* | humanised, damped |
+| Drums | Drum Rack, kit *Atelier* | humanised, damped |
 | Electric piano | `nota-keys` | `nota-keys.model` Tine, `nota-keys.tremolo` on, slow |
 | Clean guitar | recorded guitar through `nota-valve` and `nota-chorus` | `nota-valve.Model` Clean (0); `nota-chorus.mode` Classic |
 | Acoustic guitar | recorded or `nota-mosaic` | |
 | Bass | recorded bass or `nota-sampler` | smooth |
-| Pads and strings | Nota Consort or Nota Aurora | soft |
+| Pads and strings | Consort or Aurora | soft |
 | Vocal | `nota-compressor`, `nota-dynamic-eq` | smooth |
 | Space | `nota-reverb` | plate on vocals, `nota-delay` on guitar |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

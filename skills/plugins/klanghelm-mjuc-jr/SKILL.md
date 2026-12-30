@@ -1,6 +1,6 @@
 ---
 name: klanghelm-mjuc-jr
-description: How to use the free Klanghelm MJUC jr. in Nota - variable-mu tube compression with two knobs, with recipes for vocals, bass, keys, buses and slow levelling.
+description: How to use the free Klanghelm MJUC jr. in XONE Studio - variable-mu tube compression with two knobs, with recipes for vocals, bass, keys, buses and slow levelling.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ Choose it for quick warmth. `nota-compressor` with the opto or glue character fo
 little `nota-forge` is the built-in way.
 
 **Install:** free of charge, but only from Klanghelm (klanghelm.com); its licence does not
-allow redistribution, so it is not in Nota's plug-in store.
+allow redistribution, so it is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ output.
 
 ## Parameters that matter
 
-Klanghelm MJUC jr. has no adapter profile in Nota yet. Find each control below by name in the
+Klanghelm MJUC jr. has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

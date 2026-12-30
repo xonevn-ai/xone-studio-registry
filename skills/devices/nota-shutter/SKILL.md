@@ -1,6 +1,6 @@
 ---
 name: nota-shutter
-description: How to gate noise, tighten drums, duck from a key and play rhythmic gate patterns with Nota Shutter.
+description: How to gate noise, tighten drums, duck from a key and play rhythmic gate patterns with Shutter.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: audio, kind: 19, version: 1 }
 ---
 
-# Nota Shutter
+# Shutter
 
 ## What it is for
 

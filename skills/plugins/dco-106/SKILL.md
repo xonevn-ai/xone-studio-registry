@@ -1,6 +1,6 @@
 ---
 name: dco-106
-description: How to use Cherry Audio DCO-106 in Nota - Juno-style chorus sounds with unison and chord memory, with recipes for pads, basses, plucks and synthwave chords.
+description: How to use Cherry Audio DCO-106 in XONE Studio - Juno-style chorus sounds with unison and chord memory, with recipes for pads, basses, plucks and synthwave chords.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -18,11 +18,11 @@ An emulation of the Roland Juno-106: one oscillator per voice with saw, pulse, s
 once, a smooth filter and the famous stereo chorus. It adds unison, chord memory, an
 arpeggiator, delay and reverb. It gets a finished sound with very few controls.
 
-Choose it when the project needs that chorus and simplicity. Nota's store has a free
+Choose it when the project needs that chorus and simplicity. XONE Studio's store has a free
 alternative in the same family, Ultramaster KR-106 (id `ultramaster-kr106`); `nota-twin` with
 `nota-chorus` comes near.
 
-**Install:** commercial, from Cherry Audio (cherryaudio.com) only. It is not in Nota's plug-in
+**Install:** commercial, from Cherry Audio (cherryaudio.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -33,7 +33,7 @@ everything.
 
 ## Parameters that matter
 
-Cherry Audio DCO-106 has no adapter profile in Nota yet. Find each control below by name in the
+Cherry Audio DCO-106 has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

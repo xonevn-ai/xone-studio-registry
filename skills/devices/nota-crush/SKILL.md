@@ -1,6 +1,6 @@
 ---
 name: nota-crush
-description: How to use Nota Crush for bit and sample-rate reduction, aliasing, foldback and lo-fi grit.
+description: How to use Crush for bit and sample-rate reduction, aliasing, foldback and lo-fi grit.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: audio, kind: 12, version: 1 }
 ---
 
-# Nota Crush
+# Crush
 
 ## What it is for
 

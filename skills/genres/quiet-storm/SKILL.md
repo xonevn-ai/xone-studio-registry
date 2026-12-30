@@ -1,6 +1,6 @@
 ---
 name: quiet-storm
-description: How to write quiet storm R&B in Nota with built-in devices - 60-80 BPM smooth late-night ballads, soft drums, lush electric piano and strings, fretless-style bass, sax lines and sensual vocals.
+description: How to write quiet storm R&B in XONE Studio with built-in devices - 60-80 BPM smooth late-night ballads, soft drums, lush electric piano and strings, fretless-style bass, sax lines and sensual vocals.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -41,7 +41,7 @@ Snare  . . . . x . . . . . . . x . . .     soft snare or rim with a long plate
 Hat    x . x . x . x . x . x . x . x .     soft
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Velvet* or *Linnwood* kit; soft velocities.
+- In XONE Studio, use **Drum Rack** with the *Velvet* or *Linnwood* kit; soft velocities.
 
 ## Bass and harmony
 
@@ -54,17 +54,17 @@ Hat    x . x . x . x . x . x . x . x .     soft
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Velvet* or *Linnwood* | soft |
+| Drums | Drum Rack, kit *Velvet* or *Linnwood* | soft |
 | Electric piano | `nota-keys` | `nota-keys.model` Tine, `nota-chorus` light |
-| DX-style EP | Nota Operator (FM) | 80s electric piano tones |
-| Strings | `nota-mosaic` with strings, or Nota Consort | slow attack |
-| Bass | Nota Volt (sine-triangle) | glide 60–100 ms |
+| DX-style EP | Operator (FM) | 80s electric piano tones |
+| Strings | `nota-mosaic` with strings, or Consort | slow attack |
+| Bass | Volt (sine-triangle) | glide 60–100 ms |
 | Sax | `nota-mosaic` with a sax multisample | |
 | Space | `nota-reverb` | lush plate, long |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

@@ -1,6 +1,6 @@
 ---
 name: spire
-description: How to use Reveal Sound Spire in Nota - oscillator modes, dual filters and the built-in shaper, with recipes for EDM leads, psytrance basses and plucks.
+description: How to use Reveal Sound Spire in XONE Studio - oscillator modes, dual filters and the built-in shaper, with recipes for EDM leads, psytrance basses and plucks.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -20,9 +20,9 @@ multimode filters and a mastering-style effects section. It sounds bright and fi
 away.
 
 Choose it for loud, polished EDM, trance and psytrance sounds. For a single bass or lead voice
-with room to process it, use Nota Volt followed by `nota-forge`.
+with room to process it, use Volt followed by `nota-forge`.
 
-**Install:** commercial, from Reveal Sound (reveal-sound.com) only. It is not in Nota's plug-in
+**Install:** commercial, from Reveal Sound (reveal-sound.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -33,7 +33,7 @@ Four envelopes, four LFOs and two steppers modulate through the matrix.
 
 ## Parameters that matter
 
-Reveal Sound Spire has no adapter profile in Nota yet. Find each control below by name in the
+Reveal Sound Spire has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

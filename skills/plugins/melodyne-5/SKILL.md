@@ -1,6 +1,6 @@
 ---
 name: melodyne-5
-description: How to use Celemony Melodyne 5 in Nota - transferring audio, editing pitch, timing and level by note, with recipes for vocals, doubles, bass and samples and its limits.
+description: How to use Celemony Melodyne 5 in XONE Studio - transferring audio, editing pitch, timing and level by note, with recipes for vocals, doubles, bass and samples and its limits.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,9 +19,9 @@ length, level and formant; higher editions edit chords and several tracks. It gi
 natural vocal tuning when edited by hand.
 
 Choose it for careful work on an exposed vocal. For automatic correction use `nota-auto-shift`,
-and for timing use the warp markers of a Nota audio clip.
+and for timing use the warp markers of a XONE Studio audio clip.
 
-**Install:** commercial, from Celemony (celemony.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from Celemony (celemony.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ back in place of the live input, in sync with the song.
 
 ## Parameters that matter
 
-Celemony Melodyne 5 has no adapter profile in Nota yet. Find each control below by name in the
+Celemony Melodyne 5 has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

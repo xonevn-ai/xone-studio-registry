@@ -1,6 +1,6 @@
 ---
 name: analog-lab-pro
-description: How to use Arturia Analog Lab Pro in Nota - browsing by sound type, macro controls and multis, with recipes for vintage keys, brass, pads and basses.
+description: How to use Arturia Analog Lab Pro in XONE Studio - browsing by sound type, macro controls and multis, with recipes for vintage keys, brass, pads and basses.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,9 +19,9 @@ synthesizers, electric pianos, organs, string machines and pianos. It offers pla
 and effects, not deep editing, unless the matching V Collection instrument is also installed.
 
 Choose it to find a finished vintage sound quickly. For an electric piano you can shape in
-detail use `nota-keys`; for an analog poly, `nota-twin` or Nota Pentad.
+detail use `nota-keys`; for an analog poly, `nota-twin` or Pentad.
 
-**Install:** commercial, from Arturia (arturia.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from Arturia (arturia.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ and Movement → two insert effects → delay and reverb sends → output.
 
 ## Parameters that matter
 
-Arturia Analog Lab Pro has no adapter profile in Nota yet. Find each control below by name in
+Arturia Analog Lab Pro has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 
@@ -52,7 +52,7 @@ between versions. What the plug-in does not expose is set in its own editor.
 ## Common mistakes
 
 - **Searching by instrument model instead of type:** filter by type and character first.
-- **Leaving preset reverb and delay on in every instance:** use one shared space in Nota.
+- **Leaving preset reverb and delay on in every instance:** use one shared space in XONE Studio.
 - **Trying to edit oscillators here:** that needs the full instrument.
 
 ## What to check

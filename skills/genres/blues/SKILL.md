@@ -1,6 +1,6 @@
 ---
 name: blues
-description: How to write blues in Nota with built-in devices - the 12-bar form, shuffle and slow 12/8 feels, dominant 7th chords, blue notes and bends, and call and response between voice and guitar.
+description: How to write blues in XONE Studio with built-in devices - the 12-bar form, shuffle and slow 12/8 feels, dominant 7th chords, blue notes and bends, and call and response between voice and guitar.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -44,7 +44,7 @@ Snare  . . . x . . . . . x . .     backbeat on 2 and 4
 Hat    x . x x . x x . x x . x     the shuffle "long-short"
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Atelier* or *Velvet* kit; Swing 66 %.
+- In XONE Studio, use **Drum Rack** with the *Atelier* or *Velvet* kit; Swing 66 %.
 
 ## Bass and harmony
 
@@ -58,17 +58,17 @@ Hat    x . x x . x x . x x . x     the shuffle "long-short"
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Atelier* or *Velvet* | Swing 66 % |
+| Drums | Drum Rack, kit *Atelier* or *Velvet* | Swing 66 % |
 | Electric guitar | recorded through `nota-valve` | `nota-valve.Model` Blues (2), `nota-valve.Gain` 5–6, `nota-valve.Middle` 7 |
 | Harmonica | `nota-mosaic` with a multisample, through `nota-valve` | `nota-valve.Model` Boost (1) for the "bullet mic" tone |
 | Piano | `nota-mosaic` | boogie-woogie left hand |
-| Organ | Nota Volt with `nota-orbit` | |
+| Organ | Volt with `nota-orbit` | |
 | Bass | `nota-mosaic` or `nota-sampler` | |
 | Space | `nota-reverb` | spring-like short room; `nota-delay` slapback |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects. No plug-in skill is required.
+XONE Studio's built-ins cover the effects. No plug-in skill is required.
 
 ## Arrangement
 

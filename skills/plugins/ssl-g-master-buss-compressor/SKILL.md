@@ -1,6 +1,6 @@
 ---
 name: ssl-g-master-buss-compressor
-description: How to use the SSL G-Master Buss Compressor in Nota - bus glue with stepped settings, with recipes for mix bus, drum bus, parallel drums and piano.
+description: How to use the SSL G-Master Buss Compressor in XONE Studio - bus glue with stepped settings, with recipes for mix bus, drum bus, parallel drums and piano.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ and others make their own with the same controls.
 Choose it if its tone is familiar to you. `nota-compressor` with the glue character uses the
 same ideas.
 
-**Install:** commercial, from Waves (waves.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from Waves (waves.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ output.
 
 ## Parameters that matter
 
-SSL G-Master Buss Compressor (Waves) has no adapter profile in Nota yet. Find each control
+SSL G-Master Buss Compressor (Waves) has no adapter profile in XONE Studio yet. Find each control
 below by name in the list `describe_device` returns and address it by its stable id; exact
 names can differ between versions. What the plug-in does not expose is set in its own editor.
 

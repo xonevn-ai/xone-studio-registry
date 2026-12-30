@@ -1,6 +1,6 @@
 ---
 name: metalcore
-description: How to write metalcore in Nota with built-in devices - 120-200 BPM chugging riffs and breakdowns, melodic death metal leads, screamed verses and clean sung choruses, tight edited drums and a loud mix.
+description: How to write metalcore with XONE Studio's built-ins - 120-200 BPM chugging riffs and breakdowns, melodic death metal leads, screamed verses and clean sung choruses, tight edited drums and a loud mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -43,7 +43,7 @@ China  x . . . x . . . x . . . x . . .     china cymbal accents
 ```
 
 - Sample-replaced, perfectly edited drums.
-- In Nota, use **Nota Drum Rack** with the *Foundry* or *Brass Room* kit.
+- In XONE Studio, use **Drum Rack** with the *Foundry* or *Brass Room* kit.
 
 ## Bass and harmony
 
@@ -56,19 +56,19 @@ China  x . . . x . . . x . . . x . . .     china cymbal accents
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Foundry* or *Brass Room* | quantised, tight |
+| Drums | Drum Rack, kit *Foundry* or *Brass Room* | quantised, tight |
 | Rhythm guitars | recorded, 4 takes, through `nota-valve` | `nota-valve.Model` Heavy (5), `nota-valve.Gain` 7, `nota-valve.Gate` on |
 | Tightening | `nota-eq-8` before the amp | cut lows before distortion |
 | Leads | `nota-valve` Lead (4) | `nota-delay` 1/8 |
-| Synths | Nota Volt or Nota Aurora | pads and arps |
+| Synths | Volt or Aurora | pads and arps |
 | Bass | recorded bass through `nota-forge` | `nota-forge.routing` Multiband |
-| Breakdown drops | Nota Volt (sine with pitch envelope) | sub drops on the first hit |
+| Breakdown drops | Volt (sine with pitch envelope) | sub drops on the first hit |
 | Vocal | `nota-compressor`, `nota-dynamic-eq` | |
 | Space | `nota-reverb` | |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

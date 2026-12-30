@@ -1,6 +1,6 @@
 ---
 name: progressive-house
-description: How to write progressive house in Nota with built-in devices - 122-128 BPM, long evolving builds, layered arpeggios and pads, emotional minor progressions and slow filter journeys.
+description: How to write progressive house in XONE Studio with built-in devices - 122-128 BPM, long evolving builds, layered arpeggios and pads, emotional minor progressions and slow filter journeys.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -50,7 +50,7 @@ Ride   x . x . x . x . x . x . x . x .     in the climax only
 
 - **Kick:** solid and round; not overpowering the melodic layers.
 - **Builds:** long snare rolls (8–16 bars) that accelerate, with rising noise and filter.
-- In Nota, use **Nota Rhythm** with *Kompakt* or *Volta*; add a ride in the climax.
+- In XONE Studio, use **Rhythm** with *Kompakt* or *Volta*; add a ride in the climax.
 
 ## Bass and harmony
 
@@ -68,12 +68,12 @@ Ride   x . x . x . x . x . x . x . x .     in the climax only
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Rhythm, kit *Kompakt* or *Volta* | Swing 50–52 % |
-| Arpeggios | `nota-arp` in front of Nota Volt or Nota Aurora | `nota-arp.rate` 1/16, `nota-arp.order` up or up-down, `nota-arp.octaves` 2, `nota-arp.gatePercent` 40–60 |
+| Drums | Rhythm, kit *Kompakt* or *Volta* | Swing 50–52 % |
+| Arpeggios | `nota-arp` in front of Volt or Aurora | `nota-arp.rate` 1/16, `nota-arp.order` up or up-down, `nota-arp.octaves` 2, `nota-arp.gatePercent` 40–60 |
 | Chords for the arp | `nota-chord` | `nota-chord.type` minor shapes, `nota-chord.spreadPercent` 30 |
-| Pads | Nota Aurora or Nota Pentad | slow attack, long release, low-pass movement |
-| Lead | Nota Volt (supersaw-like unison) or Nota Aurora | unison stack, glide short |
-| Bass | Nota Volt | Mono, rounded saw, low-pass 400–800 Hz |
+| Pads | Aurora or Pentad | slow attack, long release, low-pass movement |
+| Lead | Volt (supersaw-like unison) or Aurora | unison stack, glide short |
+| Bass | Volt | Mono, rounded saw, low-pass 400–800 Hz |
 | Filter journeys | `nota-auto-filter` on arps and pads | automate `nota-auto-filter.Freq` over 16–64 bars |
 | Movement | `nota-phaser` on the pad | `nota-phaser.sync` on, `nota-phaser.division` 4/1, `nota-phaser.mixPercent` 30 |
 | Space | `nota-reverb` on a return | hall, `nota-reverb.Decay` long, `nota-reverb.Low Cut` 300 Hz |
@@ -82,8 +82,8 @@ Ride   x . x . x . x . x . x . x . x .     in the climax only
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the whole palette. A wavetable or supersaw synth plug-in can replace
-Nota Aurora for leads and pads. No plug-in skill is required.
+XONE Studio's built-ins cover the whole palette. A wavetable or supersaw synth plug-in can replace
+Aurora for leads and pads. No plug-in skill is required.
 
 ## Arrangement
 

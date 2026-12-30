@@ -1,6 +1,6 @@
 ---
 name: hard-rock
-description: How to write hard rock in Nota with built-in devices - 100-150 BPM heavy backbeats, high-gain power-chord riffs, driving bass, big gang choruses, shredding solos and a loud, punchy mix.
+description: How to write hard rock in XONE Studio with built-in devices - 100-150 BPM heavy backbeats, high-gain power-chord riffs, driving bass, big gang choruses, shredding solos and a loud, punchy mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -45,7 +45,7 @@ Crash  x . . . . . . . . . . . . . . .
 ```
 
 - Big, roomy drums with a fat snare; double kick fills.
-- In Nota, use **Nota Drum Rack** with the *Brass Room* kit.
+- In XONE Studio, use **Drum Rack** with the *Brass Room* kit.
 
 ## Bass and harmony
 
@@ -58,7 +58,7 @@ Crash  x . . . . . . . . . . . . . . .
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Brass Room* | humanised |
+| Drums | Drum Rack, kit *Brass Room* | humanised |
 | Rhythm guitars | recorded guitar through `nota-valve`, two takes panned | `nota-valve.Model` Lead (4), `nota-valve.Gain` 6–7, `nota-valve.Gate` on |
 | Lead guitar | `nota-valve` | `nota-valve.Model` Lead (4), `nota-valve.Gain` 8; `nota-delay` 1/8, `nota-reverb` |
 | Bass | recorded bass through `nota-valve` | `nota-valve.Model` Bass (6), `nota-valve.Gain` 4–5 |
@@ -68,7 +68,7 @@ Crash  x . . . . . . . . . . . . . . .
 
 ## Plug-in alternatives
 
-Nota's built-ins cover amp and effects. No plug-in skill is required.
+XONE Studio's built-ins cover amp and effects. No plug-in skill is required.
 
 ## Arrangement
 

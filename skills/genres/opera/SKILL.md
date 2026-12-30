@@ -1,6 +1,6 @@
 ---
 name: opera
-description: How to compose opera and art song in Nota with built-in devices - recitative and aria, an orchestra that follows the singer, vocal ranges, text setting and a natural hall sound.
+description: How to compose opera and art song in XONE Studio with built-in devices - recitative and aria, an orchestra that follows the singer, vocal ranges, text setting and a natural hall sound.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -43,7 +43,7 @@ Timpani  x . . . . . . . x . . . . . . .     cadences and climaxes
 Cymbals  x . . . . . . . . . . . . . . .     arrival points
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Pit* (orchestral percussion) kit.
+- In XONE Studio, use **Drum Rack** with the *Pit* (orchestral percussion) kit.
 
 ## Bass and harmony
 
@@ -62,7 +62,7 @@ Cymbals  x . . . . . . . . . . . . . . .     arrival points
 | Voices | recorded singers; for sketches, `nota-mosaic` with a choir or vocal multisample | |
 | Orchestra | `nota-mosaic` with orchestral multisamples | one track per section |
 | Continuo | `nota-mosaic` with harpsichord or piano | |
-| Percussion | Nota Drum Rack, kit *Pit* | |
+| Percussion | Drum Rack, kit *Pit* | |
 | Rubato | the tempo track | follow the singer |
 | Hall | `nota-chamber` or `nota-reverb` | opera-house hall, `nota-reverb.Decay` 1.8–2.5 s |
 

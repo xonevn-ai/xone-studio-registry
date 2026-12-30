@@ -1,6 +1,6 @@
 ---
 name: fabfilter-saturn-2
-description: How to use FabFilter Saturn 2 in Nota - multiband saturation with modulation, with recipes for bass, drums, masters, synth movement and rhythmic distortion.
+description: How to use FabFilter Saturn 2 in XONE Studio - multiband saturation with modulation, with recipes for bass, drums, masters, synth movement and rhythmic distortion.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ modulation. It does subtle mastering warmth as well as sound design.
 Choose it for different dirt per band with modulation. `nota-forge` in its multiband routing
 covers three bands with an LFO and envelope.
 
-**Install:** commercial, from FabFilter (fabfilter.com) only. It is not in Nota's plug-in
+**Install:** commercial, from FabFilter (fabfilter.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -31,7 +31,7 @@ sum → output. LFOs, envelopes, followers and MIDI modulate anything.
 
 ## Parameters that matter
 
-FabFilter Saturn 2 has no adapter profile in Nota yet. Find each control below by name in the
+FabFilter Saturn 2 has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

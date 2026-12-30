@@ -1,6 +1,6 @@
 ---
 name: sir-standardclip
-description: How to use SIR StandardCLIP in Nota - soft and hard clipping with a clear scope, with recipes for drum peaks, 808s, masters before a limiter and safe oversampling.
+description: How to use SIR StandardCLIP in XONE Studio - soft and hard clipping with a clear scope, with recipes for drum peaks, 808s, masters before a limiter and safe oversampling.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,9 +19,9 @@ movement of a limiter, so drums stay loud and sharp. It is widely used before th
 limiter.
 
 Choose it for the display and its soft-clip shape. `nota-forge` with a clipping stage is the
-built-in route, and `peakeater` in Nota's plug-in store is an open-source clipper.
+built-in route, and `peakeater` in XONE Studio's plug-in store is an open-source clipper.
 
-**Install:** commercial, from SIR Audio Tools (siraudiotools.com) only. It is not in Nota's
+**Install:** commercial, from SIR Audio Tools (siraudiotools.com) only. It is not in XONE Studio's
 plug-in store.
 
 ## Signal flow
@@ -31,7 +31,7 @@ output gain.
 
 ## Parameters that matter
 
-SIR StandardCLIP has no adapter profile in Nota yet. Find each control below by name in the
+SIR StandardCLIP has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

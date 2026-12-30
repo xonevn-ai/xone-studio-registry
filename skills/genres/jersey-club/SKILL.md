@@ -1,6 +1,6 @@
 ---
 name: jersey-club
-description: How to make Jersey club in Nota with built-in devices - 130-145 BPM bouncy triplet-feel kick patterns, bed-squeak and vocal chop samples, chopped R&B hooks and a high-energy, sample-driven groove.
+description: How to make Jersey club with XONE Studio's built-ins - 130-145 BPM bouncy triplet-feel kick patterns, bed-squeak and vocal chop samples, chopped R&B hooks and a high-energy, sample-driven groove.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -44,7 +44,7 @@ Squeak . . x . . . . . . . x . . . . .     bed-squeak sample
 Hat    x . x . x . x . x . x . x . x .
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Neon* or *Kompakt* kit plus custom samples.
+- In XONE Studio, use **Drum Rack** with the *Neon* or *Kompakt* kit plus custom samples.
 
 ## Bass and harmony
 
@@ -56,7 +56,7 @@ Hat    x . x . x . x . x . x . x . x .
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Neon* or *Kompakt* | |
+| Drums | Drum Rack, kit *Neon* or *Kompakt* | |
 | Vocal chops | `nota-sampler` (Slice) | short chops, `nota-sampler.voices` 1 |
 | Stutters | `nota-beat-repeat` | `nota-beat-repeat.Grid` 1/16 |
 | Effects samples | `nota-sampler` | squeaks, gunshots |
@@ -64,7 +64,7 @@ Hat    x . x . x . x . x . x . x . x .
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

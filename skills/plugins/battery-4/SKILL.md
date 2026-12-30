@@ -1,6 +1,6 @@
 ---
 name: battery-4
-description: How to use Native Instruments Battery 4 in Nota - cells, buses and choke groups, with recipes for electronic, hip-hop and layered kits and for tuned percussion.
+description: How to use Native Instruments Battery 4 in XONE Studio - cells, buses and choke groups, with recipes for electronic, hip-hop and layered kits and for tuned percussion.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -18,11 +18,11 @@ A drum sampler laid out as a matrix of cells. Each cell holds one or more sample
 envelope, tuning, filter and effects, and cells feed four buses and a master. It comes with a
 large electronic and hip-hop kit library.
 
-Choose it for existing Battery kits or many-layered cells. A Nota Drum Rack gives a separate
+Choose it for existing Battery kits or many-layered cells. A Drum Rack gives a separate
 device chain per pad, stays in the project and is easier for an agent to edit.
 
 **Install:** commercial, from Native Instruments (native-instruments.com) only. It is not in
-Nota's plug-in store.
+XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -31,7 +31,7 @@ with effects → master with effects → output, or cells to separate outputs.
 
 ## Parameters that matter
 
-NI Battery 4 has no adapter profile in Nota yet. Find each control below by name in the list
+NI Battery 4 has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 
@@ -51,7 +51,7 @@ versions. What the plug-in does not expose is set in its own editor.
 ## Common mistakes
 
 - **Hats that ring over each other:** put open and closed in one voice group.
-- **Processing in the cell, the bus, the master and Nota:** four compressors in a row. Choose
+- **Processing in the cell, the bus, the master and XONE Studio:** four compressors in a row. Choose
   two places.
 - **A long 808 in a cell without note length:** set its envelope to follow the note.
 

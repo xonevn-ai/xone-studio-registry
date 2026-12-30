@@ -1,6 +1,6 @@
 ---
 name: soothe2
-description: How to use oeksound soothe2 in Nota - automatic resonance suppression, with recipes for harsh vocals, cymbals, guitars and side-chained space, and how not to overuse it.
+description: How to use oeksound soothe2 in XONE Studio - automatic resonance suppression, with recipes for harsh vocals, cymbals, guitars and side-chained space, and how not to overuse it.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -20,10 +20,10 @@ cymbals, boxy guitars and ringing rooms without many EQ bands.
 
 Choose it when harshness moves from note to note. If the problem stays at one or two
 frequencies, `nota-dynamic-eq` solves it with less effect on the rest. The open-source
-`dyers-dynamic-resonance-suppressor` is in Nota's plug-in store.
+`dyers-dynamic-resonance-suppressor` is in XONE Studio's plug-in store.
 
 **Install:** commercial, from oeksound (oeksound.com) only. soothe3 is the current version;
-this skill is for soothe2. It is not in Nota's plug-in store.
+this skill is for soothe2. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -32,7 +32,7 @@ narrow dynamic cuts → mix and trim → output. An external side-chain can be t
 
 ## Parameters that matter
 
-oeksound soothe2 has no adapter profile in Nota yet. Find each control below by name in the
+oeksound soothe2 has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

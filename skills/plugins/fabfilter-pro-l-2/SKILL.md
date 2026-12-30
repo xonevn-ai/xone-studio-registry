@@ -1,6 +1,6 @@
 ---
 name: fabfilter-pro-l-2
-description: How to use FabFilter Pro-L 2 in Nota - limiting styles, lookahead, true peak and loudness metering, with recipes for streaming masters, loud EDM, buses and peaks.
+description: How to use FabFilter Pro-L 2 in XONE Studio - limiting styles, lookahead, true peak and loudness metering, with recipes for streaming masters, loud EDM, buses and peaks.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -20,7 +20,7 @@ surround support and full loudness metering. It is a common last plug-in on a ma
 Choose it when a certain style suits the material better. `nota-ceiling` also limits true peaks
 and reports integrated loudness as values an agent can read, so try it first.
 
-**Install:** commercial, from FabFilter (fabfilter.com) only. It is not in Nota's plug-in
+**Install:** commercial, from FabFilter (fabfilter.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -30,7 +30,7 @@ Input gain → fast transient stage with lookahead → slower release stage → 
 
 ## Parameters that matter
 
-FabFilter Pro-L 2 has no adapter profile in Nota yet. Find each control below by name in the
+FabFilter Pro-L 2 has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

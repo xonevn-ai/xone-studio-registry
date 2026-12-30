@@ -1,6 +1,6 @@
 ---
 name: izotope-vinyl
-description: How to use the free iZotope Vinyl in Nota - record noise, wear, year and spin-down, with recipes for lo-fi beats, intros, sampled feel and stop effects.
+description: How to use the free iZotope Vinyl in XONE Studio - record noise, wear, year and spin-down, with recipes for lo-fi beats, intros, sampled feel and stop effects.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ Choose it for the spin-down and decade settings. `nota-vintage` in its vinyl mod
 wear and wow with automation-ready names.
 
 **Install:** free of charge, but only from iZotope (izotope.com); its licence does not allow
-redistribution, so it is not in Nota's plug-in store.
+redistribution, so it is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ electrical, dust, scratch) → optional lo-fi compression → output.
 
 ## Parameters that matter
 
-iZotope Vinyl has no adapter profile in Nota yet. Find each control below by name in the list
+iZotope Vinyl has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

@@ -1,6 +1,6 @@
 ---
 name: mixing-order
-description: A practical order for mixing a song in Nota - from cleanup and static balance through EQ, dynamics, space and automation - and what to check at each step.
+description: A practical order for mixing a song in XONE Studio - from cleanup and static balance through EQ, dynamics, space and automation - and what to check at each step.
 kind: workflow
 version: 1.0.0
 author: Nota contributors

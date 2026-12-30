@@ -1,6 +1,6 @@
 ---
 name: drum-and-bass
-description: How to write drum and bass in Nota with built-in devices - 170-176 BPM two-step breakbeats, chopped Amen-style breaks, deep sub or Reese basses, half-time pads and a 16-bar DJ form.
+description: How to write drum and bass in XONE Studio with built-in devices - 170-176 BPM two-step breakbeats, chopped Amen-style breaks, deep sub or Reese basses, half-time pads and a 16-bar DJ form.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -57,7 +57,7 @@ Ride   . . x . . . x . . . x . . . x .     liquid and rollers
   its Slice mode, or play it from a Drum Rack.
 - **Kick:** short and punchy (it must not mask the sub).
 - **Snare:** loud, bright and snappy, 200 Hz body and 3–6 kHz crack; often layered.
-- In Nota, use **Nota Drum Rack** or **Nota Rhythm** with the *Breakline* (jungle break) kit;
+- In XONE Studio, use **Drum Rack** or **Rhythm** with the *Breakline* (jungle break) kit;
   *Neon* for a modern sub-forward sound.
 
 ## Bass and harmony
@@ -75,14 +75,14 @@ Ride   . . x . . . x . . . x . . . x .     liquid and rollers
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack or Nota Rhythm, kit *Breakline* or *Neon* | straight, ghost notes at velocity 30–50 |
+| Drums | Drum Rack or Rhythm, kit *Breakline* or *Neon* | straight, ghost notes at velocity 30–50 |
 | Break chops | `nota-sampler` with a break loop | Slice by transients, `nota-sampler.voices` 1 to choke |
-| Sub | Nota Volt (sine) | Mono, glide 30–60 ms |
-| Reese | Nota Volt (two detuned saws) or Nota Aurora | unison, low-pass 300–1500 Hz moving slowly |
+| Sub | Volt (sine) | Mono, glide 30–60 ms |
+| Reese | Volt (two detuned saws) or Aurora | unison, low-pass 300–1500 Hz moving slowly |
 | Bass distortion | `nota-forge` on the Reese | `nota-forge.routing` Multiband, mids driven, low band clean |
 | Bass movement | `nota-auto-filter` | `nota-auto-filter.LFO Sync` on, `nota-auto-filter.LFO Rate` 1/2 or 1/4 |
 | Liquid keys | `nota-keys` | `nota-keys.model` Tine, `nota-keys.tremolo` slow |
-| Pads | Nota Aurora or Nota Pentad | long attack and release |
+| Pads | Aurora or Pentad | long attack and release |
 | Space | `nota-reverb` on a return | plate on the snare, hall on pads, `nota-reverb.Low Cut` 300 Hz |
 | Echoes | `nota-delay` on a return | 1/8 dotted or 1/4, `nota-delay.Ping-Pong` on |
 | Drum glue | `nota-compressor` on the drum bus | `nota-compressor.Ratio` 4:1, fast attack off, 3–5 dB |
@@ -90,7 +90,7 @@ Ride   . . x . . . x . . . x . . . x .     liquid and rollers
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. Neurofunk producers often use a wavetable synth plug-in
+XONE Studio's built-ins cover the palette. Neurofunk producers often use a wavetable synth plug-in
 for complex basses. No plug-in skill is required.
 
 ## Arrangement

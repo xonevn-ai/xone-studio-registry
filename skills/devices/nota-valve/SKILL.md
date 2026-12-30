@@ -1,6 +1,6 @@
 ---
 name: nota-valve
-description: How to get clean, crunch, lead or bass amp tones from Nota Valve, including cabinet and mic, and how to read its distortion.
+description: How to get clean, crunch, lead or bass amp tones from Valve, including cabinet and mic, and how to read its distortion.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: audio, kind: 6, version: 1 }
 ---
 
-# Nota Valve
+# Valve
 
 ## What it is for
 

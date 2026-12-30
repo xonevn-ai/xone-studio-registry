@@ -1,6 +1,6 @@
 ---
 name: minimal-audio-rift
-description: How to use Minimal Audio Rift in Nota - bipolar distortion, tuned feedback and filters, with recipes for growls, metallic drums, vocal textures and moving pads.
+description: How to use Minimal Audio Rift in XONE Studio - bipolar distortion, tuned feedback and filters, with recipes for growls, metallic drums, vocal textures and moving pads.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ sounds into complex ones. Version 2 adds multiband processing.
 Choose it for bass music and sound design. `nota-forge` gives feedback and LFO drive per stage
 for simpler tasks.
 
-**Install:** commercial, from Minimal Audio (minimal.audio) only. It is not in Nota's plug-in
+**Install:** commercial, from Minimal Audio (minimal.audio) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -32,7 +32,7 @@ modulate.
 
 ## Parameters that matter
 
-Minimal Audio Rift has no adapter profile in Nota yet. Find each control below by name in the
+Minimal Audio Rift has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

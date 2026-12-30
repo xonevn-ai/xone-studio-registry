@@ -1,6 +1,6 @@
 ---
 name: easy-listening
-description: How to write easy listening and lounge music in Nota with built-in devices - 70-120 BPM smooth orchestral pop, lush strings, soft brass and flute, light jazz and bossa grooves and a gentle, warm mix.
+description: How to write easy listening and lounge music with XONE Studio's built-ins - 70-120 BPM smooth orchestral pop, lush strings, soft brass and flute, light jazz and bossa grooves and a gentle, warm mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -40,7 +40,7 @@ Snare  . . . . x . . . . . . . x . . .     brushes, soft
 Ride   x . x . x . x . x . x . x . x .     light ride or bossa rim
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Velvet* kit; low velocities.
+- In XONE Studio, use **Drum Rack** with the *Velvet* kit; low velocities.
 
 ## Bass and harmony
 
@@ -53,18 +53,18 @@ Ride   x . x . x . x . x . x . x . x .     light ride or bossa rim
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Velvet* | soft |
-| Strings | `nota-mosaic` with strings, or Nota Consort | slow attack |
+| Drums | Drum Rack, kit *Velvet* | soft |
+| Strings | `nota-mosaic` with strings, or Consort | slow attack |
 | Flute and soft brass | `nota-mosaic` with multisamples | |
 | Vibraphone | `nota-physical` with `nota-orbit` | |
-| Organ | Nota Volt with `nota-orbit` | soft |
+| Organ | Volt with `nota-orbit` | soft |
 | Piano | `nota-mosaic` | |
 | Bass | `nota-mosaic` or `nota-sampler` | upright |
 | Space | `nota-reverb` | lush hall |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects; orchestral instruments come from samples. No plug-in skill
+XONE Studio's built-ins cover the effects; orchestral instruments come from samples. No plug-in skill
 is required.
 
 ## Arrangement

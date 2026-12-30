@@ -1,6 +1,6 @@
 ---
 name: kontakt-8
-description: How to use Native Instruments Kontakt 8 in Nota - loading libraries, MIDI channels and outputs, key switches and memory, with recipes for strings, pianos and layered parts.
+description: How to use Native Instruments Kontakt 8 in XONE Studio - loading libraries, MIDI channels and outputs, key switches and memory, with recipes for strings, pianos and layered parts.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -22,7 +22,7 @@ Choose it when a library requires it. For your own samples `nota-mosaic` (many z
 `nota-sampler` (one sample) stay inside the project and need no plug-in.
 
 **Install:** commercial, from Native Instruments (native-instruments.com) only. It is not in
-Nota's plug-in store.
+XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -32,7 +32,7 @@ plug-in's outputs.
 
 ## Parameters that matter
 
-NI Kontakt 8 has no adapter profile in Nota yet. Find each control below by name in the list
+NI Kontakt 8 has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

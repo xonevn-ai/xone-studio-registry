@@ -1,6 +1,6 @@
 ---
 name: deep-house
-description: How to write deep house in Nota with built-in devices - 120-124 BPM four-on-the-floor, swung hats, minor 7th and 9th chord stabs, warm Rhodes, a round sub bass and a long DJ-friendly form.
+description: How to write deep house in XONE Studio with built-in devices - 120-124 BPM four-on-the-floor, swung hats, minor 7th and 9th chord stabs, warm Rhodes, a round sub bass and a long DJ-friendly form.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -61,9 +61,9 @@ Perc   . . . x . . . . . . . x . . x .     rim or conga, changes every 8 bars
   root or fifth.
 - The **clap or snare** is layered with a short room reverb. Some tracks skip it for a rim.
 - **Fills:** on bar 8 or 16, drop the kick for one beat, add a snare or tom roll, or open the hats.
-- In Nota, use **Nota Rhythm** with the *Kompakt* (punchy analog house) or *Volta* (warm
+- In XONE Studio, use **Rhythm** with the *Kompakt* (punchy analog house) or *Volta* (warm
   analog) kit, set its Swing to 55–58 %, and write the steps with `set_rhythm_pattern`. A
-  **Nota Drum Rack** with the same kit also works when each sound needs its own MIDI clip.
+  **Drum Rack** with the same kit also works when each sound needs its own MIDI clip.
 
 ## Bass and harmony
 
@@ -88,12 +88,12 @@ Perc   . . . x . . . . . . . x . . x .     rim or conga, changes every 8 bars
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Rhythm, kit *Kompakt* or *Volta* | Swing 55–58 %, Humanize low, the Glue compressor on |
+| Drums | Rhythm, kit *Kompakt* or *Volta* | Swing 55–58 %, Humanize low, the Glue compressor on |
 | Chords (Rhodes) | `nota-keys` | `nota-keys.model` Tine, `nota-keys.hardnessPercent` 35–45, `nota-keys.tremolo` stereo with `nota-keys.tremoloRate` 1/8, `nota-keys.tremoloDepthPercent` 30–40 |
 | Chord stabs | `nota-chord` on a synth track | `nota-chord.type` min7 or min9 shapes via `nota-chord.shifts` [3, 7, 10, 14] |
 | Chord width | `nota-chorus` | `nota-chorus.mode` Classic, `nota-chorus.mixPercent` 25–35, `nota-chorus.hpfHz` 200 |
-| Pads | Nota Volt or Nota Pentad, a soft saw pad | slow attack (300–800 ms), low-pass filter around 2–4 kHz |
-| Bass | Nota Volt (sine or triangle sub, or a filtered saw) | Mono with glide 40–60 ms; or `nota-sampler` with a sub one-shot, `nota-sampler.voices` mono and `nota-sampler.glideMs` 50 |
+| Pads | Volt or Pentad, a soft saw pad | slow attack (300–800 ms), low-pass filter around 2–4 kHz |
+| Bass | Volt (sine or triangle sub, or a filtered saw) | Mono with glide 40–60 ms; or `nota-sampler` with a sub one-shot, `nota-sampler.voices` mono and `nota-sampler.glideMs` 50 |
 | Movement | `nota-auto-filter` on chords or pad | `nota-auto-filter.Freq` swept slowly by automation over 16 bars; `nota-auto-filter.LFO Amt` low |
 | Space | `nota-reverb` on a return | `nota-reverb.Wet Only` on, `nota-reverb.Decay` medium, `nota-reverb.Low Cut` 250–300 Hz |
 | Echoes | `nota-delay` on a return | `nota-delay.Sync` on, dotted 1/8 or 1/4, `nota-delay.Feedback` 30–40 %, `nota-delay.High Cut` 5 kHz |
@@ -105,7 +105,7 @@ dorian) when generating notes, so passing tones stay in key.
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the whole palette. If a hosted plug-in is installed and has a skill in
+XONE Studio's built-ins cover the whole palette. If a hosted plug-in is installed and has a skill in
 this registry, it can replace a part: a wavetable synth for pads and plucks, or an
 electric-piano plug-in for the Rhodes. No plug-in skill is required by this genre skill.
 

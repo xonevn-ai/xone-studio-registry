@@ -1,6 +1,6 @@
 ---
 name: maag-eq4
-description: How to use Maag EQ4 in Nota - six fixed musical bands and the Air Band, with recipes for airy vocals, warm keys, guitars and gentle bus sweetening.
+description: How to use Maag EQ4 in XONE Studio - six fixed musical bands and the Air Band, with recipes for airy vocals, warm keys, guitars and gentle bus sweetening.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ kHz. It adds openness to vocals without harshness.
 Choose it for quick sweetening by ear. A wide high shelf in `nota-eq-8` gives a very similar
 lift; the free Luftikus follows the same idea.
 
-**Install:** commercial, from Plugin Alliance (plugin-alliance.com) only. It is not in Nota's
+**Install:** commercial, from Plugin Alliance (plugin-alliance.com) only. It is not in XONE Studio's
 plug-in store.
 
 ## Signal flow
@@ -31,7 +31,7 @@ because the bands are wide.
 
 ## Parameters that matter
 
-Maag EQ4 has no adapter profile in Nota yet. Find each control below by name in the list
+Maag EQ4 has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

@@ -1,6 +1,6 @@
 ---
 name: nota-eq-3
-description: How to use Nota EQ-3 as a DJ isolator — band gains, kills and crossovers — for mixes, transitions and quick tone moves.
+description: How to use EQ-3 as a DJ isolator — band gains, kills and crossovers — for mixes, transitions and quick tone moves.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: audio, kind: 16, version: 1 }
 ---
 
-# Nota EQ-3
+# EQ-3
 
 ## What it is for
 

@@ -1,6 +1,6 @@
 ---
 name: liquidsonics-seventh-heaven
-description: How to use LiquidSonics Seventh Heaven in Nota - M7-style spaces with modulated tails, with recipes for vocals, strings, drums, piano and low reflections.
+description: How to use LiquidSonics Seventh Heaven in XONE Studio - M7-style spaces with modulated tails, with recipes for vocals, strings, drums, piano and low reflections.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ favourite for vocals, film and ballads.
 Choose it for a glossy lead vocal or an orchestra. `nota-chamber` blends an impulse response
 with an algorithmic tail for a similar idea.
 
-**Install:** commercial, from LiquidSonics (liquidsonics.com) only. It is not in Nota's plug-in
+**Install:** commercial, from LiquidSonics (liquidsonics.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -31,7 +31,7 @@ frequency section → master EQ → wet and dry.
 
 ## Parameters that matter
 
-LiquidSonics Seventh Heaven has no adapter profile in Nota yet. Find each control below by name
+LiquidSonics Seventh Heaven has no adapter profile in XONE Studio yet. Find each control below by name
 in the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

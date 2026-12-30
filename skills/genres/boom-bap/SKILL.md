@@ -1,6 +1,6 @@
 ---
 name: boom-bap
-description: How to make boom bap beats in Nota with built-in devices - 84-96 BPM swung MPC-style drums, a hard kick and cracking snare, chopped soul and jazz samples, filtered basslines and dusty texture.
+description: How to make boom bap beats in XONE Studio with built-in devices - 84-96 BPM swung MPC-style drums, a hard kick and cracking snare, chopped soul and jazz samples, filtered basslines and dusty texture.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -47,7 +47,7 @@ Var    x . . x . . . . x . x . . . . .     alternative kick pattern for the seco
 - **Kick:** layered — a punchy kick under a sampled break kick; short, low-passed click.
 - **Snare:** a crack with room, often layered with a clap.
 - **Drum source:** chopped breaks re-sequenced, or one-shots.
-- In Nota, use **Nota Drum Rack** with the *Crate* (90s boom bap) or *Cellar* kit, Swing 58 %.
+- In XONE Studio, use **Drum Rack** with the *Crate* (90s boom bap) or *Cellar* kit, Swing 58 %.
 
 ## Bass and harmony
 
@@ -62,7 +62,7 @@ Var    x . . x . . . . x . x . . . . .     alternative kick pattern for the seco
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Crate* or *Cellar* | Swing 58 %, per-pad decay short |
+| Drums | Drum Rack, kit *Crate* or *Cellar* | Swing 58 %, per-pad decay short |
 | Sample chops | `nota-sampler` in Slice mode | `nota-sampler.voices` 1 for one-chop-at-a-time; `nota-sampler.transposeSt` to fit the key |
 | Sampler grit | `nota-crush` on the loop and drums | `nota-crush.Bits` 12, `nota-crush.Rate` reduced, `nota-crush.Dry/Wet` 40 % |
 | Filtered bass | `nota-auto-filter` on a copy of the loop | low-pass at 150–250 Hz to pull the bass out of the sample |
@@ -73,7 +73,7 @@ Var    x . . x . . . . x . x . . . . .     alternative kick pattern for the seco
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

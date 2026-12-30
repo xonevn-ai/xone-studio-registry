@@ -1,6 +1,6 @@
 ---
 name: doo-wop
-description: How to write doo-wop in Nota with built-in devices - 1950s vocal-group songs over the I-vi-IV-V progression, 12/8 triplet feel, nonsense-syllable backing harmonies, a bass voice, light band and echo.
+description: How to write doo-wop with XONE Studio's built-ins - 1950s vocal-group songs over the I-vi-IV-V progression, 12/8 triplet feel, nonsense-syllable backing harmonies, a bass voice, light band and echo.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -45,7 +45,7 @@ Snare  . . . x . . . . . x . .     on 2 and 4 with brushes
 Piano  x x x x x x x x x x x x     triplet piano chords
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Velvet* kit.
+- In XONE Studio, use **Drum Rack** with the *Velvet* kit.
 
 ## Bass and harmony
 
@@ -58,7 +58,7 @@ Piano  x x x x x x x x x x x x     triplet piano chords
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Velvet* | brushes |
+| Drums | Drum Rack, kit *Velvet* | brushes |
 | Triplet piano | `nota-mosaic` with a piano | |
 | Upright bass | `nota-mosaic` or `nota-sampler` | |
 | Vocal harmonies | recorded; or copies of one take, each retuned by `nota-auto-shift` in MIDI mode (`nota-auto-shift.MIDI Mode`) | |
@@ -68,7 +68,7 @@ Piano  x x x x x x x x x x x x     triplet piano chords
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects; vocals are the instrument. No plug-in skill is required.
+XONE Studio's built-ins cover the effects; vocals are the instrument. No plug-in skill is required.
 
 ## Arrangement
 

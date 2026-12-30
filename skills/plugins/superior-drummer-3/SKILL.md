@@ -1,6 +1,6 @@
 ---
 name: superior-drummer-3
-description: How to use Toontrack Superior Drummer 3 in Nota - kits, microphones, bleed and outputs, with recipes for rock, metal, jazz and pop drums and for replacing recorded drums.
+description: How to use Toontrack Superior Drummer 3 in XONE Studio - kits, microphones, bleed and outputs, with recipes for rock, metal, jazz and pop drums and for replacing recorded drums.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,9 +19,9 @@ tracker that turns recorded drums into MIDI. It is made for drums that must pass
 studio recording and be mixed like one.
 
 Choose it when acoustic drums carry the song and need microphone-level control. EZdrummer 3 is
-faster. For electronic kits use Nota Rhythm or a drum rack.
+faster. For electronic kits use Rhythm or a drum rack.
 
-**Install:** commercial, from Toontrack (toontrack.com) only. It is not in Nota's plug-in
+**Install:** commercial, from Toontrack (toontrack.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -31,7 +31,7 @@ with bleed between them → internal mixer with effects → stereo output or sep
 
 ## Parameters that matter
 
-Toontrack Superior Drummer 3 has no adapter profile in Nota yet. Find each control below by
+Toontrack Superior Drummer 3 has no adapter profile in XONE Studio yet. Find each control below by
 name in the list `describe_device` returns and address it by its stable id; exact names can
 differ between versions. What the plug-in does not expose is set in its own editor.
 

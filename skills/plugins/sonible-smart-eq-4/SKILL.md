@@ -1,6 +1,6 @@
 ---
 name: sonible-smart-eq-4
-description: How to use sonible smart:EQ 4 in Nota - learned spectral balance and grouped tracks, with recipes for vocals, instrument hierarchy, buses and careful amounts.
+description: How to use sonible smart:EQ 4 in XONE Studio - learned spectral balance and grouped tracks, with recipes for vocals, instrument hierarchy, buses and careful amounts.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ each other by priority.
 Choose it when many tracks need quick balancing. `nota-eq-8` is the direct manual tool, and
 `nota-dynamic-eq` with a key does priority ducking for one pair.
 
-**Install:** commercial, from sonible (sonible.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from sonible (sonible.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ output gain. In a group, layers from front to back set who gives way.
 
 ## Parameters that matter
 
-sonible smart:EQ 4 has no adapter profile in Nota yet. Find each control below by name in the
+sonible smart:EQ 4 has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

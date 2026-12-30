@@ -1,6 +1,6 @@
 ---
 name: izotope-trash
-description: How to use iZotope Trash in Nota - blending distortion types and convolved spaces, with recipes for growls, drums, vocals, guitars and sound design.
+description: How to use iZotope Trash in XONE Studio - blending distortion types and convolved spaces, with recipes for growls, drums, vocals, guitars and sound design.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ envelope-driven filter.
 Choose it for extreme and unusual tones. `nota-forge` covers normal saturation, and
 `nota-chamber` convolves with your own impulses.
 
-**Install:** commercial, from iZotope (izotope.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from iZotope (izotope.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ mixed on a pad) → envelope filter → limiter → mix → output.
 
 ## Parameters that matter
 
-iZotope Trash has no adapter profile in Nota yet. Find each control below by name in the list
+iZotope Trash has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

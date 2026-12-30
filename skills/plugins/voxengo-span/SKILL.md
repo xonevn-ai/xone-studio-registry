@@ -1,6 +1,6 @@
 ---
 name: voxengo-span
-description: How to use the free Voxengo SPAN in Nota - spectrum setup, slope and solo by frequency, with recipes for checking low end, harshness, references and mid/side.
+description: How to use the free Voxengo SPAN in XONE Studio - spectrum setup, slope and solo by frequency, with recipes for checking low end, harshness, references and mid/side.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ Choose it when the user knows it. `nota-lens` gives a spectrum, bands and peaks 
 agent can read; a hosted analyzer's picture cannot be read by an agent.
 
 **Install:** free of charge, but only from Voxengo (voxengo.com); its licence does not allow
-redistribution, so it is not in Nota's plug-in store.
+redistribution, so it is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ unchanged. Holding a key and dragging in the display listens to one region.
 
 ## Parameters that matter
 
-Voxengo SPAN has no adapter profile in Nota yet. Find each control below by name in the list
+Voxengo SPAN has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

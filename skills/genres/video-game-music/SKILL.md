@@ -1,6 +1,6 @@
 ---
 name: video-game-music
-description: How to write video game music in Nota with built-in devices - seamless loops, adaptive layers and stems, chiptune and orchestral palettes, memorable short themes, stingers and game-ready loudness.
+description: How to write video game music with XONE Studio's built-ins - seamless loops, adaptive layers and stems, chiptune and orchestral palettes, memorable short themes, stingers and game-ready loudness.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -48,7 +48,7 @@ Snare  . . . . x . . . . . . . x . . .     white noise burst
 Hat    x . x . x . x . x . x . x . x .     short high noise
 ```
 
-- In Nota, use **Nota Rhythm** or **Nota Drum Rack** with the *Byte* (8-bit chip) kit for
+- In XONE Studio, use **Rhythm** or **Drum Rack** with the *Byte* (8-bit chip) kit for
   retro styles, *Pit* or *Titan* for orchestral and action music.
 
 ## Bass and harmony
@@ -62,18 +62,18 @@ Hat    x . x . x . x . x . x . x . x .     short high noise
 
 | Role | Device | Settings |
 |---|---|---|
-| Chip leads | Nota Volt (square, pulse width 12.5–50 %) | no filter, fast envelopes |
+| Chip leads | Volt (square, pulse width 12.5–50 %) | no filter, fast envelopes |
 | Chip arps | `nota-arp` | `nota-arp.rate` 1/32, `nota-arp.order` up |
-| Chip bass | Nota Volt (triangle) | |
-| Chip drums | Nota Rhythm, kit *Byte* | |
+| Chip bass | Volt (triangle) | |
+| Chip drums | Rhythm, kit *Byte* | |
 | Bit-reduced sound | `nota-crush` | `nota-crush.Bits` 4–8, `nota-crush.Rate` reduced |
 | Orchestral | `nota-mosaic` with orchestral multisamples | |
-| Ambient exploration | Nota Aurora, `nota-pendulum` | generative layers |
+| Ambient exploration | Aurora, `nota-pendulum` | generative layers |
 | Space | `nota-reverb` | |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover chiptune fully; orchestral scores benefit from sample libraries. No
+XONE Studio's built-ins cover chiptune fully; orchestral scores benefit from sample libraries. No
 plug-in skill is required.
 
 ## Arrangement

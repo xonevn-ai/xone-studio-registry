@@ -1,6 +1,6 @@
 ---
 name: nota-arp
-description: How to program Nota Arp — order, rate, octaves, swing and the 16-step Groove lanes — for basslines, plucks and evolving patterns.
+description: How to program Arp — order, rate, octaves, swing and the 16-step Groove lanes — for basslines, plucks and evolving patterns.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: midi, kind: 0, version: 1 }
 ---
 
-# Nota Arp
+# Arp
 
 ## What it is for
 

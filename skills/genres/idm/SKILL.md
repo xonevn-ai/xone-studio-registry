@@ -1,6 +1,6 @@
 ---
 name: idm
-description: How to write IDM in Nota with built-in devices - variable tempo, complex programmed and glitched drums, odd meters and polyrhythms, melancholic melodies, detailed sound design and micro-edits.
+description: How to write IDM in XONE Studio with built-in devices - variable tempo, complex programmed and glitched drums, odd meters and polyrhythms, melancholic melodies, detailed sound design and micro-edits.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -49,7 +49,7 @@ Glitch . . . . . . r . . . . . . . r r     r = ratcheted or stuttered hits (1/32
 - **Programming:** every bar different; ratchets, pitch-shifted snares, reversed hits,
   granular stutters.
 - **Polyrhythm:** run percussion loops of 3, 5 or 7 steps over a 16-step bar.
-- In Nota, use **Nota Rhythm** with the *Pixel* (minimal), *Micron* or *Byte* kit, plus
+- In XONE Studio, use **Rhythm** with the *Pixel* (minimal), *Micron* or *Byte* kit, plus
   `nota-sampler` slices for breaks.
 
 ## Bass and harmony
@@ -64,20 +64,20 @@ Glitch . . . . . . r . . . . . . . r r     r = ratcheted or stuttered hits (1/32
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Rhythm, kit *Pixel*, *Micron* or *Byte* | per-step velocity, ratchets |
+| Drums | Rhythm, kit *Pixel*, *Micron* or *Byte* | per-step velocity, ratchets |
 | Ratchets and step tricks | `nota-arp` step lanes | `nota-arp.step[3].ratchet` 2–4, `nota-arp.step[7].chance` 50 |
 | Stutters | `nota-beat-repeat` | `nota-beat-repeat.Grid` 1/32, `nota-beat-repeat.Chance` 30 %, `nota-beat-repeat.Pitch` negative |
 | Randomness | `nota-random` | `nota-random.timingMaxMs` 10, `nota-random.skipPercent` 15, `nota-random.locked` for repeatable takes |
 | Bit textures | `nota-crush` | `nota-crush.Bits` 4–8, `nota-crush.Jitter` on |
 | Bells and music box | `nota-physical` | bright resonators, short mallets |
-| Detuned melodies | Nota Volt or Nota Aurora | slight detune, `nota-vintage.Wow` for pitch drift |
+| Detuned melodies | Volt or Aurora | slight detune, `nota-vintage.Wow` for pitch drift |
 | Generative lines | `nota-pendulum` | `nota-pendulum.quantize` on, `nota-pendulum.scale` "A minor penta", `nota-pendulum.wave` Bell |
-| Granular | Nota Grain | scans through a melody or texture |
+| Granular | Grain | scans through a melody or texture |
 | Space | `nota-reverb` and `nota-delay` | automated sends, `nota-delay.Freeze` for frozen loops |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. Glitch and granular plug-ins are common additions. No
+XONE Studio's built-ins cover the palette. Glitch and granular plug-ins are common additions. No
 plug-in skill is required.
 
 ## Arrangement

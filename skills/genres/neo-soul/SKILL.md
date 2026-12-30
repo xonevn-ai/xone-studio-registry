@@ -1,6 +1,6 @@
 ---
 name: neo-soul
-description: How to write neo-soul in Nota with built-in devices - 70-95 BPM laid-back, behind-the-beat grooves, lush jazz chords on Rhodes, melodic bass, live drums with ghost notes and warm, organic vocals.
+description: How to write neo-soul with XONE Studio's built-ins - 70-95 BPM laid-back, behind-the-beat grooves, lush jazz chords on Rhodes, melodic bass, live drums with ghost notes and warm, organic vocals.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -41,7 +41,7 @@ Hat    x . x x x . x . x . x x x . x .     swung, behind the beat
 ```
 
 - Push the snare 10–25 ms late; leave kicks unquantised.
-- In Nota, use **Nota Drum Rack** with the *Velvet* or *Crate* kit; `nota-random`
+- In XONE Studio, use **Drum Rack** with the *Velvet* or *Crate* kit; `nota-random`
   (`nota-random.timingMaxMs` 15) and Swing 60 %.
 
 ## Bass and harmony
@@ -56,17 +56,17 @@ Hat    x . x x x . x . x . x x x . x .     swung, behind the beat
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Velvet* or *Crate* | late snare, Swing 60 % |
+| Drums | Drum Rack, kit *Velvet* or *Crate* | late snare, Swing 60 % |
 | Rhodes | `nota-keys` | `nota-keys.model` Tine, `nota-keys.hardnessPercent` 30, `nota-keys.tremolo` slow |
 | Chord voicings | `nota-chord` | `nota-chord.shifts` for 9ths and 11ths, `nota-chord.strumMs` 10 |
 | Bass | recorded or `nota-sampler` with an electric bass | `nota-sampler.glideMs` for slides |
-| Organ | Nota Volt with `nota-orbit` | |
+| Organ | Volt with `nota-orbit` | |
 | Warmth | `nota-vintage` | `nota-vintage.Drive` low |
 | Space | `nota-reverb` | room and plate |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

@@ -1,6 +1,6 @@
 ---
 name: uk-garage
-description: How to write UK garage and 2-step in Nota with built-in devices - 130-136 BPM shuffled 2-step drums, skippy hats, chopped and pitched vocals, organ and 7th chord stabs, and warm sub basses.
+description: How to write UK garage and 2-step in XONE Studio with built-in devices - 130-136 BPM shuffled 2-step drums, skippy hats, chopped and pitched vocals, organ and 7th chord stabs, and warm sub basses.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -52,7 +52,7 @@ Var    x . . . . . . x . . x . . . . .     a kick pickup on the "a" of 2 for bou
 
 - **Kick:** round and punchy; speed garage uses four-on-the-floor instead.
 - **Snare:** a crisp snare or clap with a short reverb; rim shots between.
-- In Nota, use **Nota Rhythm** or **Nota Drum Rack** with the *Shuffle* (UK garage) kit, Swing
+- In XONE Studio, use **Rhythm** or **Drum Rack** with the *Shuffle* (UK garage) kit, Swing
   60–64 %.
 
 ## Bass and harmony
@@ -70,12 +70,12 @@ Var    x . . . . . . x . . x . . . . .     a kick pickup on the "a" of 2 for bou
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Rhythm or Nota Drum Rack, kit *Shuffle* | Swing 60–64 % |
+| Drums | Rhythm or Drum Rack, kit *Shuffle* | Swing 60–64 % |
 | Vocal chops | `nota-sampler` | Slice a vocal; `nota-sampler.transposeSt` ±3–12 for pitched chops |
-| Chord stabs | `nota-keys` or Nota Volt organ | `nota-keys.model` Tine; `nota-chord.type` min7 |
-| Organ | Nota Volt (square plus sine) or Nota Operator | short decay, a little drive |
-| Sub | Nota Volt (sine) | Mono, short notes |
-| Speed garage bass | Nota Volt (saw, low-pass) with `nota-forge` | pitch envelope, `nota-forge.amountDb` 10 |
+| Chord stabs | `nota-keys` or Volt organ | `nota-keys.model` Tine; `nota-chord.type` min7 |
+| Organ | Volt (square plus sine) or Operator | short decay, a little drive |
+| Sub | Volt (sine) | Mono, short notes |
+| Speed garage bass | Volt (saw, low-pass) with `nota-forge` | pitch envelope, `nota-forge.amountDb` 10 |
 | Movement | `nota-auto-filter` on the chords | `nota-auto-filter.LFO Sync` on, slow |
 | Space | `nota-reverb` on a return | short plate, `nota-reverb.Low Cut` 300 Hz |
 | Echoes | `nota-delay` on a return | 1/8 dotted, low feedback, on vocal chops |
@@ -83,7 +83,7 @@ Var    x . . . . . . x . . x . . . . .     a kick pickup on the "a" of 2 for bou
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. An organ or electric-piano plug-in can replace the stabs.
+XONE Studio's built-ins cover the palette. An organ or electric-piano plug-in can replace the stabs.
 No plug-in skill is required.
 
 ## Arrangement

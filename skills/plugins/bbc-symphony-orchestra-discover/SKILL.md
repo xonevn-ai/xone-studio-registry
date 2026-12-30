@@ -1,6 +1,6 @@
 ---
 name: bbc-symphony-orchestra-discover
-description: How to use Spitfire's BBC Symphony Orchestra Discover in Nota - sections, articulations and dynamics, with recipes for film cues, string beds, brass hits and mock-ups.
+description: How to use Spitfire's BBC Symphony Orchestra Discover in XONE Studio - sections, articulations and dynamics, with recipes for film cues, string beds, brass hits and mock-ups.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -18,11 +18,11 @@ The entry edition of Spitfire's orchestra: every section of a symphony orchestra
 one hall, with one microphone mix and the basic articulations. It is light enough to write a
 full orchestral sketch on a laptop, and parts move to the larger editions later.
 
-Choose it for orchestral writing. Nota has no built-in orchestra; for a single section of your
+Choose it for orchestral writing. XONE Studio has no built-in orchestra; for a single section of your
 own samples use `nota-mosaic`.
 
 **Install:** free of charge, from Spitfire Audio (spitfireaudio.com) through its app; check the
-current terms there. It is not in Nota's plug-in store.
+current terms there. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -31,7 +31,7 @@ layers → expression → hall sound in the samples → output.
 
 ## Parameters that matter
 
-Spitfire BBC Symphony Orchestra Discover has no adapter profile in Nota yet. Find each control
+Spitfire BBC Symphony Orchestra Discover has no adapter profile in XONE Studio yet. Find each control
 below by name in the list `describe_device` returns and address it by its stable id; exact
 names can differ between versions. What the plug-in does not expose is set in its own editor.
 

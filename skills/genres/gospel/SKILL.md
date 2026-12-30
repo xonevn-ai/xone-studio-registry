@@ -1,6 +1,6 @@
 ---
 name: gospel
-description: How to write gospel in Nota with built-in devices - choir-led songs from worship ballads to up-tempo shout music, Hammond-style organ, piano passing chords, call and response, key changes.
+description: How to write gospel in XONE Studio with built-in devices - choir-led songs from worship ballads to up-tempo shout music, Hammond-style organ, piano passing chords, call and response, key changes.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -44,7 +44,7 @@ Shout  x x x x x x x x x x x x x x x x     shout music: driving 1/16 or triplets
 ```
 
 - Busy, fill-heavy "gospel chops" drumming.
-- In Nota, use **Nota Drum Rack** with the *Atelier* kit.
+- In XONE Studio, use **Drum Rack** with the *Atelier* kit.
 
 ## Bass and harmony
 
@@ -58,8 +58,8 @@ Shout  x x x x x x x x x x x x x x x x     shout music: driving 1/16 or triplets
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Atelier* | |
-| Organ | Nota Volt (organ patch) with `nota-orbit` and `nota-valve` | `nota-orbit.Rate` fast for the rotary; `nota-valve.Model` Blues (2), low gain |
+| Drums | Drum Rack, kit *Atelier* | |
+| Organ | Volt (organ patch) with `nota-orbit` and `nota-valve` | `nota-orbit.Rate` fast for the rotary; `nota-valve.Model` Blues (2), low gain |
 | Piano | `nota-mosaic` with a piano | |
 | Choir | `nota-mosaic` with a choir multisample, or recorded | |
 | Chord voicings | `nota-chord` | gospel extensions |
@@ -68,7 +68,7 @@ Shout  x x x x x x x x x x x x x x x x     shout music: driving 1/16 or triplets
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects; choirs are recorded or sampled. No plug-in skill is required.
+XONE Studio's built-ins cover the effects; choirs are recorded or sampled. No plug-in skill is required.
 
 ## Arrangement
 

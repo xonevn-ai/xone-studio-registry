@@ -1,6 +1,6 @@
 ---
 name: nota-fusion
-description: How to morph two sounds in real time with Nota Fusion — route an AUX key, pick one of 15 algorithms and move the morph pad.
+description: How to morph two sounds in real time with Fusion — route an AUX key, pick one of 15 algorithms and move the morph pad.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: audio, kind: 29, version: 1 }
 ---
 
-# Nota Fusion
+# Fusion
 
 ## What it is for
 

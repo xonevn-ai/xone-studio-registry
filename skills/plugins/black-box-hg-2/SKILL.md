@@ -1,6 +1,6 @@
 ---
 name: black-box-hg-2
-description: How to use Black Box HG-2 in Nota - pentode, triode and parallel saturation, with recipes for mix bus, masters, drums, vocals and bass density.
+description: How to use Black Box HG-2 in XONE Studio - pentode, triode and parallel saturation, with recipes for mix bus, masters, drums, vocals and bass density.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ without obvious distortion.
 Choose it as a bus thickener. `nota-forge` in parallel routing with two soft stages and low
 drive is the built-in approach.
 
-**Install:** commercial, from Plugin Alliance (plugin-alliance.com) only. It is not in Nota's
+**Install:** commercial, from Plugin Alliance (plugin-alliance.com) only. It is not in XONE Studio's
 plug-in store.
 
 ## Signal flow
@@ -31,7 +31,7 @@ feeding the main path → density → air (a high shelf near 10 kHz) → mix →
 
 ## Parameters that matter
 
-Black Box Analog Design HG-2 has no adapter profile in Nota yet. Find each control below by
+Black Box Analog Design HG-2 has no adapter profile in XONE Studio yet. Find each control below by
 name in the list `describe_device` returns and address it by its stable id; exact names can
 differ between versions. What the plug-in does not expose is set in its own editor.
 

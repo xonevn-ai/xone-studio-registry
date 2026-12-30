@@ -1,6 +1,6 @@
 ---
 name: samba
-description: How to write samba in Nota with built-in devices - 2/4 Brazilian grooves from 90 to 140 BPM, surdo, tamborim, pandeiro and agogô layers, cavaquinho and 7-string guitar, and call-and-response singing.
+description: How to write samba with XONE Studio's built-ins - 2/4 Brazilian grooves from 90 to 140 BPM, surdo, tamborim, pandeiro and agogô layers, cavaquinho and 7-string guitar, and call-and-response singing.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -48,7 +48,7 @@ Shaker  x x x x x x x x
 ```
 
 - Beat 2 is the strong beat (the low surdo).
-- In Nota, use **Nota Drum Rack** with the *Terra* (hand percussion) kit; Swing 52–54 %.
+- In XONE Studio, use **Drum Rack** with the *Terra* (hand percussion) kit; Swing 52–54 %.
 
 ## Bass and harmony
 
@@ -61,7 +61,7 @@ Shaker  x x x x x x x x
 
 | Role | Device | Settings |
 |---|---|---|
-| Percussion | Nota Drum Rack, kit *Terra* | 6+ layers, humanised |
+| Percussion | Drum Rack, kit *Terra* | 6+ layers, humanised |
 | Cavaquinho and guitar | recorded, or `nota-mosaic` with multisamples | |
 | Bass | `nota-sampler` | |
 | Brass (carnival) | `nota-mosaic` | |
@@ -69,7 +69,7 @@ Shaker  x x x x x x x x
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects; percussion and guitars are recorded or sampled. No
+XONE Studio's built-ins cover the effects; percussion and guitars are recorded or sampled. No
 plug-in skill is required.
 
 ## Arrangement

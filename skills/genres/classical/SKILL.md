@@ -1,6 +1,6 @@
 ---
 name: classical
-description: How to compose and mock up classical and orchestral music in Nota with built-in devices - orchestration, voice leading, expressive tempo and dynamics, articulations and a natural hall.
+description: How to compose and mock up classical and orchestral music in XONE Studio with built-in devices - orchestration, voice leading, expressive tempo and dynamics, articulations and a natural hall.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -51,7 +51,7 @@ Cymbals  x . . . . . . . . . . . . . . .     crash on arrival points; suspended 
 Snare    . . . . x x x x . . . . x x x x     military figures and rolls
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Pit* (orchestral percussion) kit; *Titan* (trailer
+- In XONE Studio, use **Drum Rack** with the *Pit* (orchestral percussion) kit; *Titan* (trailer
   percussion) for epic film music.
 
 ## Bass and harmony
@@ -73,8 +73,8 @@ Snare    . . . . x x x x . . . . x x x x     military figures and rolls
 | Strings, woodwinds, brass, choir, piano | `nota-mosaic` with orchestral multisamples (SFZ, SF2 or sample packs), one track per section | `nota-mosaic.releaseTriggers` on, `nota-mosaic.velocityCurve` tuned per instrument |
 | Expressive swells | automation of `nota-mosaic.volumeDb` or a CC on the sample set | dynamics drawn per phrase |
 | Legato lines | `nota-mosaic` | `nota-mosaic.voiceMode` Mono, `nota-mosaic.glideMs` 20–60 for portamento |
-| Synth orchestra | Nota Consort or Nota Aurora | string-like pads when samples are not available |
-| Percussion | Nota Drum Rack, kit *Pit* or *Titan* | |
+| Synth orchestra | Consort or Aurora | string-like pads when samples are not available |
+| Percussion | Drum Rack, kit *Pit* or *Titan* | |
 | Harp, celesta, mallets | `nota-physical` | bar and bell resonators |
 | Humanised timing | `nota-random` | `nota-random.timingMaxMs` 10–20 per section |
 | Hall | `nota-chamber` or `nota-reverb` on a shared return | `nota-chamber.Conv On` with a hall IR, or `nota-reverb.Decay` 2–3 s, `nota-reverb.Pre-Delay` 20–40 ms |
@@ -82,7 +82,7 @@ Snare    . . . . x x x x . . . . x x x x     military figures and rolls
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects and Mosaic plays sample sets. Large orchestral sample
+XONE Studio's built-ins cover the effects and Mosaic plays sample sets. Large orchestral sample
 libraries (often plug-ins) give the most realistic mock-ups; plug-in skills for them can be
 used where available. No plug-in skill is required.
 

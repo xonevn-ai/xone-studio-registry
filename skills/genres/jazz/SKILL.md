@@ -1,6 +1,6 @@
 ---
 name: jazz
-description: How to write and arrange jazz in Nota with built-in devices - swing feel, ride cymbal patterns, walking bass, ii-V-I harmony and extended voicings, head-solos-head form and a natural, dynamic mix.
+description: How to write and arrange jazz with XONE Studio's built-ins - swing feel, ride cymbal patterns, walking bass, ii-V-I harmony and extended voicings, head-solos-head form and a natural, dynamic mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -50,7 +50,7 @@ Snare   comping: sparse, conversational hits and ghost notes
 ```
 
 - Brushes on ballads; sticks on medium and up-tempo; drum solos in trading fours.
-- In Nota, use **Nota Drum Rack** with the *Velvet* (jazz brushes) kit; set Swing 62–66 % and
+- In XONE Studio, use **Drum Rack** with the *Velvet* (jazz brushes) kit; set Swing 62–66 % and
   humanise with `nota-random` (`nota-random.timingMaxMs` 10–15, `nota-random.velocityRange` 25).
 
 ## Bass and harmony
@@ -69,20 +69,20 @@ Snare   comping: sparse, conversational hits and ghost notes
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Velvet* | Swing 62–66 %, humanised |
+| Drums | Drum Rack, kit *Velvet* | Swing 62–66 %, humanised |
 | Piano | `nota-mosaic` with a piano multisample | `nota-mosaic.pedal` on, wide velocity |
 | Rhodes (fusion, soul jazz) | `nota-keys` | `nota-keys.model` Tine, `nota-keys.hardnessPercent` 30 |
 | Upright bass | `nota-mosaic` or `nota-sampler` with an upright bass multisample | `nota-mosaic.releaseTriggers` on |
 | Horns | `nota-mosaic` with saxophone or trumpet multisamples, or recorded | |
 | Vibraphone | `nota-physical` | bar resonators, long decay; `nota-orbit` for vibrato |
-| Organ (soul jazz) | Nota Volt with `nota-orbit` | rotary-like tremolo |
+| Organ (soul jazz) | Volt with `nota-orbit` | rotary-like tremolo |
 | Guitar | recorded guitar through `nota-valve` | `nota-valve.Model` Clean (0), `nota-valve.Treble` 3–4, warm |
 | Swing timing | the clip swing, plus `nota-random` on each part | |
 | Space | `nota-reverb` | a room or hall algorithm (`nota-reverb.Algorithm`), natural decay |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects; jazz relies on high-quality recorded or sampled piano,
+XONE Studio's built-ins cover the effects; jazz relies on high-quality recorded or sampled piano,
 bass, drums and horns. No plug-in skill is required.
 
 ## Arrangement

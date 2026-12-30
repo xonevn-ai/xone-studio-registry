@@ -1,6 +1,6 @@
 ---
 name: motown
-description: How to write Motown-style soul in Nota with built-in devices - 110-135 BPM backbeat with tambourine, melodic bass, vibes, strings and horns, call-and-response vocals and bright hooks.
+description: How to write Motown-style soul in XONE Studio with built-in devices - 110-135 BPM backbeat with tambourine, melodic bass, vibes, strings and horns, call-and-response vocals and bright hooks.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -44,7 +44,7 @@ Tamb   x . . . x . . . x . . . x . . .     tambourine on every beat
 Hat    x . x . x . x . x . x . x . x .
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Atelier* or *Mirrorball* kit.
+- In XONE Studio, use **Drum Rack** with the *Atelier* or *Mirrorball* kit.
 
 ## Bass and harmony
 
@@ -57,7 +57,7 @@ Hat    x . x . x . x . x . x . x . x .
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Atelier* or *Mirrorball* | tambourine on every beat |
+| Drums | Drum Rack, kit *Atelier* or *Mirrorball* | tambourine on every beat |
 | Bass | recorded or `nota-sampler` with an electric bass | warm |
 | Piano | `nota-mosaic` with a piano | |
 | Vibraphone | `nota-physical` with `nota-orbit` | `nota-orbit.Rate` medium |
@@ -68,7 +68,7 @@ Hat    x . x . x . x . x . x . x . x .
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

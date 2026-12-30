@@ -1,6 +1,6 @@
 ---
 name: latin
-description: How to write Latin pop and tropical music in Nota with built-in devices - clave-based rhythms, salsa, cumbia and bachata grooves, tumbao bass, montuno piano, brass and hand percussion.
+description: How to write Latin pop and tropical music in XONE Studio with built-in devices - clave-based rhythms, salsa, cumbia and bachata grooves, tumbao bass, montuno piano, brass and hand percussion.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -49,7 +49,7 @@ Güiro   x . x x x . x x | x . x x x . x x     cumbia: long-short-short scrape
 ```
 
 - Every part must agree with the clave direction (3-2 or 2-3); don't flip it mid-song.
-- In Nota, use **Nota Drum Rack** with the *Terra* (hand percussion) kit; Latin pop adds a
+- In XONE Studio, use **Drum Rack** with the *Terra* (hand percussion) kit; Latin pop adds a
   pop kit (*Neon* or *Atelier*).
 
 ## Bass and harmony
@@ -65,7 +65,7 @@ Güiro   x . x x x . x x | x . x x x . x x     cumbia: long-short-short scrape
 
 | Role | Device | Settings |
 |---|---|---|
-| Percussion | Nota Drum Rack, kit *Terra* | humanised with `nota-random` (`nota-random.timingMaxMs` 4) |
+| Percussion | Drum Rack, kit *Terra* | humanised with `nota-random` (`nota-random.timingMaxMs` 4) |
 | Piano montuno | `nota-mosaic` with a piano multisample | bright, short notes |
 | Brass | `nota-mosaic` or `nota-sampler` with brass multisamples | stabs and riffs |
 | Bass | `nota-sampler` with an acoustic or electric bass | short release |
@@ -76,7 +76,7 @@ Güiro   x . x x x . x x | x . x x x . x x     cumbia: long-short-short scrape
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects; Latin productions rely on recorded or sampled percussion,
+XONE Studio's built-ins cover the effects; Latin productions rely on recorded or sampled percussion,
 piano and brass. No plug-in skill is required.
 
 ## Arrangement

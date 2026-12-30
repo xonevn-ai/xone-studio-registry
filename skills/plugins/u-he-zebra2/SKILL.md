@@ -1,6 +1,6 @@
 ---
 name: u-he-zebra2
-description: How to use u-he Zebra2 in Nota - its lane grid, XY pads and spectral oscillators, with recipes for film pads, plucked strings, pulses and leads.
+description: How to use u-he Zebra2 in XONE Studio - its lane grid, XY pads and spectral oscillators, with recipes for film pads, plucked strings, pulses and leads.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -20,9 +20,9 @@ and film composers use it for pulses, drones and organic plucks. The larger Zebr
 adds more filters.
 
 Choose it when the sound needs an unusual structure such as comb-filter strings, or four XY
-pads of expression. For normal subtractive patches Nota Volt is quicker.
+pads of expression. For normal subtractive patches Volt is quicker.
 
-**Install:** commercial, from u-he (u-he.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from u-he (u-he.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -32,7 +32,7 @@ grid with two sends → output.
 
 ## Parameters that matter
 
-u-he Zebra2 has no adapter profile in Nota yet. Find each control below by name in the list
+u-he Zebra2 has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

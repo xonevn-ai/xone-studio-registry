@@ -1,6 +1,6 @@
 ---
 name: chanson
-description: How to write chanson and French pop in Nota with built-in devices - lyric-first songs, accordion and piano, waltz and swing feels, nylon guitar, strings and intimate vocals.
+description: How to write chanson and French pop in XONE Studio with built-in devices - lyric-first songs, accordion and piano, waltz and swing feels, nylon guitar, strings and intimate vocals.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -45,7 +45,7 @@ Brush  x x x     brushes, very soft
 ```
 
 - Often no drums; brushes or light pop drums.
-- In Nota, use **Nota Drum Rack** with the *Velvet* kit.
+- In XONE Studio, use **Drum Rack** with the *Velvet* kit.
 
 ## Bass and harmony
 
@@ -61,15 +61,15 @@ Brush  x x x     brushes, very soft
 | Accordion | `nota-mosaic` with an accordion multisample | |
 | Piano | `nota-mosaic` | |
 | Nylon / manouche guitar | recorded or `nota-mosaic` | |
-| Strings | `nota-mosaic` or Nota Consort | |
+| Strings | `nota-mosaic` or Consort | |
 | Upright bass | `nota-mosaic` or `nota-sampler` | |
-| Modern pop layers | Nota Volt, Nota Aurora | |
+| Modern pop layers | Volt, Aurora | |
 | Vocal | `nota-compressor` | close, intimate |
 | Space | `nota-reverb` | small room |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects; acoustic instruments are recorded or sampled. No plug-in
+XONE Studio's built-ins cover the effects; acoustic instruments are recorded or sampled. No plug-in
 skill is required.
 
 ## Arrangement

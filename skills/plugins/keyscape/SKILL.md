@@ -1,6 +1,6 @@
 ---
 name: keyscape
-description: How to use Spectrasonics Keyscape in Nota - deeply sampled keyboards with per-instrument controls, with recipes for soul keys, pop piano, clav funk and toy textures.
+description: How to use Spectrasonics Keyscape in XONE Studio - deeply sampled keyboards with per-instrument controls, with recipes for soul keys, pop piano, clav funk and toy textures.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ can also be opened inside Omnisphere.
 Choose it for recorded realism of a certain instrument. `nota-keys` covers tine, suitcase, reed
 and clav pianos with modelled controls and no library.
 
-**Install:** commercial, from Spectrasonics (spectrasonics.net) only. It is not in Nota's
+**Install:** commercial, from Spectrasonics (spectrasonics.net) only. It is not in XONE Studio's
 plug-in store.
 
 ## Signal flow
@@ -31,7 +31,7 @@ made for the patch → output.
 
 ## Parameters that matter
 
-Spectrasonics Keyscape has no adapter profile in Nota yet. Find each control below by name in
+Spectrasonics Keyscape has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

@@ -1,6 +1,6 @@
 ---
 name: softube-saturation-knob
-description: How to use the free Softube Saturation Knob in Nota - one knob and three modes, with recipes for bass, vocals, drums, synths and parallel use.
+description: How to use the free Softube Saturation Knob in XONE Studio - one knob and three modes, with recipes for bass, vocals, drums, synths and parallel use.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ Choose it when speed matters more than options. `nota-forge` gives the same with
 and mix in units.
 
 **Install:** free of charge, but only from Softube (softube.com); its licence does not allow
-redistribution, so it is not in Nota's plug-in store.
+redistribution, so it is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ control.
 
 ## Parameters that matter
 
-Softube Saturation Knob has no adapter profile in Nota yet. Find each control below by name in
+Softube Saturation Knob has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

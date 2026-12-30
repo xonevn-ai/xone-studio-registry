@@ -1,6 +1,6 @@
 ---
 name: sylenth1
-description: How to use LennarDigital Sylenth1 in Nota - its two-part structure, unison and filters, with recipes for trance supersaws, plucks, basses and house chords.
+description: How to use LennarDigital Sylenth1 in XONE Studio - its two-part structure, unison and filters, with recipes for trance supersaws, plucks, basses and house chords.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,9 +19,9 @@ up to eight unison voices. Its smooth filters and clean unison made it a standar
 progressive house and EDM leads, plucks and chords.
 
 Choose it for classic trance and big-room presets, or for very dense unison at low CPU cost.
-Nota Volt covers one or two detuned saws, and `nota-twin` covers a wider analog poly.
+Volt covers one or two detuned saws, and `nota-twin` covers a wider analog poly.
 
-**Install:** commercial, from LennarDigital (lennardigital.com) only. It is not in Nota's
+**Install:** commercial, from LennarDigital (lennardigital.com) only. It is not in XONE Studio's
 plug-in store.
 
 ## Signal flow
@@ -33,7 +33,7 @@ output. There are two amplitude envelopes, two modulation envelopes and two LFOs
 
 ## Parameters that matter
 
-LennarDigital Sylenth1 has no adapter profile in Nota yet. Find each control below by name in
+LennarDigital Sylenth1 has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

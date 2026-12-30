@@ -1,6 +1,6 @@
 ---
 name: folk
-description: How to write folk music in Nota with built-in devices - traditional and contemporary acoustic songs, fingerpicked or strummed guitar, modal melodies and sparse, strophic arrangements.
+description: How to write folk music in XONE Studio with built-in devices - traditional and contemporary acoustic songs, fingerpicked or strummed guitar, modal melodies and sparse, strophic arrangements.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -44,7 +44,7 @@ Stomp  x . . . x . . . x . . . x . . .     foot stomp or bodhrán
 Shaker . . x . . . x . . . x . . . x .
 ```
 
-- In Nota, the *Terra* kit on **Nota Drum Rack** gives frame drums and shakers.
+- In XONE Studio, the *Terra* kit on **Drum Rack** gives frame drums and shakers.
 
 ## Bass and harmony
 
@@ -65,7 +65,7 @@ Shaker . . x . . . x . . . x . . . x .
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects; folk relies on recorded or sampled acoustic instruments.
+XONE Studio's built-ins cover the effects; folk relies on recorded or sampled acoustic instruments.
 No plug-in skill is required.
 
 ## Arrangement

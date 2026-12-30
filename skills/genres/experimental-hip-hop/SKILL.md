@@ -1,6 +1,6 @@
 ---
 name: experimental-hip-hop
-description: How to make experimental hip-hop in Nota with built-in devices - unconventional drums, noise and distortion, off-grid timing, abstract samples, abrupt changes and loud or lo-fi textures.
+description: How to make experimental hip-hop in XONE Studio with built-in devices - unconventional drums, noise and distortion, off-grid timing, abstract samples, abrupt changes and loud or lo-fi textures.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -43,7 +43,7 @@ Noise  x . . x . . . . x . . . . . x .     distorted hits, found sounds
 ```
 
 - Unquantised, distorted, or made from found sounds.
-- In Nota, use **Nota Drum Rack** with the *Foundry* or *Byte* kit, then `nota-forge` and
+- In XONE Studio, use **Drum Rack** with the *Foundry* or *Byte* kit, then `nota-forge` and
   `nota-crush` on the bus; `nota-random` (`nota-random.timingMaxMs` 20–40) for drunk timing.
 
 ## Bass and harmony
@@ -56,17 +56,17 @@ Noise  x . . x . . . . x . . . . . x .     distorted hits, found sounds
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Foundry* or *Byte* | |
+| Drums | Drum Rack, kit *Foundry* or *Byte* | |
 | Distortion | `nota-forge` | `nota-forge.amountDb` high, `nota-forge.stage[1].type` Digital |
 | Bitcrush | `nota-crush` | `nota-crush.Bits` 4–6 |
 | Glitches | `nota-beat-repeat` | `nota-beat-repeat.Chance` 40 % |
-| Textures | Nota Grain, `nota-sampler` | granular scans of samples |
+| Textures | Grain, `nota-sampler` | granular scans of samples |
 | Timing | `nota-random` | |
 | Space | `nota-reverb`, `nota-delay` | `nota-delay.Freeze`, `nota-reverb.Freeze` |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

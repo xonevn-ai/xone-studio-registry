@@ -1,6 +1,6 @@
 ---
 name: vital
-description: How to use Vital, the free spectral wavetable synth, in Nota - warping, stereo unison and visual modulation, with recipes for basses, supersaws, plucks and pads.
+description: How to use Vital, the free spectral wavetable synth, in XONE Studio - warping, stereo unison and visual modulation, with recipes for basses, supersaws, plucks and pads.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,11 +19,11 @@ filters and drag-and-drop modulation drawn on every control. Spectral warping ca
 wavetable's harmonics without a new table. The basic version is free; paid tiers add wavetables
 and presets.
 
-Choose it for modern bass, future bass and sound design when no paid synth is available. Nota
+Choose it for modern bass, future bass and sound design when no paid synth is available. XONE Studio
 Aurora covers simpler wavetable sounds, and the project then needs no plug-in.
 
 **Install:** the basic version is free, from Vital Audio (vital.audio) with an account; paid
-tiers add content. The official builds are not in Nota's plug-in store.
+tiers add content. The official builds are not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -33,7 +33,7 @@ the amplitude; more envelopes, LFOs with drawn shapes and random sources modulat
 
 ## Parameters that matter
 
-Vital has no adapter profile in Nota yet. Find each control below by name in the list
+Vital has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 
@@ -56,7 +56,7 @@ versions. What the plug-in does not expose is set in its own editor.
 ## Common mistakes
 
 - **16 unison voices on three oscillators:** phasey, quiet in mono and heavy on CPU.
-- **Multiband compression in Vital and Nota Prism on the same track:** the noise floor rises
+- **Multiband compression in Vital and Prism on the same track:** the noise floor rises
   and the sound flattens.
 - **Random phase on a bass:** set phase randomization to zero.
 

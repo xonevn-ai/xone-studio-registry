@@ -1,6 +1,6 @@
 ---
 name: post-punk
-description: How to write post-punk in Nota with built-in devices - 110-160 BPM driving bass-led grooves, angular chorused guitars, motorik or dance drums, cold synths and detached baritone vocals.
+description: How to write post-punk in XONE Studio with built-in devices - 110-160 BPM driving bass-led grooves, angular chorused guitars, motorik or dance drums, cold synths and detached baritone vocals.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -43,7 +43,7 @@ Tom    x . . x . . x . . . x . . x . .     tribal toms (goth)
 ```
 
 - Dry, gated or machine-like.
-- In Nota, use **Nota Drum Rack** or **Nota Rhythm** with the *Micron* or *Linnwood* kit.
+- In XONE Studio, use **Drum Rack** or **Rhythm** with the *Micron* or *Linnwood* kit.
 
 ## Bass and harmony
 
@@ -56,17 +56,17 @@ Tom    x . . x . . x . . . x . . x . .     tribal toms (goth)
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack or Nota Rhythm, kit *Micron* or *Linnwood* | straight |
+| Drums | Drum Rack or Rhythm, kit *Micron* or *Linnwood* | straight |
 | Bass | recorded bass through `nota-valve` and `nota-chorus` | `nota-valve.Model` Bass (6); `nota-chorus.mode` Classic, `nota-chorus.hpfHz` 200 |
 | Angular guitar | recorded guitar through `nota-valve` | `nota-valve.Model` Clean (0), thin `nota-valve.Bass` 3, bright |
 | Guitar textures | `nota-chorus`, `nota-flanger`, `nota-delay` | chorus and long delays |
-| Cold synths | Nota Volt or Nota Pentad | simple saw or square lines |
+| Cold synths | Volt or Pentad | simple saw or square lines |
 | Gated snare | `nota-reverb` then `nota-shutter` | as in the `synthwave` skill |
 | Space | `nota-reverb` | dark halls |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

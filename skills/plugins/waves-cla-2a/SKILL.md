@@ -1,6 +1,6 @@
 ---
 name: waves-cla-2a
-description: How to use Waves CLA-2A in Nota - slow optical levelling with two knobs, with recipes for vocals, bass, acoustic guitar, pads and serial compression.
+description: How to use Waves CLA-2A in XONE Studio - slow optical levelling with two knobs, with recipes for vocals, bass, acoustic guitar, pads and serial compression.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -18,9 +18,9 @@ A model of the tube optical leveling amplifier. Its attack is about 10 ms and it
 two phases that depend on the material, so it rides level smoothly. It suits vocals, bass and
 sustained parts.
 
-Choose it for that smooth motion. `nota-compressor` with the opto character does it in Nota.
+Choose it for that smooth motion. `nota-compressor` with the opto character does it in XONE Studio.
 
-**Install:** commercial, from Waves (waves.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from Waves (waves.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -29,7 +29,7 @@ high-frequency control makes the detector more sensitive to treble.
 
 ## Parameters that matter
 
-Waves CLA-2A has no adapter profile in Nota yet. Find each control below by name in the list
+Waves CLA-2A has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

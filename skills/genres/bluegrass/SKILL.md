@@ -1,6 +1,6 @@
 ---
 name: bluegrass
-description: How to write bluegrass in Nota with built-in devices - 100-200 BPM acoustic string-band music, banjo rolls, mandolin chop on the off-beat, boom-chick bass, fiddle and dobro breaks and high harmonies.
+description: How to write bluegrass with XONE Studio's built-ins - 100-200 BPM acoustic string-band music, banjo rolls, mandolin chop on the off-beat, boom-chick bass, fiddle and dobro breaks and high harmonies.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -62,7 +62,7 @@ Banjo  x x x x x x x x     three-finger rolls in 1/16
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects; bluegrass relies on recorded or sampled acoustic
+XONE Studio's built-ins cover the effects; bluegrass relies on recorded or sampled acoustic
 instruments. No plug-in skill is required.
 
 ## Arrangement

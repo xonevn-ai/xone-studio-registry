@@ -1,6 +1,6 @@
 ---
 name: waves-cla-76
-description: How to use Waves CLA-76 in Nota - 1176-style fast compression where input sets the amount, with recipes for vocals, snare, room mics, bass and parallel drums.
+description: How to use Waves CLA-76 in XONE Studio - 1176-style fast compression where input sets the amount, with recipes for vocals, snare, room mics, bass and parallel drums.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ front.
 Choose it for that exact attitude. `nota-compressor` with its FET character and a fast attack
 gives the same function.
 
-**Install:** commercial, from Waves (waves.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from Waves (waves.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ Harmonics rise with the drive.
 
 ## Parameters that matter
 
-Waves CLA-76 has no adapter profile in Nota yet. Find each control below by name in the list
+Waves CLA-76 has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

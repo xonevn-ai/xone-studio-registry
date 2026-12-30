@@ -1,6 +1,6 @@
 ---
 name: serato-sample
-description: How to use Serato Sample in Nota - finding chops, key and tempo matching and stem separation, with recipes for boom-bap chops, vocal flips and drum loops.
+description: How to use Serato Sample in XONE Studio - finding chops, key and tempo matching and stem separation, with recipes for boom-bap chops, vocal flips and drum loops.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,9 +19,9 @@ across the pads, time-stretches with high quality and, from version 2, separates
 melody, bass and drums. It is fast for hip-hop, house and pop flips.
 
 Choose it when speed matters in digging through full records. `nota-sampler` handles one sound,
-slicing an audio clip onto a drum rack handles a loop, and Nota has its own stem separation.
+slicing an audio clip onto a drum rack handles a loop, and XONE Studio has its own stem separation.
 
-**Install:** commercial, from Serato (serato.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from Serato (serato.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -31,7 +31,7 @@ keyboard mode plays one pad across the keys.
 
 ## Parameters that matter
 
-Serato Sample 2 has no adapter profile in Nota yet. Find each control below by name in the list
+Serato Sample 2 has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

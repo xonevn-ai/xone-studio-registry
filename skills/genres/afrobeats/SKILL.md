@@ -1,6 +1,6 @@
 ---
 name: afrobeats
-description: How to write Afrobeats in Nota with built-in devices - 95-115 BPM syncopated West African grooves, shakers and log-drum-style percussion, highlife guitar, warm bass and melodic, chant-like vocals.
+description: How to write Afrobeats with XONE Studio's built-ins - 95-115 BPM syncopated West African grooves, shakers and log-drum-style percussion, highlife guitar, warm bass and melodic, chant-like vocals.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -45,7 +45,7 @@ Log    x . . x . . x . . . x . . x . .     amapiano log drum (a pitched, gliding
 ```
 
 - Percussion carries the groove; the kick is lighter than in pop.
-- In Nota, use **Nota Drum Rack** with the *Lagoon* (amapiano log drums) or *Terra* (hand
+- In XONE Studio, use **Drum Rack** with the *Lagoon* (amapiano log drums) or *Terra* (hand
   percussion) kit, Swing 56 %.
 
 ## Bass and harmony
@@ -61,18 +61,18 @@ Log    x . . x . . x . . . x . . x . .     amapiano log drum (a pitched, gliding
 
 | Role | Device | Settings |
 |---|---|---|
-| Percussion | Nota Drum Rack, kit *Lagoon* or *Terra* | Swing 56 %, humanised |
-| Log drum | `nota-sampler` with a log drum, or Nota Volt (sine with pitch envelope) | `nota-sampler.glideMs` 40 |
+| Percussion | Drum Rack, kit *Lagoon* or *Terra* | Swing 56 %, humanised |
+| Log drum | `nota-sampler` with a log drum, or Volt (sine with pitch envelope) | `nota-sampler.glideMs` 40 |
 | Highlife guitar | recorded guitar through `nota-valve` | `nota-valve.Model` Clean (0), bright |
 | Keys | `nota-keys` or `nota-mosaic` with a piano | |
 | Marimba and kalimba | `nota-physical` | bar resonators, short |
-| Bass | Nota Volt (sine) or `nota-sampler` | warm |
+| Bass | Volt (sine) or `nota-sampler` | warm |
 | Vocal | `nota-auto-shift` (light), `nota-compressor` | |
 | Space | `nota-reverb` and `nota-delay` | plate on vocals; 1/8 delays on guitars |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

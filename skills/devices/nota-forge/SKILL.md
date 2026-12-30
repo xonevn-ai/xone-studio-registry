@@ -1,6 +1,6 @@
 ---
 name: nota-forge
-description: How to build saturation and distortion with Nota Forge — three stages, serial, parallel, mid/side or multiband routing, and modulation.
+description: How to build saturation and distortion with Forge — three stages, serial, parallel, mid/side or multiband routing, and modulation.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: audio, kind: 17, version: 1 }
 ---
 
-# Nota Forge
+# Forge
 
 ## What it is for
 

@@ -1,6 +1,6 @@
 ---
 name: grunge
-description: How to write grunge in Nota with built-in devices - 90-140 BPM sludgy distorted guitars, quiet-loud dynamics, drop-D riffs, heavy bass, pounding drums and raw, angsty vocals with a dark mix.
+description: How to write grunge in XONE Studio with built-in devices - 90-140 BPM sludgy distorted guitars, quiet-loud dynamics, drop-D riffs, heavy bass, pounding drums and raw, angsty vocals with a dark mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -43,7 +43,7 @@ Crash  x . . . . . . . x . . . . . . .
 ```
 
 - Big, hard-hit drums in a room.
-- In Nota, use **Nota Drum Rack** with the *Brass Room* kit.
+- In XONE Studio, use **Drum Rack** with the *Brass Room* kit.
 
 ## Bass and harmony
 
@@ -56,7 +56,7 @@ Crash  x . . . . . . . x . . . . . . .
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Brass Room* | humanised |
+| Drums | Drum Rack, kit *Brass Room* | humanised |
 | Clean verse guitar | recorded guitar through `nota-valve` and `nota-chorus` | `nota-valve.Model` Clean (0) |
 | Distorted guitar | `nota-forge` and `nota-valve` | `nota-forge.stage[1].type` Fuzz; `nota-valve.Model` Heavy (5), `nota-valve.Middle` 5 |
 | Bass | recorded bass through `nota-valve` | `nota-valve.Model` Bass (6), `nota-valve.Gain` 6 in choruses |
@@ -65,7 +65,7 @@ Crash  x . . . . . . . x . . . . . . .
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

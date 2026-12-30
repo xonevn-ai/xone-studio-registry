@@ -1,6 +1,6 @@
 ---
 name: output-portal
-description: How to use Output Portal in Nota - granular processing with macros and an XY pad, with recipes for vocal textures, guitar clouds, rhythmic keys and transitions.
+description: How to use Output Portal in XONE Studio - granular processing with macros and an XY pad, with recipes for vocal textures, guitar clouds, rhythmic keys and transitions.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -18,10 +18,10 @@ A granular effect that cuts incoming audio into grains and plays them back with 
 time, size and density, tuned to a scale and synced to tempo. It makes textures from any sound
 without complicated settings.
 
-Choose it to granulate a live track. For a file, Nota Grain is an instrument that does this;
+Choose it to granulate a live track. For a file, Grain is an instrument that does this;
 `nota-chamber` with shimmer makes softer clouds.
 
-**Install:** commercial, from Output (output.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from Output (output.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ effects (filter, chorus, distortion, bit reduction, delay, reverb, compressor) â
 
 ## Parameters that matter
 
-Output Portal has no adapter profile in Nota yet. Find each control below by name in the list
+Output Portal has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

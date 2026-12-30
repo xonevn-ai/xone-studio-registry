@@ -1,6 +1,6 @@
 ---
 name: garage-rock
-description: How to write garage rock in Nota with built-in devices - 120-170 BPM raw, simple three-chord songs, fuzzy cranked amps, cheap organ, loose pounding drums and a lo-fi, live-in-a-room recording.
+description: How to write garage rock in XONE Studio with built-in devices - 120-170 BPM raw, simple three-chord songs, fuzzy cranked amps, cheap organ, loose pounding drums and a lo-fi, live-in-a-room recording.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -44,7 +44,7 @@ Hat    x . x . x . x . x . x . x . x .     washy hats or ride
 ```
 
 - Loose, trashy, few mics; room sound.
-- In Nota, use **Nota Drum Rack** with the *Brass Room* or *Cellar* kit, then `nota-crush`
+- In XONE Studio, use **Drum Rack** with the *Brass Room* or *Cellar* kit, then `nota-crush`
   or `nota-forge` on the drum bus.
 
 ## Bass and harmony
@@ -58,9 +58,9 @@ Hat    x . x . x . x . x . x . x . x .     washy hats or ride
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Brass Room* or *Cellar* | humanised; `nota-forge.stage[1].type` Tape on the bus |
+| Drums | Drum Rack, kit *Brass Room* or *Cellar* | humanised; `nota-forge.stage[1].type` Tape on the bus |
 | Fuzz guitar | recorded guitar through `nota-forge` and `nota-valve` | `nota-forge.stage[1].type` Fuzz; `nota-valve.Model` Rock (3), `nota-valve.Gain` 7 |
-| Combo organ | Nota Volt (square organ) through `nota-valve` | `nota-valve.Model` Boost (1) |
+| Combo organ | Volt (square organ) through `nota-valve` | `nota-valve.Model` Boost (1) |
 | Bass | recorded bass through `nota-valve` | `nota-valve.Model` Bass (6), gritty |
 | Lo-fi | `nota-vintage` on the bus | `nota-vintage.Drive` medium, `nota-vintage.Noise` low |
 | Vocal | `nota-valve` or `nota-forge` | crunchy, with slapback `nota-delay` |
@@ -68,7 +68,7 @@ Hat    x . x . x . x . x . x . x . x .     washy hats or ride
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

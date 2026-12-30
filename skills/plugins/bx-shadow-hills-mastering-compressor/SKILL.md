@@ -1,6 +1,6 @@
 ---
 name: bx-shadow-hills-mastering-compressor
-description: How to use the Shadow Hills Mastering Compressor in Nota - optical then VCA stages and transformer tones, with recipes for masters, mix bus, drums and vocals.
+description: How to use the Shadow Hills Mastering Compressor in XONE Studio - optical then VCA stages and transformer tones, with recipes for masters, mix bus, drums and vocals.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ amounts in both stages give density without obvious compression.
 Choose it as a tone piece on a master. Two instances of `nota-compressor`, opto then glue,
 repeat the structure without the transformers.
 
-**Install:** commercial, from Plugin Alliance (plugin-alliance.com) only. It is not in Nota's
+**Install:** commercial, from Plugin Alliance (plugin-alliance.com) only. It is not in XONE Studio's
 plug-in store.
 
 ## Signal flow
@@ -32,7 +32,7 @@ link or work separately.
 
 ## Parameters that matter
 
-Shadow Hills Mastering Compressor has no adapter profile in Nota yet. Find each control below
+Shadow Hills Mastering Compressor has no adapter profile in XONE Studio yet. Find each control below
 by name in the list `describe_device` returns and address it by its stable id; exact names can
 differ between versions. What the plug-in does not expose is set in its own editor.
 

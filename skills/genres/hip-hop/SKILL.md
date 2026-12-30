@@ -1,6 +1,6 @@
 ---
 name: hip-hop
-description: How to write hip-hop and rap beats in Nota with built-in devices - 80-100 BPM boom bap and modern grooves, sampled loops, hard kicks and snares, a bass that follows the kick, and room for the rap.
+description: How to write hip-hop and rap beats with XONE Studio's built-ins - 80-100 BPM boom bap and modern grooves, sampled loops, hard kicks and snares, a bass that follows the kick, and room for the rap.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -50,7 +50,7 @@ Ghost  . . . . . . . . . . . g . . . .     a ghost kick or snare
 - **Kick:** punchy and round, often layered; **snare:** loud and cracking, with a short room.
 - **Variations:** drop the drums for the last bar of a 4 or 8; switch kick patterns between
   verse and hook.
-- In Nota, use **Nota Drum Rack** or **Nota Rhythm** with the *Crate* (90s boom bap) kit, or
+- In XONE Studio, use **Drum Rack** or **Rhythm** with the *Crate* (90s boom bap) kit, or
   *Cellar*; Swing 58–60 %.
 
 ## Bass and harmony
@@ -66,10 +66,10 @@ Ghost  . . . . . . . . . . . g . . . .     a ghost kick or snare
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack or Nota Rhythm, kit *Crate* or *Cellar* | Swing 58–60 % |
+| Drums | Drum Rack or Rhythm, kit *Crate* or *Cellar* | Swing 58–60 % |
 | Sample loop | `nota-sampler` | Slice a phrase, re-sequence the chops; `nota-sampler.transposeSt` to fit the key |
 | Keys | `nota-keys` | `nota-keys.model` Tine, a little `nota-keys.agePercent` |
-| Bass | Nota Volt (sine) or `nota-sampler` with a bass sample | Mono, following the kick |
+| Bass | Volt (sine) or `nota-sampler` with a bass sample | Mono, following the kick |
 | Vinyl colour | `nota-vintage` on the loop | `nota-vintage.Crackle` low, `nota-vintage.Tone` darker |
 | Sampler grit | `nota-crush` on drums | `nota-crush.Bits` 12, `nota-crush.Rate` reduced, light |
 | Drum bus | `nota-compressor` | `nota-compressor.Ratio` 4:1, 4–6 dB, parallel |
@@ -78,7 +78,7 @@ Ghost  . . . . . . . . . . . g . . . .     a ghost kick or snare
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

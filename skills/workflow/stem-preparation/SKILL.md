@@ -1,6 +1,6 @@
 ---
 name: stem-preparation
-description: How to prepare and render stems from Nota for mixing, mastering, remixes, sync or live use - grouping, naming, levels, effects and checks that the stems sum to the mix.
+description: How to prepare and render stems from XONE Studio for mixing, mastering, remixes, sync or live use - grouping, naming, levels, effects and checks that the stems sum to the mix.
 kind: workflow
 version: 1.0.0
 author: Nota contributors

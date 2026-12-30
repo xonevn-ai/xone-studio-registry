@@ -1,6 +1,6 @@
 ---
 name: j-pop
-description: How to write J-pop in Nota with built-in devices - 100-180 BPM dense, bright arrangements, fast chord and key changes, the royal road progression and soaring melodic choruses.
+description: How to write J-pop in XONE Studio with built-in devices - 100-180 BPM dense, bright arrangements, fast chord and key changes, the royal road progression and soaring melodic choruses.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -48,7 +48,7 @@ Crash  x . . . . . . . . . . . . . . .     on section starts
 ```
 
 - Busy fills; a band kit or a polished pop kit.
-- In Nota, use **Nota Drum Rack** with the *Atelier* or *Neon* kit.
+- In XONE Studio, use **Drum Rack** with the *Atelier* or *Neon* kit.
 
 ## Bass and harmony
 
@@ -62,10 +62,10 @@ Crash  x . . . . . . . . . . . . . . .     on section starts
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Atelier* or *Neon* | |
+| Drums | Drum Rack, kit *Atelier* or *Neon* | |
 | Guitars | recorded through `nota-valve` | Clean (0) and Lead (4) |
 | Piano | `nota-mosaic` with a piano | |
-| Synths | Nota Volt, Nota Aurora | bright leads and pads |
+| Synths | Volt, Aurora | bright leads and pads |
 | Strings and brass | `nota-mosaic` | |
 | Bass | recorded or `nota-sampler` | |
 | Vocal | `nota-auto-shift`, `nota-compressor` | |
@@ -73,7 +73,7 @@ Crash  x . . . . . . . . . . . . . . .     on section starts
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

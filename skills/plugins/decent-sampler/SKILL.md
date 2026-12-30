@@ -1,6 +1,6 @@
 ---
 name: decent-sampler
-description: How to use Decent Sampler in Nota - loading free community libraries and shaping them, with recipes for felt pianos, textures, small ensembles and lo-fi parts.
+description: How to use Decent Sampler in XONE Studio - loading free community libraries and shaping them, with recipes for felt pianos, textures, small ensembles and lo-fi parts.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -22,7 +22,7 @@ Choose it to play one of those libraries. If you have the samples themselves, `n
 hold them inside the project.
 
 **Install:** free of charge, but only from Decent Samples (decentsamples.com); its licence does
-not allow redistribution, so it is not in Nota's plug-in store.
+not allow redistribution, so it is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -31,7 +31,7 @@ library defines (filter, reverb, delay, chorus and others) → output.
 
 ## Parameters that matter
 
-Decent Sampler has no adapter profile in Nota yet. Find each control below by name in the list
+Decent Sampler has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

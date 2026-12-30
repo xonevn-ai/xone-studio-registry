@@ -1,6 +1,6 @@
 ---
 name: country
-description: How to write country in Nota with built-in devices - 70-130 BPM train beats and two-step grooves, acoustic and twangy electric guitars, steel and fiddle lines, walking bass and storytelling vocals.
+description: How to write country with XONE Studio's built-ins - 70-130 BPM train beats and two-step grooves, acoustic and twangy electric guitars, steel and fiddle lines, walking bass and storytelling vocals.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -48,7 +48,7 @@ Train  x g g x x g g x x g g x x g g x     train beat on the snare with brushes 
 ```
 
 - Brushes and rim clicks in verses; sticks in choruses.
-- In Nota, use **Nota Drum Rack** with the *Atelier* kit, or *Velvet* (jazz brushes) for
+- In XONE Studio, use **Drum Rack** with the *Atelier* kit, or *Velvet* (jazz brushes) for
   brushed parts.
 
 ## Bass and harmony
@@ -63,19 +63,19 @@ Train  x g g x x g g x x g g x x g g x     train beat on the snare with brushes 
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Atelier* or *Velvet* | humanised |
+| Drums | Drum Rack, kit *Atelier* or *Velvet* | humanised |
 | Acoustic guitar | recorded, or a multisample in `nota-mosaic` | `nota-mosaic.releaseTriggers` on |
 | Twangy electric | recorded guitar through `nota-valve` | `nota-valve.Model` Clean (0), `nota-valve.Bright` on, `nota-valve.Treble` 7, `nota-valve.Middle` 4 |
-| Pedal steel and fiddle | `nota-mosaic` with a multisample, or Nota Volt with glide | slow attack, glide for slides |
+| Pedal steel and fiddle | `nota-mosaic` with a multisample, or Volt with glide | slow attack, glide for slides |
 | Piano | `nota-mosaic` with a piano multisample | |
-| Bass | `nota-sampler` with a bass guitar, or Nota Volt | short release |
+| Bass | `nota-sampler` with a bass guitar, or Volt | short release |
 | Guitar slapback | `nota-delay` | 100–140 ms, one repeat |
 | Vocal | `nota-compressor`, `nota-eq-8`, `nota-dynamic-eq` | clear and upfront |
 | Space | `nota-reverb` | plate on vocals, room on drums |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects; country relies on recorded or sampled acoustic
+XONE Studio's built-ins cover the effects; country relies on recorded or sampled acoustic
 instruments (guitars, steel, fiddle, banjo). No plug-in skill is required.
 
 ## Arrangement

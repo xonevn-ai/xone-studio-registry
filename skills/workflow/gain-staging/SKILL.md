@@ -1,6 +1,6 @@
 ---
 name: gain-staging
-description: How to set levels through a Nota project so every device sees a sensible input, tracks leave headroom on the master, and loudness is added only at the end.
+description: How to set levels through a XONE Studio project so every device sees a sensible input, tracks leave headroom on the master, and loudness is added only at the end.
 kind: workflow
 version: 1.0.0
 author: Nota contributors
@@ -39,7 +39,7 @@ are calibrated to sit at "0 VU".
    `get_device_state`.
 3. **Match in and out of every device.** A device should not change the level by much
    unless that is its job. Check its input and output peaks in its state (`inputPeakDb` and
-   `outputPeakDb` on most Nota effects). Use the device's output or makeup control (for
+   `outputPeakDb` on most XONE Studio effects). Use the device's output or makeup control (for
    example `nota-compressor.Makeup`, `nota-valve.Output`) to bring it back.
 4. **Use auto matching for quick A/B checks.** Put `nota-utility` after a chain and turn on
    `nota-utility.Auto Match` to hear the processing at equal loudness.

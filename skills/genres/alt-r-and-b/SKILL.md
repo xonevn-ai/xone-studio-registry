@@ -1,6 +1,6 @@
 ---
 name: alt-r-and-b
-description: How to write alternative R&B in Nota with built-in devices - 60-100 BPM moody, spacious beats, warped synths and pitched vocals, sparse 808s, ambient textures and intimate, layered vocal production.
+description: How to write alternative R&B with XONE Studio's built-ins - 60-100 BPM moody, spacious beats, warped synths and pitched vocals, sparse 808s, ambient textures and intimate, layered vocal production.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -43,7 +43,7 @@ Hat    x . x . x . x x x . x . x . x .     soft trap hats
 ```
 
 - Minimal, soft, often filtered or distant.
-- In Nota, use **Nota Drum Rack** with the *Neon* or *Aether* kit.
+- In XONE Studio, use **Drum Rack** with the *Neon* or *Aether* kit.
 
 ## Bass and harmony
 
@@ -56,8 +56,8 @@ Hat    x . x . x . x x x . x . x . x .     soft trap hats
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Neon* or *Aether* | |
-| Warped pads | Nota Aurora with `nota-vintage` | `nota-vintage.Wow` medium |
+| Drums | Drum Rack, kit *Neon* or *Aether* | |
+| Warped pads | Aurora with `nota-vintage` | `nota-vintage.Wow` medium |
 | Keys | `nota-keys` | `nota-keys.model` Tine, dark |
 | 808 | `nota-sampler` with an 808 | soft |
 | Pitched vocals | `nota-auto-shift` | `nota-auto-shift.Shift` −5…−12 for low doubles |
@@ -66,7 +66,7 @@ Hat    x . x . x . x x x . x . x . x .     soft trap hats
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

@@ -1,6 +1,6 @@
 ---
 name: bachata
-description: How to write bachata in Nota with built-in devices - 120-140 BPM Dominican guitar-led songs, chorused requinto arpeggios, bongo and güira rhythms, syncopated bass and romantic vocals.
+description: How to write bachata in XONE Studio with built-in devices - 120-140 BPM Dominican guitar-led songs, chorused requinto arpeggios, bongo and güira rhythms, syncopated bass and romantic vocals.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -42,7 +42,7 @@ Bass   x . . . . . x . x . . . . . x .     syncopated, accent before 1
 Kick   x . . . x . . . x . . . x . . .     modern bachata only
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Terra* kit.
+- In XONE Studio, use **Drum Rack** with the *Terra* kit.
 
 ## Bass and harmony
 
@@ -55,7 +55,7 @@ Kick   x . . . x . . . x . . . x . . .     modern bachata only
 
 | Role | Device | Settings |
 |---|---|---|
-| Percussion | Nota Drum Rack, kit *Terra* | |
+| Percussion | Drum Rack, kit *Terra* | |
 | Requinto | recorded, or `nota-mosaic`, through `nota-chorus` | `nota-chorus.mode` Classic, `nota-chorus.mixPercent` 30 — the bright chorused bachata tone |
 | Rhythm guitar | recorded or `nota-mosaic` | |
 | Bass | `nota-sampler` with an electric bass | |
@@ -64,7 +64,7 @@ Kick   x . . . x . . . x . . . x . . .     modern bachata only
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects; guitars are recorded or sampled. No plug-in skill is
+XONE Studio's built-ins cover the effects; guitars are recorded or sampled. No plug-in skill is
 required.
 
 ## Arrangement

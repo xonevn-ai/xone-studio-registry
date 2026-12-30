@@ -1,6 +1,6 @@
 ---
 name: breakbeat
-description: How to write breakbeat and big beat in Nota with built-in devices - 125-140 BPM chopped funk breaks, syncopated kicks, acid and distorted basses, stabs, samples and filter-driven energy.
+description: How to write breakbeat and big beat in XONE Studio with built-in devices - 125-140 BPM chopped funk breaks, syncopated kicks, acid and distorted basses, stabs, samples and filter-driven energy.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -47,7 +47,7 @@ Var    x . . . . . x . . . x . . . . .     alternative kick for the second bar
 - **Breaks:** slice a funk break and re-order the hits; layer a punchy kick and snare under it.
   Pitch the break up or down to fit the tempo instead of stretching it.
 - **Edits:** stutters, reversed hits and half-bar repeats at the ends of phrases.
-- In Nota, load a break into `nota-sampler` (Slice) or use **Nota Drum Rack** with the
+- In XONE Studio, load a break into `nota-sampler` (Slice) or use **Drum Rack** with the
   *Breakline* or *Crate* kit; *Circuit* (electro box) for electro-breaks.
 
 ## Bass and harmony
@@ -62,20 +62,20 @@ Var    x . . . . . x . . . x . . . . .     alternative kick for the second bar
 
 | Role | Device | Settings |
 |---|---|---|
-| Breaks | `nota-sampler` with a break, or Nota Drum Rack, kit *Breakline* or *Crate* | Slice by transients |
+| Breaks | `nota-sampler` with a break, or Drum Rack, kit *Breakline* or *Crate* | Slice by transients |
 | Break edits | `nota-beat-repeat` on the drums | `nota-beat-repeat.Chance` 20–40 %, `nota-beat-repeat.Grid` 1/16, `nota-beat-repeat.Interval` 1 bar |
-| Bass | Nota Volt (saw, resonant low-pass) | filter envelope, glide for acid lines |
+| Bass | Volt (saw, resonant low-pass) | filter envelope, glide for acid lines |
 | Acid movement | `nota-auto-filter` | `nota-auto-filter.Freq` and `nota-auto-filter.Res` automated |
 | Grit | `nota-forge` on drums and bass | `nota-forge.stage[1].type` Tape or Tube, `nota-forge.wetPercent` 50 |
 | Lo-fi samples | `nota-crush` | `nota-crush.Rate` reduced, blended |
-| Stabs | Nota Volt or Nota Operator, or `nota-sampler` with a stab | short, with delay |
+| Stabs | Volt or Operator, or `nota-sampler` with a stab | short, with delay |
 | Space | `nota-reverb` on a return | short room on the break, plate on stabs |
 | Echoes | `nota-delay` on a return | 1/8 dotted, `nota-delay.Feedback` 35 % |
 | Drum bus | `nota-compressor` | `nota-compressor.Ratio` 4:1, 4–6 dB, parallel via `nota-compressor.Mix` 50 % |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. A 303-style plug-in suits acid lines. No plug-in skill
+XONE Studio's built-ins cover the palette. A 303-style plug-in suits acid lines. No plug-in skill
 is required.
 
 ## Arrangement

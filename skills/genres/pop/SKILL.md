@@ -1,6 +1,6 @@
 ---
 name: pop
-description: How to write modern pop in Nota with built-in devices - 90-130 BPM verse-pre-chorus-chorus songs, a vocal-first mix, four-chord loops, a punchy beat, hooks in every section and loud, polished masters.
+description: How to write modern pop with XONE Studio's built-ins - 90-130 BPM verse-pre-chorus-chorus songs, a vocal-first mix, four-chord loops, a punchy beat, hooks in every section and loud, polished masters.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -53,7 +53,7 @@ Perc   . . . . . . . x . . . . . . x .     snaps, shakers, tambourine in choruse
 
 - Verses are sparse (kick and snap, or no drums), choruses full.
 - Fills: a one-beat drop-out or a reverse cymbal into the chorus.
-- In Nota, use **Nota Drum Rack** or **Nota Rhythm** with the *Neon* or *Kompakt* kit for
+- In XONE Studio, use **Drum Rack** or **Rhythm** with the *Neon* or *Kompakt* kit for
   electronic pop, *Atelier* (acoustic studio) for band pop.
 
 ## Bass and harmony
@@ -72,12 +72,12 @@ Perc   . . . . . . . x . . . . . . x .     snaps, shakers, tambourine in choruse
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack or Nota Rhythm, kit *Neon*, *Kompakt* or *Atelier* | straight |
+| Drums | Drum Rack or Rhythm, kit *Neon*, *Kompakt* or *Atelier* | straight |
 | Piano | `nota-mosaic` with a piano multisample (SFZ, SF2 or a sample pack) | `nota-mosaic.pedal` on, `nota-mosaic.velocityCurve` 0 |
 | Electric piano | `nota-keys` | `nota-keys.model` Tine |
-| Synth chords and pads | Nota Volt or Nota Aurora | soft attack in verses, bright in choruses |
-| Bass | Nota Volt (sine or filtered saw) | Mono |
-| Plucks | Nota Volt or `nota-physical` | short decay, with delay |
+| Synth chords and pads | Volt or Aurora | soft attack in verses, bright in choruses |
+| Bass | Volt (sine or filtered saw) | Mono |
+| Plucks | Volt or `nota-physical` | short decay, with delay |
 | Vocal tuning | `nota-auto-shift` | key and scale set, `nota-auto-shift.Speed` 20–50 ms for natural, fast for an effect |
 | Vocal compression | `nota-compressor` | `nota-compressor.Ratio` 4:1, 4–8 dB |
 | De-essing | `nota-dynamic-eq` | one band at 6–8 kHz, `nota-dynamic-eq.band[1].mode` dynamic |
@@ -86,7 +86,7 @@ Perc   . . . . . . . x . . . . . . x .     snaps, shakers, tambourine in choruse
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. Pop productions often add sampled pianos and guitars or a
+XONE Studio's built-ins cover the palette. Pop productions often add sampled pianos and guitars or a
 dedicated vocal chain. No plug-in skill is required.
 
 ## Arrangement

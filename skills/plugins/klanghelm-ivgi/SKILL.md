@@ -1,6 +1,6 @@
 ---
 name: klanghelm-ivgi
-description: How to use the free Klanghelm IVGI in Nota - soft, level-dependent saturation, with recipes for vocals, drums, bass, buses and masters and good input level.
+description: How to use the free Klanghelm IVGI in XONE Studio - soft, level-dependent saturation, with recipes for vocals, drums, bass, buses and masters and good input level.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ Choose it for gentle warmth at no cost. `nota-forge` with one stage at low drive
 built-in equal.
 
 **Install:** free of charge, but only from Klanghelm (klanghelm.com); its licence does not
-allow redistribution, so it is not in Nota's plug-in store.
+allow redistribution, so it is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ of harmonics → output trim. Channels have small crosstalk like a console.
 
 ## Parameters that matter
 
-Klanghelm IVGI has no adapter profile in Nota yet. Find each control below by name in the list
+Klanghelm IVGI has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

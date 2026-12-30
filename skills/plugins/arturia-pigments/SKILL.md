@@ -1,6 +1,6 @@
 ---
 name: arturia-pigments
-description: How to use Arturia Pigments in Nota - its engines and filters, colour-coded modulation, macros and sequencer, with recipes for evolving pads, plucks and basses.
+description: How to use Arturia Pigments in XONE Studio - its engines and filters, colour-coded modulation, macros and sequencer, with recipes for evolving pads, plucks and basses.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -20,10 +20,10 @@ strength is modulation: almost every control can take several sources, shown dir
 knob.
 
 Choose it when one patch should combine different kinds of synthesis or move constantly. For a
-single wavetable sound Nota Aurora is enough, for granular textures Nota Grain, for plain
-subtractive sounds Nota Volt.
+single wavetable sound Aurora is enough, for granular textures Grain, for plain
+subtractive sounds Volt.
 
-**Install:** commercial, from Arturia (arturia.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from Arturia (arturia.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -34,7 +34,7 @@ a sequencer and arpeggiator can generate the notes.
 
 ## Parameters that matter
 
-Arturia Pigments has no adapter profile in Nota yet. Find each control below by name in the
+Arturia Pigments has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 
@@ -63,7 +63,7 @@ versions. What the plug-in does not expose is set in its own editor.
 - **Running Pigments' sequencer and `nota-arp` together:** two generators on one part give
   unpredictable rhythms. Use one.
 - **All three effect buses full:** presets often carry their own reverb and delay. Lower them
-  before adding Nota's sends.
+  before adding XONE Studio's sends.
 - **Automating a control that already has modulation:** the automation moves the base value
   only and the result is hard to predict; use a macro.
 

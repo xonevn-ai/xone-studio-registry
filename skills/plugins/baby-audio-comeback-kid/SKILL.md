@@ -1,6 +1,6 @@
 ---
 name: baby-audio-comeback-kid
-description: How to use Baby Audio Comeback Kid in Nota - an analog-flavoured delay with built-in ducking and flavours, with recipes for vocals, guitars, synths and throws.
+description: How to use Baby Audio Comeback Kid in XONE Studio - an analog-flavoured delay with built-in ducking and flavours, with recipes for vocals, guitars, synths and throws.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ echoes that stay out of the way.
 Choose it for speed. `nota-delay` on a send with `nota-shutter` keyed from the dry track gives
 the same ducked repeats.
 
-**Install:** commercial, from Baby Audio (babyaud.io) only. It is not in Nota's plug-in store.
+**Install:** commercial, from Baby Audio (babyaud.io) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ stereo width or ping-pong → ducking from the dry sound → wet level.
 
 ## Parameters that matter
 
-Baby Audio Comeback Kid has no adapter profile in Nota yet. Find each control below by name in
+Baby Audio Comeback Kid has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

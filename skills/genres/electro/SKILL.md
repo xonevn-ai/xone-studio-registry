@@ -1,6 +1,6 @@
 ---
 name: electro
-description: How to write electro in Nota with built-in devices - 110-135 BPM syncopated drum-machine funk, robotic basslines, vocoder vocals, sci-fi synth stabs and a dry, punchy machine sound.
+description: How to write electro in XONE Studio with built-in devices - 110-135 BPM syncopated drum-machine funk, robotic basslines, vocoder vocals, sci-fi synth stabs and a dry, punchy machine sound.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -45,7 +45,7 @@ Tom    . . . . . . . . . . . . . x . x     tom and conga hits
 ```
 
 - **Sounds:** analog drum machine kicks with a long boom, sharp claps, metallic hats.
-- In Nota, use **Nota Rhythm** with the *Circuit* (electro box) or *Micron* kit.
+- In XONE Studio, use **Rhythm** with the *Circuit* (electro box) or *Micron* kit.
 
 ## Bass and harmony
 
@@ -59,11 +59,11 @@ Tom    . . . . . . . . . . . . . x . x     tom and conga hits
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Rhythm, kit *Circuit* or *Micron* | straight or 52 % swing |
-| Bass | Nota Volt (square, 24 dB low-pass) | short decay, filter envelope, glide on slides |
-| Vocoder vocals | Nota Vocoder | carrier from Nota Volt chords, modulator a voice |
+| Drums | Rhythm, kit *Circuit* or *Micron* | straight or 52 % swing |
+| Bass | Volt (square, 24 dB low-pass) | short decay, filter envelope, glide on slides |
+| Vocoder vocals | Vocoder | carrier from Volt chords, modulator a voice |
 | Robotic pitch | `nota-auto-shift` on vocals | `nota-auto-shift.Speed` fastest (0 ms), `nota-auto-shift.Amount` 1.0 |
-| Stabs and zaps | Nota Operator (FM) or Nota Volt | fast pitch envelope for zaps |
+| Stabs and zaps | Operator (FM) or Volt | fast pitch envelope for zaps |
 | Arps | `nota-arp` | `nota-arp.rate` 1/16, `nota-arp.order` up |
 | Grit | `nota-crush` on drums | `nota-crush.Bits` 10–12, light |
 | Movement | `nota-phaser` or `nota-flanger` on hats and pads | `nota-phaser.sync` on |
@@ -72,7 +72,7 @@ Tom    . . . . . . . . . . . . . x . x     tom and conga hits
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette, including the vocoder. No plug-in skill is required.
+XONE Studio's built-ins cover the palette, including the vocoder. No plug-in skill is required.
 
 ## Arrangement
 

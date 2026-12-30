@@ -1,6 +1,6 @@
 ---
 name: soundtoys-echoboy
-description: How to use Soundtoys EchoBoy in Nota - echo styles, modes and groove, with recipes for vocal slap, dub, rhythm patterns, widening and ducked throws.
+description: How to use Soundtoys EchoBoy in XONE Studio - echo styles, modes and groove, with recipes for vocal slap, dub, rhythm patterns, widening and ducked throws.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ behind a voice.
 Choose it for a particular echo unit's tone. `nota-delay` has sync, ping-pong, tape mode,
 diffusion and filters; add `nota-vintage` after it on a send for wear.
 
-**Install:** commercial, from Soundtoys (soundtoys.com) only. It is not in Nota's plug-in
+**Install:** commercial, from Soundtoys (soundtoys.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -31,7 +31,7 @@ EQ and wobble in the feedback → feedback → mix → output.
 
 ## Parameters that matter
 
-Soundtoys EchoBoy has no adapter profile in Nota yet. Find each control below by name in the
+Soundtoys EchoBoy has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

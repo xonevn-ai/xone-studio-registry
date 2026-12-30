@@ -1,6 +1,6 @@
 ---
 name: nota-chamber
-description: How to use Nota Chamber — convolution with built-in or your own impulse responses blended with an algorithmic tail, shimmer and ducking.
+description: How to use Chamber — convolution with built-in or your own impulse responses blended with an algorithmic tail, shimmer and ducking.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: audio, kind: 20, version: 1 }
 ---
 
-# Nota Chamber
+# Chamber
 
 ## What it is for
 

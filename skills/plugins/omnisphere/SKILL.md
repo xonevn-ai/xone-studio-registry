@@ -1,6 +1,6 @@
 ---
 name: omnisphere
-description: How to use Spectrasonics Omnisphere in Nota - patches, multis and layers, the Orb and macro controls, with recipes for cinematic pads, keys, plucks and textures.
+description: How to use Spectrasonics Omnisphere in XONE Studio - patches, multis and layers, the Orb and macro controls, with recipes for cinematic pads, keys, plucks and textures.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,10 +19,10 @@ wavetable, granular, FM and ring modulation processing, and the library ranges f
 recordings to pads and pulses. It is a standard for film, trap, R&B and pop textures.
 
 Choose it when the source itself matters: a bowed or prepared instrument, a choir pad, a
-recorded texture. For a synthetic pad, `nota-twin` or Nota Aurora with `nota-chamber` works
+recorded texture. For a synthetic pad, `nota-twin` or Aurora with `nota-chamber` works
 without a library of many gigabytes.
 
-**Install:** commercial, from Spectrasonics (spectrasonics.net) only. It is not in Nota's
+**Install:** commercial, from Spectrasonics (spectrasonics.net) only. It is not in XONE Studio's
 plug-in store.
 
 ## Signal flow
@@ -33,7 +33,7 @@ channel, with mixer sends and master effects after them.
 
 ## Parameters that matter
 
-Spectrasonics Omnisphere has no adapter profile in Nota yet. Find each control below by name in
+Spectrasonics Omnisphere has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

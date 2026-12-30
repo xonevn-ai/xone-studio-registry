@@ -1,6 +1,6 @@
 ---
 name: luftikus
-description: How to use the free Luftikus EQ in Nota - fixed bands and a high boost for air, with recipes for vocals, guitars, drums and mix bus, and level pitfalls.
+description: How to use the free Luftikus EQ in XONE Studio - fixed bands and a high boost for air, with recipes for vocals, guitars, drums and mix bus, and level pitfalls.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ Choose it to hear what an air band does without paying. One wide high shelf in `
 gives the same result and does not depend on an old build.
 
 **Install:** free (GPL), from lkjb; the KVR Audio product page links to the download. It is not
-in Nota's plug-in store. Builds are old and may not load on every system.
+in XONE Studio's plug-in store. Builds are old and may not load on every system.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ or add interaction → output with keep-gain compensation.
 
 ## Parameters that matter
 
-Luftikus has no adapter profile in Nota yet. Find each control below by name in the list
+Luftikus has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

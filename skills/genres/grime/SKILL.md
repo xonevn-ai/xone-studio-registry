@@ -1,6 +1,6 @@
 ---
 name: grime
-description: How to make grime beats in Nota with built-in devices - 140 BPM sparse, jagged drums, square-wave and Eski-style synths, sub-bass stabs, eight-bar MC sections and a raw, cold East London sound.
+description: How to make grime beats in XONE Studio with built-in devices - 140 BPM sparse, jagged drums, square-wave and Eski-style synths, sub-bass stabs, eight-bar MC sections and a raw, cold East London sound.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -43,7 +43,7 @@ Hat    . . x . . x . . . . x . . x . .     sparse, syncopated
 Perc   x . . x . . . . . x . . . . . .     gunshot, glass, metallic hits
 ```
 
-- In Nota, use **Nota Rhythm** or **Nota Drum Rack** with the *Circuit* or *Byte* kit.
+- In XONE Studio, use **Rhythm** or **Drum Rack** with the *Circuit* or *Byte* kit.
 
 ## Bass and harmony
 
@@ -56,16 +56,16 @@ Perc   x . . x . . . . . x . . . . . .     gunshot, glass, metallic hits
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Rhythm or Nota Drum Rack, kit *Circuit* or *Byte* | |
-| Square lead | Nota Volt (square, no filter) | short, staccato |
-| Sub stabs | Nota Volt (sine) | short decay |
+| Drums | Rhythm or Drum Rack, kit *Circuit* or *Byte* | |
+| Square lead | Volt (square, no filter) | short, staccato |
+| Sub stabs | Volt (sine) | short decay |
 | String stabs | `nota-mosaic` or `nota-sampler` | |
 | Grit | `nota-crush` | `nota-crush.Bits` 8–10 |
 | Space | `nota-reverb` | dry overall |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

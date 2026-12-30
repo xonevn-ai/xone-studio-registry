@@ -1,6 +1,6 @@
 ---
 name: nu-metal
-description: How to write nu metal in Nota with built-in devices - 90-120 BPM hip-hop grooves under down-tuned syncopated riffs, rap verses and screamed choruses, DJ scratches, samples and a scooped heavy mix.
+description: How to write nu metal with XONE Studio's built-ins - 90-120 BPM hip-hop grooves under down-tuned syncopated riffs, rap verses and screamed choruses, DJ scratches, samples and a scooped heavy mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -43,7 +43,7 @@ Hat    x . x . x . x . x . x . x . x .
 ```
 
 - Punchy, processed drums with hip-hop feel.
-- In Nota, use **Nota Drum Rack** with the *Brass Room* kit layered with *Crate* for hip-hop
+- In XONE Studio, use **Drum Rack** with the *Brass Room* kit layered with *Crate* for hip-hop
   snares.
 
 ## Bass and harmony
@@ -57,17 +57,17 @@ Hat    x . x . x . x . x . x . x . x .
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kits *Brass Room* and *Crate* | |
+| Drums | Drum Rack, kits *Brass Room* and *Crate* | |
 | Guitars | recorded through `nota-valve` | `nota-valve.Model` Heavy (5), `nota-valve.Gain` 7, `nota-valve.Middle` 2 (scooped) |
 | Bass | recorded bass through `nota-forge` | `nota-forge.routing` Multiband |
 | Samples and scratches | `nota-sampler` | short chops, `nota-sampler.reverse` |
-| Electronic textures | Nota Volt, `nota-crush` | |
+| Electronic textures | Volt, `nota-crush` | |
 | Vocal | `nota-compressor`, `nota-forge` | distorted megaphone-like effect with `nota-eq-8` band-pass |
 | Space | `nota-reverb` | short |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

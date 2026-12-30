@@ -1,6 +1,6 @@
 ---
 name: lo-fi-hip-hop
-description: How to write lo-fi hip-hop in Nota with built-in devices - 70-90 BPM swung boom bap drums, jazzy 7th and 9th chords on a worn Rhodes, a soft bass, vinyl and tape colour, and a quiet, warm mix.
+description: How to write lo-fi hip-hop in XONE Studio with built-in devices - 70-90 BPM swung boom bap drums, jazzy 7th and 9th chords on a worn Rhodes, a soft bass, vinyl and tape colour, and a quiet, warm mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -58,7 +58,7 @@ Perc   . . . . . . . . . . . . . . x .     shaker, tambourine or a vinyl click, 
 - **Snare:** a dusty snare or a rim layered with a soft clap; muted, with a short room.
 - **Hats:** dull and low in the mix; vary velocities so they never sound programmed.
 - **Fills:** few; a dropped kick or a single open hat at the end of 4 or 8 bars.
-- In Nota, use **Nota Rhythm** or a **Nota Drum Rack** with the *Cellar* (dusty vinyl break)
+- In XONE Studio, use **Rhythm** or a **Drum Rack** with the *Cellar* (dusty vinyl break)
   or *Crate* (90s boom bap) kit; *Velvet* (jazz brushes) suits jazzier tracks. Set Swing to
   58–64 % and Humanize medium. Put `nota-velocity` in front of a Drum Rack to compress the
   dynamics (`nota-velocity.mode` compand, `nota-velocity.drive` 0.7) and `nota-random` for
@@ -84,13 +84,13 @@ Perc   . . . . . . . . . . . . . . x .     shaker, tambourine or a vinyl click, 
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Rhythm or Nota Drum Rack, kit *Cellar*, *Crate* or *Velvet* | Swing 58–64 %, Humanize medium |
+| Drums | Rhythm or Drum Rack, kit *Cellar*, *Crate* or *Velvet* | Swing 58–64 %, Humanize medium |
 | Rhodes chords | `nota-keys` | `nota-keys.model` Tine or Suitcase, `nota-keys.hardnessPercent` 25–35, `nota-keys.agePercent` 50–70, `nota-keys.brightPercent` 30–40, `nota-keys.tremolo` off or slow |
 | Chord voicings | `nota-chord` | `nota-chord.shifts` for 7th and 9th shapes, `nota-chord.strumMs` 15–30 |
 | Worn tape and vinyl | `nota-vintage` on the chords and on the bus | `nota-vintage.Wow` and `nota-vintage.Flutter` low to medium, `nota-vintage.Crackle` and `nota-vintage.Noise` low, `nota-vintage.Tone` darker |
 | Lo-fi grit | `nota-crush` on drums or chords, blended | `nota-crush.Bits` 10–12, `nota-crush.Rate` reduced slightly, `nota-crush.Dry/Wet` 20–40 % |
 | Muffled highs | `nota-auto-filter` or `nota-eq-8` | low-pass around 6–9 kHz (`nota-auto-filter.Freq`, or a low-pass on `nota-eq-8.band[8].type`) |
-| Bass | `nota-sampler` with a bass one-shot, or Nota Volt with a soft sine/triangle | `nota-sampler.releaseMs` short, `nota-sampler.filter` LP with `nota-sampler.cutoffHz` 800–1500 |
+| Bass | `nota-sampler` with a bass one-shot, or Volt with a soft sine/triangle | `nota-sampler.releaseMs` short, `nota-sampler.filter` LP with `nota-sampler.cutoffHz` 800–1500 |
 | Melody | `nota-sampler` (a chopped phrase) or `nota-keys` | `nota-sampler.detectRoot` or `nota-sampler.root` to tune the sample |
 | Ambience | `nota-reverb` on a return | `nota-reverb.Wet Only` on, a room or plate, `nota-reverb.Decay` short to medium, `nota-reverb.High Cut` low |
 | Wobble | `nota-chorus` on the Rhodes | `nota-chorus.warmthPercent` 40–60, `nota-chorus.mixPercent` 20–30 |
@@ -102,7 +102,7 @@ sound quantised.
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the whole palette. If a hosted plug-in is installed and has a skill in
+XONE Studio's built-ins cover the whole palette. If a hosted plug-in is installed and has a skill in
 this registry, it can replace a part: a tape or vinyl emulation on the bus, or a sampled piano
 or Rhodes. No plug-in skill is required by this genre skill.
 

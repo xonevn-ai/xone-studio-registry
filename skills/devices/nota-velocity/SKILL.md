@@ -1,6 +1,6 @@
 ---
 name: nota-velocity
-description: How to shape MIDI dynamics with Nota Velocity — curves, compand, fixed values, output range and random variation.
+description: How to shape MIDI dynamics with Velocity — curves, compand, fixed values, output range and random variation.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: midi, kind: 4, version: 1 }
 ---
 
-# Nota Velocity
+# Velocity
 
 ## What it is for
 

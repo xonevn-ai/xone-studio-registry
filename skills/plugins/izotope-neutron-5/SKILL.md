@@ -1,6 +1,6 @@
 ---
 name: izotope-neutron-5
-description: How to use iZotope Neutron 5 in Nota - the Mix Assistant as a starting point and its modules, with recipes for vocals, drums, bass and unmasking.
+description: How to use iZotope Neutron 5 in XONE Studio - the Mix Assistant as a starting point and its modules, with recipes for vocals, drums, bass and unmasking.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,9 +19,9 @@ clipper, density and phase modules in one window, and a Mix Assistant that liste
 and proposes a chain for a target tone.
 
 Choose it for a quick starting chain or for multiband transient shaping. For separate,
-predictable steps use Nota's devices one by one; an agent can read and set those by name.
+predictable steps use XONE Studio's devices one by one; an agent can read and set those by name.
 
-**Install:** commercial, from iZotope (izotope.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from iZotope (izotope.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ output. The Assistant fills the modules and shows a few summary controls.
 
 ## Parameters that matter
 
-iZotope Neutron 5 has no adapter profile in Nota yet. Find each control below by name in the
+iZotope Neutron 5 has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

@@ -1,6 +1,6 @@
 ---
 name: kickstart-2
-description: How to use Nicky Romero Kickstart 2 in Nota - one-knob ducking with curves, band split and audio trigger, with recipes for bass, pads, reverb returns and trap.
+description: How to use Nicky Romero Kickstart 2 in XONE Studio - one-knob ducking with curves, band split and audio trigger, with recipes for bass, pads, reverb returns and trap.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -20,7 +20,7 @@ plays, so the kick is heard. A band split can duck only the lows.
 Choose it for a quick setup on many tracks. `nota-shutter` in pattern mode or with an external
 key, or `nota-compressor` keyed from the kick, needs no plug-in.
 
-**Install:** commercial, from Cableguys (kickstart-plugin.com) only. It is not in Nota's
+**Install:** commercial, from Cableguys (kickstart-plugin.com) only. It is not in XONE Studio's
 plug-in store.
 
 ## Signal flow
@@ -30,7 +30,7 @@ band only → mix → output.
 
 ## Parameters that matter
 
-Nicky Romero Kickstart 2 has no adapter profile in Nota yet. Find each control below by name in
+Nicky Romero Kickstart 2 has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

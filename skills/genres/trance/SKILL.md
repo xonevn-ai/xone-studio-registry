@@ -1,6 +1,6 @@
 ---
 name: trance
-description: How to write trance in Nota with built-in devices - 132-140 BPM, rolling off-beat bass, supersaw chords and leads, gated pads, long breakdowns and euphoric builds.
+description: How to write trance in XONE Studio with built-in devices - 132-140 BPM, rolling off-beat bass, supersaw chords and leads, gated pads, long breakdowns and euphoric builds.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -47,7 +47,7 @@ Ride   x . x . x . x . x . x . x . x .     climax
 - **Kick:** punchy, short tail, tuned to the key.
 - **Build-ups:** a snare roll accelerating 1/4 → 1/8 → 1/16 → 1/32 over 8–16 bars, with
   pitch rising, a noise riser and a reverse crash into the climax.
-- In Nota, use **Nota Rhythm** with *Volta* or *Kompakt*; layer a crash on the climax.
+- In XONE Studio, use **Rhythm** with *Volta* or *Kompakt*; layer a crash on the climax.
 
 ## Bass and harmony
 
@@ -66,11 +66,11 @@ Ride   x . x . x . x . x . x . x . x .     climax
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Rhythm, kit *Volta* or *Kompakt* | straight |
-| Supersaw lead and chords | Nota Volt (7-voice unison) or Nota Aurora | wide stereo spread, low-pass open, fast attack |
+| Drums | Rhythm, kit *Volta* or *Kompakt* | straight |
+| Supersaw lead and chords | Volt (7-voice unison) or Aurora | wide stereo spread, low-pass open, fast attack |
 | Trance gate | `nota-shutter` on a pad | `nota-shutter.Pattern Target` Volume, `nota-shutter.Pattern Sync` on, `nota-shutter.Pattern Steps` 16 |
 | Arps | `nota-arp` in front of a pluck | `nota-arp.rate` 1/16, `nota-arp.order` up-down, `nota-arp.octaves` 2 |
-| Rolling bass | Nota Volt | Mono, short decay, the 1/16 off-beat pattern |
+| Rolling bass | Volt | Mono, short decay, the 1/16 off-beat pattern |
 | Breakdown piano | `nota-mosaic` with a piano program | `nota-mosaic.releaseMs` long, pedal |
 | Width | `nota-chorus` on chords | `nota-chorus.mode` Ensemble, `nota-chorus.mixPercent` 25 |
 | Space | `nota-reverb` on a return | large hall, `nota-reverb.Decay` long, `nota-reverb.Low Cut` 300 Hz |
@@ -80,7 +80,7 @@ Ride   x . x . x . x . x . x . x . x .     climax
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the whole palette. A dedicated supersaw or wavetable synth plug-in is
+XONE Studio's built-ins cover the whole palette. A dedicated supersaw or wavetable synth plug-in is
 popular for leads. No plug-in skill is required.
 
 ## Arrangement

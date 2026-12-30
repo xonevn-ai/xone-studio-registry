@@ -1,6 +1,6 @@
 ---
 name: nota-keys
-description: How to voice Nota Keys — tine, suitcase, reed and clav electric pianos — with hardness, pickup, bark, tremolo, phaser and cabinet.
+description: How to voice Keys — tine, suitcase, reed and clav electric pianos — with hardness, pickup, bark, tremolo, phaser and cabinet.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: instrument, kind: 16, version: 1 }
 ---
 
-# Nota Keys
+# Keys
 
 ## What it is for
 

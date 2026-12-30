@@ -1,6 +1,6 @@
 ---
 name: ambient
-description: How to write ambient music in Nota with built-in devices - free or slow tempo, evolving pads and drones, long reverbs and delays, generative patterns, slow harmonic change and a quiet, dynamic mix.
+description: How to write ambient music with XONE Studio's built-ins - free or slow tempo, evolving pads and drones, long reverbs and delays, generative patterns, slow harmonic change and a quiet, dynamic mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -47,7 +47,7 @@ Tick   . . x . . . . . . . x . . . . .     a quiet click, shaker or granular tex
 ```
 
 - Keep percussion soft, filtered and reverberant; it marks time without driving it.
-- In Nota, the *Aether* (ambient) kit on **Nota Rhythm** or **Nota Drum Rack** suits subtle
+- In XONE Studio, the *Aether* (ambient) kit on **Rhythm** or **Drum Rack** suits subtle
   pulses; `nota-physical` gives mallet and resonant metal tones.
 
 ## Bass and harmony
@@ -64,7 +64,7 @@ Tick   . . x . . . . . . . x . . . . .     a quiet click, shaker or granular tex
 
 | Role | Device | Settings |
 |---|---|---|
-| Pads and drones | Nota Aurora (wavetable) or Nota Grain | slow attack (1–4 s), long release, slow wavetable or grain position movement |
+| Pads and drones | Aurora (wavetable) or Grain | slow attack (1–4 s), long release, slow wavetable or grain position movement |
 | Generative melody | `nota-pendulum` | `nota-pendulum.balls` 3–6, `nota-pendulum.motion` Ease, slow `nota-pendulum.ratePercent`, `nota-pendulum.scale` "C major penta", `nota-pendulum.wave` Glass or Bell |
 | Variation | `nota-random` on a melody track | `nota-random.chancePercent` 30, `nota-random.skipPercent` 40, `nota-random.stayInScale` on |
 | Keys in scale | `nota-scale` | `nota-scale.scale` lydian or major pentatonic |
@@ -77,7 +77,7 @@ Tick   . . x . . . . . . . x . . . . .     a quiet click, shaker or granular tex
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. Granular and convolution plug-ins are common additions.
+XONE Studio's built-ins cover the palette. Granular and convolution plug-ins are common additions.
 No plug-in skill is required.
 
 ## Arrangement

@@ -1,6 +1,6 @@
 ---
 name: tdr-nova
-description: How to use the free TDR Nova in Nota - four dynamic EQ bands with side-chain, with recipes for de-essing, boom control, vocal polish and bus compression.
+description: How to use the free TDR Nova in XONE Studio - four dynamic EQ bands with side-chain, with recipes for de-essing, boom control, vocal polish and bus compression.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,10 +19,10 @@ band can also compress its range. It works as an EQ, dynamic EQ, multiband or wi
 compressor. The free edition is complete; a paid one adds bands and automation helpers.
 
 Choose it to keep a mix portable across hosts. `nota-dynamic-eq` has eight dynamic bands with
-named values and is the first choice inside Nota.
+named values and is the first choice inside XONE Studio.
 
 **Install:** free of charge, but only from Tokyo Dawn Labs (tokyodawn.net); its licence does
-not allow redistribution, so it is not in Nota's plug-in store.
+not allow redistribution, so it is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -32,7 +32,7 @@ side-chain.
 
 ## Parameters that matter
 
-TDR Nova has no adapter profile in Nota yet. Find each control below by name in the list
+TDR Nova has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

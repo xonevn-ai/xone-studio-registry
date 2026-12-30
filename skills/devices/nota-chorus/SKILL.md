@@ -1,6 +1,6 @@
 ---
 name: nota-chorus
-description: How to widen and thicken with Nota Chorus — Classic, Ensemble and Vibrato modes, warmth and width — and keep the low end mono.
+description: How to widen and thicken with Chorus — Classic, Ensemble and Vibrato modes, warmth and width — and keep the low end mono.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: audio, kind: 25, version: 1 }
 ---
 
-# Nota Chorus
+# Chorus
 
 ## What it is for
 

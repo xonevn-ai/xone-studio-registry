@@ -1,6 +1,6 @@
 ---
 name: city-pop
-description: How to write city pop in Nota with built-in devices - 100-125 BPM 1980s Japanese urban pop, funky slap bass, Rhodes and DX-style electric piano, jazzy major 7th chords, brass and a glossy mix.
+description: How to write city pop in XONE Studio with built-in devices - 100-125 BPM 1980s Japanese urban pop, funky slap bass, Rhodes and DX-style electric piano, jazzy major 7th chords, brass and a glossy mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -41,7 +41,7 @@ Snare  . . . . x . . . . . . . x . . .
 Hat    x x x x x x x x x x x x x x x x     tight 1/16, accented
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Linnwood* or *Atelier* kit; tight, gated snare.
+- In XONE Studio, use **Drum Rack** with the *Linnwood* or *Atelier* kit; tight, gated snare.
 
 ## Bass and harmony
 
@@ -55,18 +55,18 @@ Hat    x x x x x x x x x x x x x x x x     tight 1/16, accented
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Linnwood* or *Atelier* | |
-| DX-style electric piano | Nota Operator (FM) | |
+| Drums | Drum Rack, kit *Linnwood* or *Atelier* | |
+| DX-style electric piano | Operator (FM) | |
 | Rhodes | `nota-keys` | `nota-keys.model` Tine, `nota-chorus` |
 | Funk guitar | recorded through `nota-valve` and `nota-chorus` | `nota-valve.Model` Clean (0) |
 | Slap bass | recorded or `nota-mosaic` | |
 | Brass and sax | `nota-mosaic` | |
-| Synth pads | Nota Pentad | |
+| Synth pads | Pentad | |
 | Space | `nota-reverb` | plate, gated snare reverb |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

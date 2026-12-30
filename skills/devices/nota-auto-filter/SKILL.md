@@ -1,6 +1,6 @@
 ---
 name: nota-auto-filter
-description: How to make sweeps, wah, envelope filters and rhythmic LFO filtering with Nota Auto Filter.
+description: How to make sweeps, wah, envelope filters and rhythmic LFO filtering with Auto Filter.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: audio, kind: 7, version: 1 }
 ---
 
-# Nota Auto Filter
+# Auto Filter
 
 ## What it is for
 

@@ -1,6 +1,6 @@
 ---
 name: indie-rock
-description: How to write indie rock in Nota with built-in devices - 110-160 BPM driving drums, interlocking clean and crunchy guitars, melodic bass, raw vocals and a dry, room-like band sound.
+description: How to write indie rock in XONE Studio with built-in devices - 110-160 BPM driving drums, interlocking clean and crunchy guitars, melodic bass, raw vocals and a dry, room-like band sound.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -45,7 +45,7 @@ Hat    . . x . . . x . . . x . . . x .     open hat on the off-beat (disco-like)
 Hat    x x x x x x x x x x x x x x x x     or driving 1/16 hats
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Atelier* or *Brass Room* kit, humanised.
+- In XONE Studio, use **Drum Rack** with the *Atelier* or *Brass Room* kit, humanised.
 
 ## Bass and harmony
 
@@ -59,18 +59,18 @@ Hat    x x x x x x x x x x x x x x x x     or driving 1/16 hats
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Atelier* or *Brass Room* | humanised |
+| Drums | Drum Rack, kit *Atelier* or *Brass Room* | humanised |
 | Clean guitar | recorded guitar through `nota-valve` | `nota-valve.Model` Clean (0), `nota-valve.Bright` on, `nota-valve.Treble` 6–7 |
 | Crunch guitar | recorded guitar through `nota-valve` | `nota-valve.Model` Blues (2), `nota-valve.Gain` 5 |
 | Guitar colour | `nota-chorus`, `nota-phaser`, `nota-delay` | light chorus on clean, slapback on crunch |
 | Bass | recorded bass or `nota-sampler` | `nota-valve.Model` Bass for grit |
-| Synth (optional) | Nota Volt or Nota Pentad | a simple lead or pad |
+| Synth (optional) | Volt or Pentad | a simple lead or pad |
 | Vocal | `nota-compressor`, `nota-forge` for grit | `nota-forge.stage[1].type` Tape |
 | Space | `nota-reverb` | small room, dry overall |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover amp and effects. No plug-in skill is required.
+XONE Studio's built-ins cover amp and effects. No plug-in skill is required.
 
 ## Arrangement
 

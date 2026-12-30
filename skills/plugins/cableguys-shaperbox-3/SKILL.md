@@ -1,6 +1,6 @@
 ---
 name: cableguys-shaperbox-3
-description: How to use Cableguys ShaperBox 3 in Nota - drawn, tempo-synced effects per band, with recipes for ducking, gates, filter rhythm, stutters and moving pads.
+description: How to use Cableguys ShaperBox 3 in XONE Studio - drawn, tempo-synced effects per band, with recipes for ducking, gates, filter rhythm, stutters and moving pads.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ three bands and triggers from tempo, MIDI or audio.
 Choose it for several synced effects drawn in one place. `nota-shutter` patterns do volume,
 `nota-auto-filter` and `nota-orbit` move filter and pan, and `nota-beat-repeat` does stutters.
 
-**Install:** commercial, from Cableguys (cableguys.com) only. It is not in Nota's plug-in
+**Install:** commercial, from Cableguys (cableguys.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -31,7 +31,7 @@ mix → output.
 
 ## Parameters that matter
 
-Cableguys ShaperBox 3 has no adapter profile in Nota yet. Find each control below by name in
+Cableguys ShaperBox 3 has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

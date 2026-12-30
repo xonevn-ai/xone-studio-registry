@@ -1,6 +1,6 @@
 ---
 name: valhalla-vintageverb
-description: How to use Valhalla VintageVerb in Nota - many algorithms and three colour eras, with recipes for vocals, 80s snare, synth pads, dark halls and tidy sends.
+description: How to use Valhalla VintageVerb in XONE Studio - many algorithms and three colour eras, with recipes for vocals, 80s snare, synth pads, dark halls and tidy sends.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ bandwidth and modulation of each period.
 Choose it for lush, modulated tails. `nota-reverb` has hall, room, plate and chamber with a
 vintage switch, and `nota-chamber` does convolution and shimmer.
 
-**Install:** commercial, from Valhalla DSP (valhalladsp.com) only. It is not in Nota's plug-in
+**Install:** commercial, from Valhalla DSP (valhalladsp.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -31,7 +31,7 @@ Input → pre-delay → early diffusion and algorithm of the mode, modulated →
 
 ## Parameters that matter
 
-Valhalla VintageVerb has no adapter profile in Nota yet. Find each control below by name in the
+Valhalla VintageVerb has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

@@ -1,6 +1,6 @@
 ---
 name: nota-orbit
-description: How to make tremolo, auto-pan and offset-pan movement with Nota Orbit, free or synced to the song.
+description: How to make tremolo, auto-pan and offset-pan movement with Orbit, free or synced to the song.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: audio, kind: 9, version: 1 }
 ---
 
-# Nota Orbit
+# Orbit
 
 ## What it is for
 

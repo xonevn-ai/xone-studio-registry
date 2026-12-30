@@ -1,6 +1,6 @@
 ---
 name: ssl-native-channel-strip-2
-description: How to use SSL Native Channel Strip 2 in Nota - console EQ, compressor and gate in one, with recipes for drums, vocals, guitars and consistent mixes.
+description: How to use SSL Native Channel Strip 2 in XONE Studio - console EQ, compressor and gate in one, with recipes for drums, vocals, guitars and consistent mixes.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -18,10 +18,10 @@ Solid State Logic's own digital console strip: filters, a four-band EQ that swit
 and G series curves, a compressor and a gate or expander. It is cleaner than circuit-modelled
 strips and gives a fast, consistent way to mix every channel.
 
-Choose it to mix by habit with one layout. The same chain in Nota is `nota-shutter`,
+Choose it to mix by habit with one layout. The same chain in XONE Studio is `nota-shutter`,
 `nota-eq-8` and `nota-compressor`, with named values.
 
-**Install:** commercial, from Solid State Logic (solidstatelogic.com) only. It is not in Nota's
+**Install:** commercial, from Solid State Logic (solidstatelogic.com) only. It is not in XONE Studio's
 plug-in store.
 
 ## Signal flow
@@ -31,7 +31,7 @@ output trim. Filters or EQ can be put in the compressor's side-chain.
 
 ## Parameters that matter
 
-SSL Native Channel Strip 2 has no adapter profile in Nota yet. Find each control below by name
+SSL Native Channel Strip 2 has no adapter profile in XONE Studio yet. Find each control below by name
 in the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

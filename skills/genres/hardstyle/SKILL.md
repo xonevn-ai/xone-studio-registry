@@ -1,6 +1,6 @@
 ---
 name: hardstyle
-description: How to write hardstyle in Nota with built-in devices - 150-160 BPM distorted, pitched kicks that carry the melody, reverse bass, euphoric supersaw leads, long breaks and a climax with a heavy drop.
+description: How to write hardstyle with XONE Studio's built-ins - 150-160 BPM distorted, pitched kicks that carry the melody, reverse bass, euphoric supersaw leads, long breaks and a climax with a heavy drop.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -49,7 +49,7 @@ Rev    . . x . . . x . . . x . . . x .     reverse bass on the off-beats (older 
   (synth or sampled kick through hard distortion) and an EQ shaping it.
 - **Kick melody:** in the drop, the kick's pitch may follow the bassline; tune each kick to
   the chord root.
-- In Nota, use **Nota Drum Rack** with the *Hyper*, *Titan* or *Foundry* kit as a starting
+- In XONE Studio, use **Drum Rack** with the *Hyper*, *Titan* or *Foundry* kit as a starting
   point and build the kick with distortion and pitch (see Palette).
 
 ## Bass and harmony
@@ -64,20 +64,20 @@ Rev    . . x . . . x . . . x . . . x .     reverse bass on the off-beats (older 
 
 | Role | Device | Settings |
 |---|---|---|
-| Kick body | Nota Volt (sine with a fast pitch envelope) or a kick in `nota-sampler` | `nota-sampler.transposeSt` to tune the tail |
+| Kick body | Volt (sine with a fast pitch envelope) or a kick in `nota-sampler` | `nota-sampler.transposeSt` to tune the tail |
 | Kick distortion | `nota-forge` on the kick | `nota-forge.routing` Serial, `nota-forge.stage[1].type` Fuzz, `nota-forge.stage[2].type` Tube, `nota-forge.amountDb` 25–30 |
 | Kick shaping | `nota-eq-8` after distortion | cut 200–400 Hz mud, boost the "punch" around 1–2 kHz |
-| Supersaw lead | Nota Volt (7-voice unison) or Nota Aurora | wide, bright, fast attack |
-| Screeches (rawstyle) | Nota Operator (FM) with `nota-forge` | pitch bends, high modulation |
+| Supersaw lead | Volt (7-voice unison) or Aurora | wide, bright, fast attack |
+| Screeches (rawstyle) | Operator (FM) with `nota-forge` | pitch bends, high modulation |
 | Piano in the break | `nota-mosaic` with a piano program | `nota-mosaic.releaseMs` long |
-| Pads | Nota Aurora or Nota Pentad | slow attack |
+| Pads | Aurora or Pentad | slow attack |
 | Space | `nota-reverb` on a return | large hall on leads, `nota-reverb.Low Cut` 400 Hz |
 | Echoes | `nota-delay` on a return | 1/8 dotted, `nota-delay.Ping-Pong` on |
 | Lead ducking | `nota-compressor` keyed from the kick | on leads and pads, fast, release 80–120 ms |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. Kick-design plug-ins and supersaw synths are common in
+XONE Studio's built-ins cover the palette. Kick-design plug-ins and supersaw synths are common in
 the genre. No plug-in skill is required.
 
 ## Arrangement

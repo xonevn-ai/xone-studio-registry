@@ -1,6 +1,6 @@
 ---
 name: nota-reverb
-description: How to place sounds in a space with Nota Reverb — size, decay, pre-delay, damping and a send setup that keeps the mix clear.
+description: How to place sounds in a space with Reverb — size, decay, pre-delay, damping and a send setup that keeps the mix clear.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: audio, kind: 2, version: 1 }
 ---
 
-# Nota Reverb
+# Reverb
 
 ## What it is for
 

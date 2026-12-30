@@ -1,6 +1,6 @@
 ---
 name: nota-sampler
-description: How to play one sample across the keyboard with Nota Sampler — window, loop, root, envelope, filter and glide.
+description: How to play one sample across the keyboard with Sampler — window, loop, root, envelope, filter and glide.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: instrument, kind: 1, version: 1 }
 ---
 
-# Nota Sampler
+# Sampler
 
 ## What it is for
 

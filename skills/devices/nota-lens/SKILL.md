@@ -1,6 +1,6 @@
 ---
 name: nota-lens
-description: How to read a track with Nota Lens — spectrum, third-octave bands, oscilloscope, peaks and cursors — to make mix decisions with numbers.
+description: How to read a track with Lens — spectrum, third-octave bands, oscilloscope, peaks and cursors — to make mix decisions with numbers.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: audio, kind: 22, version: 1 }
 ---
 
-# Nota Lens
+# Lens
 
 ## What it is for
 

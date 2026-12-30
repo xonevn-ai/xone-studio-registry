@@ -1,6 +1,6 @@
 ---
 name: synth-pop
-description: How to write synth-pop in Nota with built-in devices - 100-130 BPM drum-machine beats, analog and digital poly synths, sequenced basses, catchy synth riffs and cool, emotive vocals.
+description: How to write synth-pop in XONE Studio with built-in devices - 100-130 BPM drum-machine beats, analog and digital poly synths, sequenced basses, catchy synth riffs and cool, emotive vocals.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -44,7 +44,7 @@ Snare  . . . . x . . . . . . . x . . .     big snare or clap with gated reverb
 Hat    x . x . x . x . x . x . x . x .
 ```
 
-- In Nota, use **Nota Rhythm** or **Nota Drum Rack** with the *Linnwood* (80s PCM machine) or
+- In XONE Studio, use **Rhythm** or **Drum Rack** with the *Linnwood* (80s PCM machine) or
   *Micron* kit.
 
 ## Bass and harmony
@@ -59,11 +59,11 @@ Hat    x . x . x . x . x . x . x . x .
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Rhythm or Nota Drum Rack, kit *Linnwood* or *Micron* | straight |
-| Sequenced bass | `nota-arp` in front of Nota Volt | `nota-arp.rate` 1/8 or 1/16, `nota-arp.order` as-played |
-| Poly pads | Nota Pentad or Nota Volt | saw or pulse, slow attack |
-| Digital bells | Nota Operator (FM) | bright electric-piano and bell tones |
-| Riff lead | Nota Volt (square or pulse) | short glide |
+| Drums | Rhythm or Drum Rack, kit *Linnwood* or *Micron* | straight |
+| Sequenced bass | `nota-arp` in front of Volt | `nota-arp.rate` 1/8 or 1/16, `nota-arp.order` as-played |
+| Poly pads | Pentad or Volt | saw or pulse, slow attack |
+| Digital bells | Operator (FM) | bright electric-piano and bell tones |
+| Riff lead | Volt (square or pulse) | short glide |
 | Width | `nota-chorus` | `nota-chorus.mode` Classic |
 | Gated snare | `nota-reverb` then `nota-shutter` | as in the `synthwave` skill |
 | Echoes | `nota-delay` | 1/8 dotted |
@@ -71,7 +71,7 @@ Hat    x . x . x . x . x . x . x . x .
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

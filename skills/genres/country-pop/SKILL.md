@@ -1,6 +1,6 @@
 ---
 name: country-pop
-description: How to write country pop in Nota with built-in devices - 90-130 BPM pop-structured songs with acoustic guitar, banjo and steel touches, pop drums and big singalong choruses.
+description: How to write country pop in XONE Studio with built-in devices - 90-130 BPM pop-structured songs with acoustic guitar, banjo and steel touches, pop drums and big singalong choruses.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -43,7 +43,7 @@ Hat    x . x . x . x . x . x . x . x .
 ```
 
 - Pop-tight drums, sometimes with trap-style hats in modern songs.
-- In Nota, use **Nota Drum Rack** with the *Atelier* or *Neon* kit.
+- In XONE Studio, use **Drum Rack** with the *Atelier* or *Neon* kit.
 
 ## Bass and harmony
 
@@ -56,18 +56,18 @@ Hat    x . x . x . x . x . x . x . x .
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Atelier* or *Neon* | |
+| Drums | Drum Rack, kit *Atelier* or *Neon* | |
 | Acoustic guitar | recorded or `nota-mosaic` | |
 | Banjo and steel | `nota-mosaic` | |
 | Electric guitar | recorded through `nota-valve` | `nota-valve.Model` Clean (0) or Rock (3) |
-| Synth pads | Nota Aurora | soft |
+| Synth pads | Aurora | soft |
 | Bass | `nota-sampler` | |
 | Vocal | `nota-auto-shift`, `nota-compressor`, `nota-dynamic-eq` | |
 | Space | `nota-reverb` | plate |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

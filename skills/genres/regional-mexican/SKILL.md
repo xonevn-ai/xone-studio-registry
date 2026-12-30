@@ -1,6 +1,6 @@
 ---
 name: regional-mexican
-description: How to write regional Mexican music in Nota with built-in devices - corridos tumbados, norteño, banda and mariachi grooves, requinto and bajo sexto guitars, tuba basslines, accordion and brass.
+description: How to write regional Mexican music in XONE Studio with built-in devices - corridos tumbados, norteño, banda and mariachi grooves, requinto and bajo sexto guitars, tuba basslines, accordion and brass.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -46,7 +46,7 @@ Snare  . . x . . . x .     banda: snare and cymbal on the off-beats
 ```
 
 - Corridos tumbados often use no drums, or soft trap hats.
-- In Nota, use **Nota Drum Rack** with the *Atelier* or *Terra* kit.
+- In XONE Studio, use **Drum Rack** with the *Atelier* or *Terra* kit.
 
 ## Bass and harmony
 
@@ -60,16 +60,16 @@ Snare  . . x . . . x .     banda: snare and cymbal on the off-beats
 | Role | Device | Settings |
 |---|---|---|
 | Guitars (requinto, bajo sexto) | recorded, or `nota-mosaic` with multisamples | |
-| Accordion | `nota-mosaic` with a multisample, or Nota Volt reed-like | `nota-orbit` light tremolo |
+| Accordion | `nota-mosaic` with a multisample, or Volt reed-like | `nota-orbit` light tremolo |
 | Tuba | `nota-mosaic` or `nota-sampler` with a tuba | |
 | Brass and violins | `nota-mosaic` with multisamples | |
-| Percussion | Nota Drum Rack, kit *Atelier* or *Terra* | |
+| Percussion | Drum Rack, kit *Atelier* or *Terra* | |
 | Vocal | `nota-compressor`, `nota-reverb` | |
 | Space | `nota-reverb` | |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects; the acoustic instruments are recorded or sampled. No
+XONE Studio's built-ins cover the effects; the acoustic instruments are recorded or sampled. No
 plug-in skill is required.
 
 ## Arrangement

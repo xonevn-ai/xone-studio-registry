@@ -1,6 +1,6 @@
 ---
 name: ample-guitar-m-lite
-description: How to use the free Ample Guitar M Lite in Nota - articulation key switches and the strummer, with recipes for folk strums, fingerpicking, pop layers and slides.
+description: How to use the free Ample Guitar M Lite in XONE Studio - articulation key switches and the strummer, with recipes for folk strums, fingerpicking, pop layers and slides.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -18,10 +18,10 @@ A free, reduced version of Ample Sound's sampled Martin-style steel-string acous
 has real articulations, a chord strummer and a tab player, and it sounds convincing in a pop,
 folk or indie arrangement.
 
-Choose it when an acoustic guitar part is needed and nobody can record one. Nota has no
+Choose it when an acoustic guitar part is needed and nobody can record one. XONE Studio has no
 built-in acoustic guitar; a multisample in `nota-mosaic` works without strumming.
 
-**Install:** free, from Ample Sound (amplesound.net) with registration. It is not in Nota's
+**Install:** free, from Ample Sound (amplesound.net) with registration. It is not in XONE Studio's
 plug-in store.
 
 ## Signal flow
@@ -32,7 +32,7 @@ notes into strokes.
 
 ## Parameters that matter
 
-Ample Guitar M Lite has no adapter profile in Nota yet. Find each control below by name in the
+Ample Guitar M Lite has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

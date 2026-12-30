@@ -1,6 +1,6 @@
 ---
 name: fabfilter-pro-mb
-description: How to use FabFilter Pro-MB in Nota - free-floating bands that compress or expand, with recipes for low-end control, de-essing, transient life and mastering.
+description: How to use FabFilter Pro-MB in XONE Studio - free-floating bands that compress or expand, with recipes for low-end control, de-essing, transient life and mastering.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,9 +19,9 @@ the spectrum passes untouched. Its dynamic phase mode avoids both crossover phas
 rest and heavy latency.
 
 Choose it for wide dynamic ranges, such as controlling all lows below 120 Hz. For narrow areas
-`nota-dynamic-eq` is better, and Nota Prism does three-band upward and downward compression.
+`nota-dynamic-eq` is better, and Prism does three-band upward and downward compression.
 
-**Install:** commercial, from FabFilter (fabfilter.com) only. It is not in Nota's plug-in
+**Install:** commercial, from FabFilter (fabfilter.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -31,7 +31,7 @@ side-chain) → compression or expansion within the range → band output → su
 
 ## Parameters that matter
 
-FabFilter Pro-MB has no adapter profile in Nota yet. Find each control below by name in the
+FabFilter Pro-MB has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

@@ -1,6 +1,6 @@
 ---
 name: nota-dynamic-eq
-description: How to use Nota Dynamic EQ-8 to tame harshness, de-ess, control boom and duck frequencies from a key track.
+description: How to use Dynamic EQ-8 to tame harshness, de-ess, control boom and duck frequencies from a key track.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: audio, kind: 13, version: 1 }
 ---
 
-# Nota Dynamic EQ-8
+# Dynamic EQ-8
 
 ## What it is for
 

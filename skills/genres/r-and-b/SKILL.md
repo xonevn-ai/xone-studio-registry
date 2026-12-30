@@ -1,6 +1,6 @@
 ---
 name: r-and-b
-description: How to write contemporary R&B in Nota with built-in devices - 60-100 BPM laid-back grooves, lush 7th and 9th chords, deep sub basses, layered vocal harmonies and runs, and a smooth, intimate mix.
+description: How to write contemporary R&B with XONE Studio's built-ins - 60-100 BPM laid-back grooves, lush 7th and 9th chords, deep sub basses, layered vocal harmonies and runs, and a smooth, intimate mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -47,7 +47,7 @@ Perc   . . . . . . . . . . . . . . x .     finger snaps, shakers
 ```
 
 - Soft, round kicks; finger snaps or rims rather than hard snares.
-- In Nota, use **Nota Drum Rack** or **Nota Rhythm** with the *Neon* or *Velvet* kit, Swing 58 %.
+- In XONE Studio, use **Drum Rack** or **Rhythm** with the *Neon* or *Velvet* kit, Swing 58 %.
 
 ## Bass and harmony
 
@@ -62,11 +62,11 @@ Perc   . . . . . . . . . . . . . . x .     finger snaps, shakers
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack or Nota Rhythm, kit *Neon* or *Velvet* | Swing 58 % |
+| Drums | Drum Rack or Rhythm, kit *Neon* or *Velvet* | Swing 58 % |
 | Rhodes | `nota-keys` | `nota-keys.model` Tine, `nota-keys.tremolo` slow, `nota-keys.hardnessPercent` 30 |
 | Chord voicings | `nota-chord` | `nota-chord.type` maj7 or min7; `nota-chord.shifts` for 9ths and 11ths |
-| Pads | Nota Aurora or Nota Pentad | warm, slow attack |
-| Bass | Nota Volt (sine) or `nota-sampler` with an 808 | glide 40–80 ms |
+| Pads | Aurora or Pentad | warm, slow attack |
+| Bass | Volt (sine) or `nota-sampler` with an 808 | glide 40–80 ms |
 | Vocal tuning | `nota-auto-shift` | natural, `nota-auto-shift.Speed` 30–60 ms |
 | Vocal chain | `nota-compressor`, `nota-dynamic-eq` | smooth, de-essed |
 | Width | `nota-chorus` on keys and backing vocals | `nota-chorus.mode` Ensemble, low mix |
@@ -74,7 +74,7 @@ Perc   . . . . . . . . . . . . . . x .     finger snaps, shakers
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

@@ -1,6 +1,6 @@
 ---
 name: spitfire-labs
-description: How to use Spitfire Audio LABS (discontinued, now in Splice INSTRUMENT) in Nota - expression and dynamics, with recipes for soft pianos, strings, textures and lo-fi keys.
+description: How to use Spitfire Audio LABS (discontinued, now in Splice INSTRUMENT) in XONE Studio - expression and dynamics, with recipes for soft pianos, strings, textures and lo-fi keys.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -23,7 +23,7 @@ Choose it to keep working on a project that already uses it. For a multisample y
 
 **Install:** the LABS plug-in was discontinued on 31 October 2026 and its sounds moved to
 Splice INSTRUMENT (splice.com), free with a Splice account. Existing installations and projects
-keep working. For a new project, install INSTRUMENT or use a sample pack. Neither is in Nota's
+keep working. For a new project, install INSTRUMENT or use a sample pack. Neither is in XONE Studio's
 plug-in store.
 
 ## Signal flow
@@ -33,7 +33,7 @@ on struck ones) → expression as volume → one large knob, usually reverb → 
 
 ## Parameters that matter
 
-Spitfire Audio LABS has no adapter profile in Nota yet. Find each control below by name in the
+Spitfire Audio LABS has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

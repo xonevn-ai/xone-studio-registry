@@ -1,6 +1,6 @@
 ---
 name: limiter-no6
-description: How to use the free Limiter No6 in Nota - five small stages from RMS compressor to true peak, with recipes for masters, drum buses and loud mixes and gain staging.
+description: How to use the free Limiter No6 in XONE Studio - five small stages from RMS compressor to true peak, with recipes for masters, drum buses and loud mixes and gain staging.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -18,12 +18,12 @@ A free mastering chain by Vladislav Goncharov: RMS compressor, peak limiter, hig
 limiter, clipper and true-peak limiter. Its idea is to share gain reduction among several
 stages so that none works hard.
 
-Choose it to keep an old project working or to learn staged limiting. In Nota,
+Choose it to keep an old project working or to learn staged limiting. In XONE Studio,
 `nota-compressor`, `nota-forge` and `nota-ceiling` in a row do the same in current software.
 
 **Install:** free, now a legacy download from Tokyo Dawn Labs (tokyodawn.net) without support;
-it may not run on current systems. It is not in Nota's plug-in store. It is a VST2 plug-in:
-Nota finds it only when the VST2 folder it is in is on the scan list in Preferences.
+it may not run on current systems. It is not in XONE Studio's plug-in store. It is a VST2 plug-in:
+XONE Studio finds it only when the VST2 folder it is in is on the scan list in Preferences.
 
 ## Signal flow
 
@@ -32,7 +32,7 @@ module can be bypassed.
 
 ## Parameters that matter
 
-Limiter №6 has no adapter profile in Nota yet. Find each control below by name in the list
+Limiter №6 has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

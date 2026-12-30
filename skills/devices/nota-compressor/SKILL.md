@@ -1,6 +1,6 @@
 ---
 name: nota-compressor
-description: How to set Nota Compressor for control, punch, glue or sidechain ducking, and how to read its gain reduction.
+description: How to set Compressor for control, punch, glue or sidechain ducking, and how to read its gain reduction.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: audio, kind: 1, version: 1 }
 ---
 
-# Nota Compressor
+# Compressor
 
 ## What it is for
 

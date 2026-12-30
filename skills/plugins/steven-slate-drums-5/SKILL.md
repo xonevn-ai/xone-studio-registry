@@ -1,6 +1,6 @@
 ---
 name: steven-slate-drums-5
-description: How to use Steven Slate Drums 5.5 (paid or the free edition) in Nota - hard-hitting mixed kits, with recipes for rock, metal, pop and hybrid drums and free-kit limits.
+description: How to use Steven Slate Drums 5.5 (paid or the free edition) in XONE Studio - hard-hitting mixed kits, with recipes for rock, metal, pop and hybrid drums and free-kit limits.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,10 +19,10 @@ load. The free edition has a small kit with the same player and is a good first 
 plug-in.
 
 Choose it when drums must cut through dense guitars without much mixing. For electronic drums
-use Nota Rhythm; for quieter styles use a more natural library.
+use Rhythm; for quieter styles use a more natural library.
 
 **Install:** commercial, from Steven Slate Drums (stevenslatedrums.com), with a free edition
-that has a reduced kit. Neither is in Nota's plug-in store.
+that has a reduced kit. Neither is in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -31,7 +31,7 @@ mix → internal mixer → stereo or separate outputs.
 
 ## Parameters that matter
 
-Steven Slate Drums 5.5 has no adapter profile in Nota yet. Find each control below by name in
+Steven Slate Drums 5.5 has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 
@@ -46,7 +46,7 @@ between versions. What the plug-in does not expose is set in its own editor.
   `nota-eq-8` a cut around 400 Hz.
 - **Metal kicks:** kick release short, velocities 105–120, hats and cymbals 6 dB lower than you
   think.
-- **Pop hybrid:** its snare layered with an electronic clap from Nota Rhythm.
+- **Pop hybrid:** its snare layered with an electronic clap from Rhythm.
 - **Free kit, less recognizable:** retune kick and snare by 1–2 semitones and change the room
   balance.
 

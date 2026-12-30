@@ -1,6 +1,6 @@
 ---
 name: c-pop
-description: How to write C-pop and Mandopop in Nota with built-in devices - 70-120 BPM emotional ballads and R&B-pop, lush piano and strings, pentatonic melodies and Chinese instrument colours.
+description: How to write C-pop and Mandopop in XONE Studio with built-in devices - 70-120 BPM emotional ballads and R&B-pop, lush piano and strings, pentatonic melodies and Chinese instrument colours.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -43,7 +43,7 @@ Hat    x . x . x . x . x . x . x . x .
 ```
 
 - Soft in ballads, pop kit in up-tempo songs.
-- In Nota, use **Nota Drum Rack** with the *Atelier* or *Neon* kit.
+- In XONE Studio, use **Drum Rack** with the *Atelier* or *Neon* kit.
 
 ## Bass and harmony
 
@@ -56,9 +56,9 @@ Hat    x . x . x . x . x . x . x . x .
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Atelier* or *Neon* | |
+| Drums | Drum Rack, kit *Atelier* or *Neon* | |
 | Piano | `nota-mosaic` with a piano | |
-| Strings | `nota-mosaic` or Nota Consort | |
+| Strings | `nota-mosaic` or Consort | |
 | Chinese instruments | `nota-mosaic` with erhu, guzheng or dizi multisamples; `nota-physical` for plucked colours | |
 | Melody key | `nota-scale` | `nota-scale.scale` major pentatonic |
 | Bass | `nota-sampler` | |
@@ -67,7 +67,7 @@ Hat    x . x . x . x . x . x . x . x .
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects; traditional instruments come from samples or recordings.
+XONE Studio's built-ins cover the effects; traditional instruments come from samples or recordings.
 No plug-in skill is required.
 
 ## Arrangement

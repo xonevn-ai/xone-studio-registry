@@ -1,6 +1,6 @@
 ---
 name: surge-xt
-description: How to use Surge XT, the free open-source hybrid synth, in Nota - installing it from Nota's store, its two-scene signal flow, and recipes for basses, leads, pads and FM.
+description: How to use Surge XT, the free open-source hybrid synth, in XONE Studio - installing it from XONE Studio's store, its two-scene signal flow, and recipes for basses, leads, pads and FM.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -23,7 +23,7 @@ effects-only twin.
 Choose it when a project must stay free and portable, for FM and physical-modelling colours,
 or when two layered or split sounds should live in one instrument (the scenes).
 
-**Install:** from Nota's plug-in store (id `surge-xt`). The store ships the plug-ins only;
+**Install:** from XONE Studio's plug-in store (id `surge-xt`). The store ships the plug-ins only;
 factory patches and wavetables are a separate download from the Surge website.
 
 ## Signal flow
@@ -36,7 +36,7 @@ global) → output.
 
 ## Parameters that matter
 
-Surge XT has no adapter profile in Nota yet, so its controls are addressed by the stable ids
+Surge XT has no adapter profile in XONE Studio yet, so its controls are addressed by the stable ids
 `describe_device` lists (use `group` to page through them). The ones that matter most:
 
 - **Scene mode, active scene** — which scenes play and how.

@@ -1,6 +1,6 @@
 ---
 name: nota-flanger
-description: How to get jet sweeps, hollow combs, through-zero-like effects and vibrato from Nota Flanger.
+description: How to get jet sweeps, hollow combs, through-zero-like effects and vibrato from Flanger.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: audio, kind: 23, version: 1 }
 ---
 
-# Nota Flanger
+# Flanger
 
 ## What it is for
 

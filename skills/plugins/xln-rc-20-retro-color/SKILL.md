@@ -1,6 +1,6 @@
 ---
 name: xln-rc-20-retro-color
-description: How to use XLN RC-20 Retro Color in Nota - six wear modules and magnitude, with recipes for lo-fi keys, trap melodies, vocals, drums and breakdown filters.
+description: How to use XLN RC-20 Retro Color in XONE Studio - six wear modules and magnitude, with recipes for lo-fi keys, trap melodies, vocals, drums and breakdown filters.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -21,7 +21,7 @@ and pop.
 Choose it for its presets and single magnitude slider. `nota-vintage` has the era characters,
 wow, flutter, noise and wear; `nota-crush` the digital part.
 
-**Install:** commercial, from XLN Audio (xlnaudio.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from XLN Audio (xlnaudio.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ Input → noise, wobble (pitch), distort, digital (bits and rate), space (reverb
 
 ## Parameters that matter
 
-XLN RC-20 Retro Color has no adapter profile in Nota yet. Find each control below by name in
+XLN RC-20 Retro Color has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

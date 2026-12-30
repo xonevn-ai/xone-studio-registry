@@ -1,6 +1,6 @@
 ---
 name: serum-2
-description: How to drive Xfer Serum 2 from Nota - its wavetable signal flow, the controls Nota's adapter names, macros, and recipes for basses, leads, plucks and pads.
+description: How to drive Xfer Serum 2 from XONE Studio - its wavetable signal flow, the controls XONE Studio's adapter names, macros, and recipes for basses, leads, plucks and pads.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,11 +19,11 @@ sub oscillator, a noise oscillator, two filters, envelopes, LFOs, a modulation m
 large effects rack. It is a standard for modern bass, lead and pluck sounds in EDM, pop and
 hip-hop.
 
-Choose it over a Nota built-in when a sound needs wavetable morphing (moving through a table
+Choose it over a XONE Studio built-in when a sound needs wavetable morphing (moving through a table
 with `control: A WT Pos`), Serum's growl and Reese basses, or presets made for it. For classic
-subtractive sounds, Nota Volt does the same job with no plug-in.
+subtractive sounds, Volt does the same job with no plug-in.
 
-**Install:** commercial, from Xfer Records (xferrecords.com) only. It is not in Nota's
+**Install:** commercial, from Xfer Records (xferrecords.com) only. It is not in XONE Studio's
 plug-in store.
 
 ## Signal flow
@@ -35,7 +35,7 @@ presets map to their most important moves.
 
 ## Parameters that matter
 
-Nota's adapter profile names these controls for `set_device_params` (`raw` entries by `id`
+XONE Studio's adapter profile names these controls for `set_device_params` (`raw` entries by `id`
 = control name, values normalised 0..1) and groups them by category:
 
 | Group | Controls |
@@ -60,7 +60,7 @@ plug-in's own parameter list from `describe_device` (by its stable id), or in it
 - **Reese bass:** A and B on a saw-like table, B detuned and both in unison inside Serum;
   `control: Mono Toggle` on, `control: Legato` on, `control: Porta Time` around 0.1; Filter 1
   low-pass, `control: Filter 1 Freq` 0.35–0.5, slow LFO 1 on the filter
-  (`control: LFO 1 Rate` low). In Nota, follow it with `nota-forge` for drive and
+  (`control: LFO 1 Rate` low). In XONE Studio, follow it with `nota-forge` for drive and
   `nota-utility` with `nota-utility.Mono Below` on.
 - **Sub layer:** `control: Sub Enable` on, `control: Sub Shape` sine, `control: Sub Level`
   0.5–0.7 under a mid-range bass.

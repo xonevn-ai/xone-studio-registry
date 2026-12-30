@@ -1,6 +1,6 @@
 ---
 name: cableguys-halftime
-description: How to use Cableguys HalfTime in Nota - instant slow-motion loops, with recipes for trap melodies, drum fills, bass textures, transitions and resampling.
+description: How to use Cableguys HalfTime in XONE Studio - instant slow-motion loops, with recipes for trap melodies, drum fills, bass textures, transitions and resampling.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -22,7 +22,7 @@ Choose it for live, one-click half speed. Without it, load the rendered loop int
 `nota-sampler` and play it an octave below its root: pitch and speed both halve.
 `nota-beat-repeat` covers shorter repeats.
 
-**Install:** commercial, from Cableguys (cableguys.com) only. It is not in Nota's plug-in
+**Install:** commercial, from Cableguys (cableguys.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -32,7 +32,7 @@ optional band limits and fade in or out → mix → output.
 
 ## Parameters that matter
 
-Cableguys HalfTime has no adapter profile in Nota yet. Find each control below by name in the
+Cableguys HalfTime has no adapter profile in XONE Studio yet. Find each control below by name in the
 list `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

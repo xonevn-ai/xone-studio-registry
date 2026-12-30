@@ -1,6 +1,6 @@
 ---
 name: phase-plant
-description: How to use Kilohearts Phase Plant in Nota - stacking generators, Snapin effect lanes and deep modulation, with recipes for basses, growls, plucks and risers.
+description: How to use Kilohearts Phase Plant in XONE Studio - stacking generators, Snapin effect lanes and deep modulation, with recipes for basses, growls, plucks and risers.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,9 +19,9 @@ sample, granular, noise), effects and modulators as the sound needs. Audio-rate 
 between generators makes it a favourite for bass music and sound design.
 
 Choose it for complex, layered sound design. For a sound that is one oscillator and one filter,
-Nota Volt is faster; for simple FM, Nota Operator.
+Volt is faster; for simple FM, Operator.
 
-**Install:** commercial, from Kilohearts (kilohearts.com) only. It is not in Nota's plug-in
+**Install:** commercial, from Kilohearts (kilohearts.com) only. It is not in XONE Studio's plug-in
 store.
 
 ## Signal flow
@@ -33,7 +33,7 @@ modulators.
 
 ## Parameters that matter
 
-Kilohearts Phase Plant has no adapter profile in Nota yet. Find each control below by name in
+Kilohearts Phase Plant has no adapter profile in XONE Studio yet. Find each control below by name in
 the list `describe_device` returns and address it by its stable id; exact names can differ
 between versions. What the plug-in does not expose is set in its own editor.
 

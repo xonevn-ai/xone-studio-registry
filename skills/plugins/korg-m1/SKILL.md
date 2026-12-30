@@ -1,6 +1,6 @@
 ---
 name: korg-m1
-description: How to use the KORG M1 software in Nota - the house piano and organ, combinations and effects, with recipes for 90s house, new age pads and pop layers.
+description: How to use the KORG M1 software in XONE Studio - the house piano and organ, combinations and effects, with recipes for 90s house, new age pads and pop layers.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -18,10 +18,10 @@ A recreation of KORG's 1988 workstation with its original sample set and later e
 Two of its programs, the bright piano and the short organ bass, define 1990s house; its pads
 and choirs define the new-age and pop ballads of the period.
 
-Choose it when the reference is the M1 itself. For a generic house organ or piano, use Nota
+Choose it when the reference is the M1 itself. For a generic house organ or piano, use XONE Studio
 Operator or a multisample in `nota-mosaic`.
 
-**Install:** commercial, from KORG (korg.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from KORG (korg.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -31,7 +31,7 @@ in series or parallel → output.
 
 ## Parameters that matter
 
-KORG M1 has no adapter profile in Nota yet. Find each control below by name in the list
+KORG M1 has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

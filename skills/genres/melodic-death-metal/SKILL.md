@@ -1,6 +1,6 @@
 ---
 name: melodic-death-metal
-description: How to write melodic death metal in Nota with built-in devices - 140-200 BPM harmonised lead melodies over death metal drums, minor-key riffs, harsh vocals, keyboards and a clear, punchy mix.
+description: How to write melodic death metal in XONE Studio with built-in devices - 140-200 BPM harmonised lead melodies over death metal drums, minor-key riffs, harsh vocals, keyboards and a clear, punchy mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -42,7 +42,7 @@ Snare  . . . . x . . . . . . . x . . .
 Skank  x . x . x . x . x . x . x . x .     skank (kick and snare alternating) in verses
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Foundry* or *Brass Room* kit.
+- In XONE Studio, use **Drum Rack** with the *Foundry* or *Brass Room* kit.
 
 ## Bass and harmony
 
@@ -55,17 +55,17 @@ Skank  x . x . x . x . x . x . x . x .     skank (kick and snare alternating) in
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Foundry* or *Brass Room* | tight |
+| Drums | Drum Rack, kit *Foundry* or *Brass Room* | tight |
 | Rhythm guitars | recorded, 4 takes, through `nota-valve` | `nota-valve.Model` Heavy (5), `nota-valve.Gain` 7, `nota-valve.Gate` on |
 | Twin leads | two takes harmonised | `nota-valve.Model` Lead (4); `nota-delay` short |
-| Keyboards | Nota Aurora or Nota Volt | strings, choirs, lead synths |
+| Keyboards | Aurora or Volt | strings, choirs, lead synths |
 | Bass | recorded bass through `nota-forge` | `nota-forge.routing` Multiband |
 | Vocal | `nota-compressor` | |
 | Space | `nota-reverb` | hall on leads |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

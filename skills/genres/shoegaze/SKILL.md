@@ -1,6 +1,6 @@
 ---
 name: shoegaze
-description: How to write shoegaze in Nota with built-in devices - 80-130 BPM walls of reverb-drenched, pitch-wobbling distorted guitars, buried dreamy vocals, steady drums and a blurred, loud mix.
+description: How to write shoegaze in XONE Studio with built-in devices - 80-130 BPM walls of reverb-drenched, pitch-wobbling distorted guitars, buried dreamy vocals, steady drums and a blurred, loud mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -42,7 +42,7 @@ Ride   x . x . x . x . x . x . x . x .     washy ride or open hats
 ```
 
 - Steady and simple; drums are part of the wash.
-- In Nota, use **Nota Drum Rack** with the *Brass Room* kit, a big room reverb.
+- In XONE Studio, use **Drum Rack** with the *Brass Room* kit, a big room reverb.
 
 ## Bass and harmony
 
@@ -56,18 +56,18 @@ Ride   x . x . x . x . x . x . x . x .     washy ride or open hats
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Brass Room* | |
+| Drums | Drum Rack, kit *Brass Room* | |
 | Guitar wall | recorded guitars through `nota-forge`, `nota-valve` and `nota-reverb` | `nota-forge.stage[1].type` Fuzz; `nota-valve.Model` Heavy (5); `nota-reverb.Decay` long, `nota-reverb.Dry/Wet` 50 % |
 | Reverse reverb wash | `nota-chamber` | `nota-chamber.Shimmer Amount` low, `nota-chamber.Algo Decay` long |
 | Pitch wobble | `nota-vintage` | `nota-vintage.Wow` medium to high |
 | Movement | `nota-chorus`, `nota-flanger` | |
-| Synth pads | Nota Aurora | slow attack |
+| Synth pads | Aurora | slow attack |
 | Vocal | `nota-reverb`, `nota-delay` | heavy, buried |
 | Bass | recorded bass | `nota-valve.Model` Bass (6) |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

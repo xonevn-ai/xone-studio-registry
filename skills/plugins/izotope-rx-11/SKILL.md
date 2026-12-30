@@ -1,6 +1,6 @@
 ---
 name: izotope-rx-11
-description: How to use iZotope RX 11 in Nota - which module fixes which problem, live or in the editor, with recipes for vocal clean-up, hum, clicks, room and sample repair.
+description: How to use iZotope RX 11 in XONE Studio - which module fixes which problem, live or in the editor, with recipes for vocal clean-up, hum, clicks, room and sample repair.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -20,9 +20,9 @@ Repair Assistant.
 
 Choose it for recordings that cannot be repeated. For simple background noise `nota-shutter` is
 enough, `nota-dynamic-eq` handles sibilants, and DeepFilter Noise Reduction
-(`deepfilternet3-vst3`) in Nota's plug-in store cleans speech for free.
+(`deepfilternet3-vst3`) in XONE Studio's plug-in store cleans speech for free.
 
-**Install:** commercial, from iZotope (izotope.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from iZotope (izotope.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -31,7 +31,7 @@ de-noise → de-reverb → then EQ and compression.
 
 ## Parameters that matter
 
-iZotope RX 11 has no adapter profile in Nota yet. Find each control below by name in the list
+iZotope RX 11 has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

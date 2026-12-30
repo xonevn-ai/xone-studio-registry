@@ -1,6 +1,6 @@
 ---
 name: folk-rock
-description: How to write folk rock in Nota with built-in devices - 90-130 BPM strummed acoustic guitars with a rock rhythm section, jangly 12-string-style electric, harmony vocals and storytelling lyrics.
+description: How to write folk rock in XONE Studio with built-in devices - 90-130 BPM strummed acoustic guitars with a rock rhythm section, jangly 12-string-style electric, harmony vocals and storytelling lyrics.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -42,7 +42,7 @@ Tamb   x . x . x . x . x . x . x . x .     tambourine on 1/8
 Stomp  x . . . x . . . x . . . x . . .     modern stomp-clap: kick on every beat, claps on 2 and 4
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Atelier* kit.
+- In XONE Studio, use **Drum Rack** with the *Atelier* kit.
 
 ## Bass and harmony
 
@@ -55,17 +55,17 @@ Stomp  x . . . x . . . x . . . x . . .     modern stomp-clap: kick on every beat
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Atelier* | humanised |
+| Drums | Drum Rack, kit *Atelier* | humanised |
 | Acoustic guitar | recorded, or `nota-mosaic` with a multisample | |
 | Jangly electric | recorded guitar through `nota-valve` and `nota-chorus` | `nota-valve.Model` Clean (0), `nota-valve.Bright` on; `nota-chorus.mode` Classic, short delay for a 12-string feel |
 | Mandolin and banjo | `nota-mosaic` with multisamples | |
-| Organ | Nota Volt with `nota-orbit` | |
+| Organ | Volt with `nota-orbit` | |
 | Bass | recorded bass or `nota-sampler` | |
 | Space | `nota-reverb` | room or plate |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects; acoustic instruments are recorded or sampled. No plug-in
+XONE Studio's built-ins cover the effects; acoustic instruments are recorded or sampled. No plug-in
 skill is required.
 
 ## Arrangement

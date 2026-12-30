@@ -1,6 +1,6 @@
 ---
 name: synthwave
-description: How to write synthwave and retrowave in Nota with built-in devices - 80-118 BPM 1980s-style gated drums, analog poly synths, arpeggiated basses, big chorused pads and neon-bright leads.
+description: How to write synthwave and retrowave in XONE Studio with built-in devices - 80-118 BPM 1980s-style gated drums, analog poly synths, arpeggiated basses, big chorused pads and neon-bright leads.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -48,7 +48,7 @@ Tom    . . . . . . . . . . . . x x x x     tom fills at the end of 4 bars
 
 - **Snare:** the signature 1980s gated reverb — a short, dense reverb cut off abruptly.
 - **Drum machines:** 80s PCM and analog machine sounds.
-- In Nota, use **Nota Rhythm** or **Nota Drum Rack** with the *Linnwood* (80s PCM machine)
+- In XONE Studio, use **Rhythm** or **Drum Rack** with the *Linnwood* (80s PCM machine)
   or *Micron* kit.
 
 ## Bass and harmony
@@ -65,11 +65,11 @@ Tom    . . . . . . . . . . . . x x x x     tom fills at the end of 4 bars
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Rhythm or Nota Drum Rack, kit *Linnwood* or *Micron* | straight |
+| Drums | Rhythm or Drum Rack, kit *Linnwood* or *Micron* | straight |
 | Gated snare | `nota-reverb` then `nota-shutter` on the snare return | `nota-reverb.Decay` medium, `nota-reverb.Size` large; `nota-shutter.Threshold` set to cut the tail, `nota-shutter.Hold` 150–250 ms, `nota-shutter.Release` short |
-| Analog poly pads | Nota Pentad or Nota Volt | saw, slow attack, low-pass 2–5 kHz |
-| Bass arp | `nota-arp` in front of Nota Volt | `nota-arp.rate` 1/16, `nota-arp.order` up, `nota-arp.octaves` 2, `nota-arp.gatePercent` 50 |
-| Leads | Nota Volt (saw or square, glide) | glide 60–120 ms, vibrato on the mod wheel |
+| Analog poly pads | Pentad or Volt | saw, slow attack, low-pass 2–5 kHz |
+| Bass arp | `nota-arp` in front of Volt | `nota-arp.rate` 1/16, `nota-arp.order` up, `nota-arp.octaves` 2, `nota-arp.gatePercent` 50 |
+| Leads | Volt (saw or square, glide) | glide 60–120 ms, vibrato on the mod wheel |
 | Lush width | `nota-chorus` on pads and leads | `nota-chorus.mode` Classic, `nota-chorus.mixPercent` 40–50 |
 | Tape character | `nota-vintage` on the bus | `nota-vintage.Wow` low, `nota-vintage.Drive` low |
 | Echoes | `nota-delay` on a return | 1/8 dotted, `nota-delay.Ping-Pong` on, `nota-delay.Feedback` 40 % |
@@ -78,7 +78,7 @@ Tom    . . . . . . . . . . . . x x x x     tom fills at the end of 4 bars
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. Emulations of 1980s polysynths are popular plug-in
+XONE Studio's built-ins cover the palette. Emulations of 1980s polysynths are popular plug-in
 choices. No plug-in skill is required.
 
 ## Arrangement

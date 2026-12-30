@@ -1,6 +1,6 @@
 ---
 name: americana
-description: How to write Americana in Nota with built-in devices - 70-130 BPM roots songs blending country, folk, blues and rock, acoustic and twangy electric guitars, pedal steel, upright bass and honest vocals.
+description: How to write Americana with XONE Studio's built-ins - 70-130 BPM roots songs blending country, folk, blues and rock, acoustic and twangy electric guitars, pedal steel, upright bass and honest vocals.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -41,7 +41,7 @@ Snare  . . . . x . . . . . . . x . . .     brushes or rim in verses
 Hat    x . x . x . x . x . x . x . x .
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Atelier* or *Velvet* kit; humanised.
+- In XONE Studio, use **Drum Rack** with the *Atelier* or *Velvet* kit; humanised.
 
 ## Bass and harmony
 
@@ -54,18 +54,18 @@ Hat    x . x . x . x . x . x . x . x .
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Atelier* or *Velvet* | humanised |
+| Drums | Drum Rack, kit *Atelier* or *Velvet* | humanised |
 | Acoustic guitar | recorded or `nota-mosaic` | |
 | Electric guitar | recorded through `nota-valve` | `nota-valve.Model` Clean (0) or Blues (2), `nota-delay` slapback |
 | Pedal steel and fiddle | `nota-mosaic` with multisamples | |
-| Organ | Nota Volt with `nota-orbit` | |
+| Organ | Volt with `nota-orbit` | |
 | Bass | `nota-mosaic` or `nota-sampler` | |
 | Warmth | `nota-vintage` | |
 | Space | `nota-reverb` | room and plate |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects; the band is recorded or sampled. No plug-in skill is
+XONE Studio's built-ins cover the effects; the band is recorded or sampled. No plug-in skill is
 required.
 
 ## Arrangement

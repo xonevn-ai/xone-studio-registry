@@ -1,6 +1,6 @@
 ---
 name: schlager
-description: How to write Schlager and Europop in Nota with built-in devices - 100-135 BPM discofox beats, simple major-key singalong choruses, bright synths, key changes and a party-ready mix.
+description: How to write Schlager and Europop in XONE Studio with built-in devices - 100-135 BPM discofox beats, simple major-key singalong choruses, bright synths, key changes and a party-ready mix.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -42,7 +42,7 @@ OH     . . x . . . x . . . x . . . x .
 ```
 
 - Discofox: a straight four-on-the-floor with off-beat hats.
-- In Nota, use **Nota Rhythm** or **Nota Drum Rack** with the *Kompakt* or *Mirrorball* kit.
+- In XONE Studio, use **Rhythm** or **Drum Rack** with the *Kompakt* or *Mirrorball* kit.
 
 ## Bass and harmony
 
@@ -55,16 +55,16 @@ OH     . . x . . . x . . . x . . . x .
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Rhythm or Nota Drum Rack, kit *Kompakt* or *Mirrorball* | |
-| Synths | Nota Volt, Nota Aurora | bright leads and pads |
+| Drums | Rhythm or Drum Rack, kit *Kompakt* or *Mirrorball* | |
+| Synths | Volt, Aurora | bright leads and pads |
 | Piano and accordion | `nota-mosaic` | |
-| Bass | Nota Volt | octaves |
+| Bass | Volt | octaves |
 | Vocal | `nota-auto-shift`, `nota-compressor` | |
 | Space | `nota-reverb`, `nota-delay` | |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

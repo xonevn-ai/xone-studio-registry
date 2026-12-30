@@ -1,6 +1,6 @@
 ---
 name: xln-xo
-description: How to use XLN XO in Nota - exploring one-shots by similarity, building kits and beats, with recipes for hip-hop, house and trap kits and for exporting to Nota.
+description: How to use XLN XO in XONE Studio - exploring one-shots by similarity, building kits and beats, with recipes for hip-hop, house and trap kits and for exporting to XONE Studio.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,19 +19,19 @@ them on a map where similar sounds are neighbours, so you can swap a kick for on
 close. An eight-channel sequencer plays the kit.
 
 Choose it when you own thousands of samples and cannot find the right one. Once the kit is
-chosen, a Nota Drum Rack keeps it inside the project.
+chosen, a Drum Rack keeps it inside the project.
 
-**Install:** commercial, from XLN Audio (xlnaudio.com) only. It is not in Nota's plug-in store.
+**Install:** commercial, from XLN Audio (xlnaudio.com) only. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
 Sample folders → similarity map → eight channels with level, pan, tone, pitch, envelope, delay
 and reverb sends → master effects → output, stereo or separate. The sequencer has accents,
-swing, groove and nudge; notes from Nota can trigger the channels instead.
+swing, groove and nudge; notes from XONE Studio can trigger the channels instead.
 
 ## Parameters that matter
 
-XLN XO has no adapter profile in Nota yet. Find each control below by name in the list
+XLN XO has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 
@@ -46,8 +46,8 @@ versions. What the plug-in does not expose is set in its own editor.
   as MIDI and the samples to a drum rack.
 - **House kit:** round kick, clap and two hats; keep the clap's neighbours as alternates for
   the second half.
-- **Trap kit:** a short kick, long tuned bass hit on its own Nota track, hat rolls written in
-  Nota, not in XO.
+- **Trap kit:** a short kick, long tuned bass hit on its own XONE Studio track, hat rolls written in
+  XONE Studio, not in XO.
 - **Fast variation:** lock the snare and use the similar-sample steps on the others.
 
 ## Common mistakes

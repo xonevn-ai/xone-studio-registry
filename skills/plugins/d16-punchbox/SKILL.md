@@ -1,6 +1,6 @@
 ---
 name: d16-punchbox
-description: How to use D16 PunchBOX in Nota - building kicks from click, tops, tonal and sub layers, with recipes for techno, house, hardstyle-type and 808-style kicks.
+description: How to use D16 PunchBOX in XONE Studio - building kicks from click, tops, tonal and sub layers, with recipes for techno, house, hardstyle-type and 808-style kicks.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -18,11 +18,11 @@ A bass drum synthesizer: sample layers for click, tops and tonal parts, a sine g
 pitch envelope for the body, or models of classic drum machine kicks, followed by a small
 effects chain. It makes a finished, tuned kick in one place.
 
-Choose it when the kick is the centre of the track. Nota Rhythm has analog and FM kick voices,
+Choose it when the kick is the centre of the track. Rhythm has analog and FM kick voices,
 and a layered pad in a drum rack does the rest.
 
 **Install:** commercial, from D16 Group (d16.pl) only. PunchBox 2 is the current version; the
-ideas here apply to both, and this skill targets the first one's name. It is not in Nota's
+ideas here apply to both, and this skill targets the first one's name. It is not in XONE Studio's
 plug-in store.
 
 ## Signal flow
@@ -33,7 +33,7 @@ limiter) in a free order → output.
 
 ## Parameters that matter
 
-D16 PunchBOX has no adapter profile in Nota yet. Find each control below by name in the list
+D16 PunchBOX has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

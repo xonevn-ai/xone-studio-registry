@@ -1,6 +1,6 @@
 ---
 name: progressive-rock
-description: How to write progressive rock in Nota with built-in devices - odd meters and tempo changes, long multi-part suites, virtuosic synths and guitars, Mellotron-style strings and themes.
+description: How to write progressive rock in XONE Studio with built-in devices - odd meters and tempo changes, long multi-part suites, virtuosic synths and guitars, Mellotron-style strings and themes.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -45,7 +45,7 @@ Hat    x x x x x x x
 ```
 
 - Busy, melodic drumming with fills that follow the riff accents.
-- In Nota, use **Nota Drum Rack** with the *Brass Room* kit; set the clip and time signature
+- In XONE Studio, use **Drum Rack** with the *Brass Room* kit; set the clip and time signature
   per section.
 
 ## Bass and harmony
@@ -59,18 +59,18 @@ Hat    x x x x x x x
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Brass Room* | |
-| Moog-style lead | Nota Volt (mono saw, ladder-style low-pass) | glide 50–100 ms, filter envelope |
-| Mellotron-style strings | `nota-mosaic` with tape-string multisamples, or Nota Consort | `nota-vintage.Wow` for the tape wobble |
-| Organ | Nota Volt with `nota-orbit` and `nota-valve` | |
-| Synth pads and arps | Nota Aurora, Nota Pentad, `nota-arp` | `nota-arp.steps` 7 for odd-meter arps |
+| Drums | Drum Rack, kit *Brass Room* | |
+| Moog-style lead | Volt (mono saw, ladder-style low-pass) | glide 50–100 ms, filter envelope |
+| Mellotron-style strings | `nota-mosaic` with tape-string multisamples, or Consort | `nota-vintage.Wow` for the tape wobble |
+| Organ | Volt with `nota-orbit` and `nota-valve` | |
+| Synth pads and arps | Aurora, Pentad, `nota-arp` | `nota-arp.steps` 7 for odd-meter arps |
 | Guitars | recorded through `nota-valve` | Clean (0) for interludes, Lead (4) for solos |
 | Piano | `nota-mosaic` with a piano multisample | |
 | Space | `nota-reverb` and `nota-chamber` | halls for majestic sections |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

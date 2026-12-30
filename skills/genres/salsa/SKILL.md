@@ -1,6 +1,6 @@
 ---
 name: salsa
-description: How to write salsa in Nota with built-in devices - 160-220 BPM clave-based grooves, conga tumbao, timbales and cowbell, anticipated tumbao bass, piano montuno, brass mambos and coro-pregón vocals.
+description: How to write salsa with XONE Studio's built-ins - 160-220 BPM clave-based grooves, conga tumbao, timbales and cowbell, anticipated tumbao bass, piano montuno, brass mambos and coro-pregón vocals.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -44,7 +44,7 @@ Bell    x . x x x . x x | x . x x x . x x     bongo bell in the montuno
 Timbale x . . x x . x . | . x . x x . x x     cáscara on the shell
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Terra* kit (congas, bongos, cowbell, clave).
+- In XONE Studio, use **Drum Rack** with the *Terra* kit (congas, bongos, cowbell, clave).
 
 ## Bass and harmony
 
@@ -58,7 +58,7 @@ Timbale x . . x x . x . | . x . x x . x x     cáscara on the shell
 
 | Role | Device | Settings |
 |---|---|---|
-| Percussion | Nota Drum Rack, kit *Terra* | humanised |
+| Percussion | Drum Rack, kit *Terra* | humanised |
 | Piano | `nota-mosaic` with a bright piano | |
 | Brass | `nota-mosaic` with trumpets and trombones | |
 | Bass | `nota-mosaic` or `nota-sampler` with an upright or baby bass | |
@@ -67,7 +67,7 @@ Timbale x . . x x . x . | . x . x x . x x     cáscara on the shell
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the effects; salsa depends on recorded or sampled piano, brass and
+XONE Studio's built-ins cover the effects; salsa depends on recorded or sampled piano, brass and
 percussion. No plug-in skill is required.
 
 ## Arrangement

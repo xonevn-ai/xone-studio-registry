@@ -1,6 +1,6 @@
 ---
 name: dancehall
-description: How to write dancehall in Nota with built-in devices - 90-110 BPM Jamaican riddims, syncopated digital drums, deep basslines, sparse synth stabs and deejay vocals over a repeating riddim.
+description: How to write dancehall in XONE Studio with built-in devices - 90-110 BPM Jamaican riddims, syncopated digital drums, deep basslines, sparse synth stabs and deejay vocals over a repeating riddim.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -43,7 +43,7 @@ Hat    x . x . x . x . x . x . x . x .
 Perc   . . . x . . . . . . . x . . . .     rimshots, digital percussion
 ```
 
-- In Nota, use **Nota Drum Rack** or **Nota Rhythm** with the *Yard* (dub and reggae) kit.
+- In XONE Studio, use **Drum Rack** or **Rhythm** with the *Yard* (dub and reggae) kit.
 
 ## Bass and harmony
 
@@ -56,16 +56,16 @@ Perc   . . . x . . . . . . . x . . . .     rimshots, digital percussion
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack or Nota Rhythm, kit *Yard* | |
-| Bass | Nota Volt (sine or triangle) | Mono |
-| Stabs | Nota Volt or Nota Operator | short digital stabs |
+| Drums | Drum Rack or Rhythm, kit *Yard* | |
+| Bass | Volt (sine or triangle) | Mono |
+| Stabs | Volt or Operator | short digital stabs |
 | Vocal | `nota-auto-shift` (modern), `nota-compressor` | |
 | Echoes | `nota-delay` | 1/8 dotted throws |
 | Space | `nota-reverb` | short |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

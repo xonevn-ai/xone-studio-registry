@@ -1,6 +1,6 @@
 ---
 name: cloud-rap
-description: How to make cloud rap in Nota with built-in devices - 60-80 BPM half-time hazy beats, ethereal pads and vocal samples drowned in reverb, soft 808s, sparse trap drums and dreamy, lazy flows.
+description: How to make cloud rap in XONE Studio with built-in devices - 60-80 BPM half-time hazy beats, ethereal pads and vocal samples drowned in reverb, soft 808s, sparse trap drums and dreamy, lazy flows.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -41,7 +41,7 @@ Snare  . . . . . . . . x . . . . . . .     half-time
 Hat    x . x . x . x . x . x . x . x .     soft hats, few rolls
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Neon* or *Aether* kit; low velocity hats.
+- In XONE Studio, use **Drum Rack** with the *Neon* or *Aether* kit; low velocity hats.
 
 ## Bass and harmony
 
@@ -54,9 +54,9 @@ Hat    x . x . x . x . x . x . x . x .     soft hats, few rolls
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Neon* or *Aether* | |
+| Drums | Drum Rack, kit *Neon* or *Aether* | |
 | 808 | `nota-sampler` with an 808 | soft, long |
-| Pads | Nota Aurora | slow attack |
+| Pads | Aurora | slow attack |
 | Vocal samples | `nota-sampler` | `nota-sampler.transposeSt` +5…+12 |
 | Haze | `nota-chamber` | `nota-chamber.Shimmer Amount` 30 %, long decay |
 | Reverb | `nota-reverb` | `nota-reverb.Decay` 6–10 s |
@@ -65,7 +65,7 @@ Hat    x . x . x . x . x . x . x . x .     soft hats, few rolls
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 

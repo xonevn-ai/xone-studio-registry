@@ -1,6 +1,6 @@
 ---
 name: loudmax
-description: How to use the free LoudMax limiter in Nota - two faders for clean loudness, with recipes for quick masters, demos, vocals and live safety and limits of use.
+description: How to use the free LoudMax limiter in XONE Studio - two faders for clean loudness, with recipes for quick masters, demos, vocals and live safety and limits of use.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -22,7 +22,7 @@ Choose it for a familiar, minimal limiter. `nota-ceiling` adds release, characte
 readings.
 
 **Install:** free of charge, but only from Thomas Mundt (loudmax.blogspot.com); its licence
-does not allow redistribution, so it is not in Nota's plug-in store.
+does not allow redistribution, so it is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -30,7 +30,7 @@ Input → threshold with automatic make-up → look-ahead limiter → output cei
 
 ## Parameters that matter
 
-LoudMax has no adapter profile in Nota yet. Find each control below by name in the list
+LoudMax has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

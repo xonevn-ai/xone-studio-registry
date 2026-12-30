@@ -1,6 +1,6 @@
 ---
 name: massive-x
-description: How to use Native Instruments Massive X in Nota - wavetable modes, the routing page and Performers, with recipes for basses, evolving pads, plucks and rhythmic parts.
+description: How to use Native Instruments Massive X in XONE Studio - wavetable modes, the routing page and Performers, with recipes for basses, evolving pads, plucks and rhythmic parts.
 kind: plugin
 version: 1.0.0
 author: Nota contributors
@@ -19,11 +19,11 @@ phase-modulation oscillators, free routing and three Performers: drawn modulatio
 up to eight bars. It suits modern bass, techno and cinematic rhythmic sounds.
 
 Choose it for drawn rhythmic modulation and aggressive wavetable modes. For a straightforward
-wavetable sound use Nota Aurora.
+wavetable sound use Aurora.
 
 **Install:** commercial, from Native Instruments. Massive XL replaced it in October 2026 and
 Massive X is no longer sold on its own, so this skill is for people who already have it; its
-presets load in Massive XL. It is not in Nota's plug-in store.
+presets load in Massive XL. It is not in XONE Studio's plug-in store.
 
 ## Signal flow
 
@@ -34,7 +34,7 @@ drop.
 
 ## Parameters that matter
 
-NI Massive X has no adapter profile in Nota yet. Find each control below by name in the list
+NI Massive X has no adapter profile in XONE Studio yet. Find each control below by name in the list
 `describe_device` returns and address it by its stable id; exact names can differ between
 versions. What the plug-in does not expose is set in its own editor.
 

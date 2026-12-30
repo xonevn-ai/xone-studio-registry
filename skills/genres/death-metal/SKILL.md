@@ -1,6 +1,6 @@
 ---
 name: death-metal
-description: How to write death metal in Nota with built-in devices - 100-260 BPM blast beats and double kick, down-tuned tremolo and chromatic riffs, growled vocals, dense high-gain guitars.
+description: How to write death metal in XONE Studio with built-in devices - 100-260 BPM blast beats and double kick, down-tuned tremolo and chromatic riffs, growled vocals, dense high-gain guitars.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -48,7 +48,7 @@ Dbl    x x x x x x x x x x x x x x x x     double kick in groove sections
 ```
 
 - Triggered, tight, clicky kicks.
-- In Nota, use **Nota Drum Rack** with the *Foundry* kit; short kick decays.
+- In XONE Studio, use **Drum Rack** with the *Foundry* kit; short kick decays.
 
 ## Bass and harmony
 
@@ -61,7 +61,7 @@ Dbl    x x x x x x x x x x x x x x x x     double kick in groove sections
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Foundry* | triggered-style, tight |
+| Drums | Drum Rack, kit *Foundry* | triggered-style, tight |
 | Rhythm guitars | recorded, 4 takes, through `nota-valve` | `nota-valve.Model` Heavy (5), `nota-valve.Gain` 8, `nota-valve.Gate` on, `nota-valve.Oversampling` on |
 | Tightening | `nota-eq-8` before the amp | cut lows before distortion, boost 1–2 kHz |
 | Bass | recorded bass through `nota-forge` | `nota-forge.routing` Multiband — clean lows, distorted mids |
@@ -70,7 +70,7 @@ Dbl    x x x x x x x x x x x x x x x x     double kick in groove sections
 
 ## Plug-in alternatives
 
-Nota's built-ins cover amp and effects. No plug-in skill is required.
+XONE Studio's built-ins cover amp and effects. No plug-in skill is required.
 
 ## Arrangement
 

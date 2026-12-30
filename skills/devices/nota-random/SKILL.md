@@ -1,6 +1,6 @@
 ---
 name: nota-random
-description: How to add controlled randomness with Nota Random — pitch, velocity, timing, drops and octaves, per note or per bar, with a lockable seed.
+description: How to add controlled randomness with Random — pitch, velocity, timing, drops and octaves, per note or per bar, with a lockable seed.
 kind: device
 version: 1.0.0
 author: Nota contributors
@@ -10,7 +10,7 @@ targets:
   device: { family: midi, kind: 5, version: 1 }
 ---
 
-# Nota Random
+# Random
 
 ## What it is for
 
@@ -36,12 +36,12 @@ per-bar), `stayInScale`, `seed` 0..999 or `reroll` true, `locked`, `lockBar`.
 - **Humanise**: `chancePercent` 100, `velocityRange` 8, `timingMaxMs` 8, everything else 0.
 - **Ghostly hats**: `skipPercent` 20, `velocityRange` 15.
 - **Wandering melody in key**: `noteRangeSemitones` 5, `distribution` "walk", `stayInScale` true
-  (C major — put a Nota Scale after it for other keys).
+  (C major — put a Scale after it for other keys).
 - **Keep a roll you like**: `locked` true (with `lockBar`), or note the `seed`.
 
 ## Common mistakes
 
-- `stayInScale` expecting the song's key: it snaps into C major; follow it with Nota Scale.
+- `stayInScale` expecting the song's key: it snaps into C major; follow it with Scale.
 - Timing randomness on tight drums: flams; keep `timingMaxMs` small.
 
 ## What to check

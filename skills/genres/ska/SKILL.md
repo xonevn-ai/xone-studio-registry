@@ -1,6 +1,6 @@
 ---
 name: ska
-description: How to write ska in Nota with built-in devices - 110-180 BPM off-beat guitar and piano upstrokes, walking bass, unison horn riffs and driving drums, from Jamaican ska to 2-tone and ska punk.
+description: How to write ska in XONE Studio with built-in devices - 110-180 BPM off-beat guitar and piano upstrokes, walking bass, unison horn riffs and driving drums, from Jamaican ska to 2-tone and ska punk.
 kind: genre
 version: 1.0.0
 author: Nota contributors
@@ -42,7 +42,7 @@ Hat    . . x . . . x . . . x . . . x .     open hats on the off-beats
 Skank  . . x . . . x . . . x . . . x .     guitar and piano upstrokes on every off-beat
 ```
 
-- In Nota, use **Nota Drum Rack** with the *Atelier* or *Yard* kit.
+- In XONE Studio, use **Drum Rack** with the *Atelier* or *Yard* kit.
 
 ## Bass and harmony
 
@@ -55,17 +55,17 @@ Skank  . . x . . . x . . . x . . . x .     guitar and piano upstrokes on every o
 
 | Role | Device | Settings |
 |---|---|---|
-| Drums | Nota Drum Rack, kit *Atelier* or *Yard* | |
+| Drums | Drum Rack, kit *Atelier* or *Yard* | |
 | Skank guitar | recorded through `nota-valve` | `nota-valve.Model` Clean (0), bright, short |
 | Ska punk guitar | `nota-valve` | `nota-valve.Model` Lead (4) |
-| Piano and organ | `nota-mosaic`, Nota Volt | off-beat chops |
+| Piano and organ | `nota-mosaic`, Volt | off-beat chops |
 | Horns | `nota-mosaic` with trumpet, trombone, sax | |
 | Bass | `nota-sampler` with an electric bass | |
 | Space | `nota-reverb` | room |
 
 ## Plug-in alternatives
 
-Nota's built-ins cover the palette. No plug-in skill is required.
+XONE Studio's built-ins cover the palette. No plug-in skill is required.
 
 ## Arrangement
 
