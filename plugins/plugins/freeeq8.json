@@ -37,15 +37,6 @@
             "FreeEQ8-v2.3.1-Linux/FreeEQ8.vst3"
           ]
         },
-        "macos-universal": {
-          "url": "https://github.com/GareBear99/FreeEQ8/releases/download/v2.3.1/FreeEQ8-v2.3.1-macOS.dmg",
-          "sha256": "906716bafbcdf81a1a88ff846f8f9639b47ac4fb0cc838881acc350fdcacb246",
-          "size": 35512356,
-          "bundles": [
-            "FreeEQ8/FreeEQ8.vst3",
-            "ProEQ8/ProEQ8.vst3"
-          ]
-        },
         "windows-x64": {
           "url": "https://github.com/GareBear99/FreeEQ8/releases/download/v2.3.1/FreeEQ8-v2.3.1-Windows.zip",
           "sha256": "6d2c1668eeb3950a8b5d731503bec7395d64ba63a7e1f21c0b406cbe3ca20d56",

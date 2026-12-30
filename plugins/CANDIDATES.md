@@ -605,3 +605,8 @@ Mostly libraries, apps or plugins that publish no binaries.
 - [GareBear99/MixMaid](https://github.com/GareBear99/MixMaid) — tags only, no published release
 - [GareBear99/MultiMaid](https://github.com/GareBear99/MultiMaid) — tags only, no published release
 - [GareBear99/SpaceMaid](https://github.com/GareBear99/SpaceMaid) — tags only, no published release
+
+## Removed by XONE on 2026-12-30 (download no longer matches)
+
+- [darwinscat/orbitcab](https://github.com/darwinscat/orbitcab) — every asset of v2.5.0 returns 404 (release removed upstream)
+- [GareBear99/FreeEQ8](https://github.com/GareBear99/FreeEQ8) — macOS asset of v2.3.1 re-uploaded (30940355 bytes, not the pinned 35512356); only the macOS asset was dropped, Windows and Linux still match
