@@ -1,0 +1,48 @@
+XONE Studio registry
+Copyright (c) 2026 XONE and contributors.
+
+This registry is based on the four registries of Nota (https://github.com/nota-daw/nota), the
+open-source DAW XONE Studio is developed from. Credit for them goes to the Nota DAW Team and
+contributors.
+
+themes/   based on nota-daw/nota-themes-registry
+          commit 1f61b566de7df1d018fc566d59cff2366ba12a90 (2026-12-24)
+          (c) Nota DAW Team and contributors. Themes submitted there are CC0-1.0.
+          Copied: themes/themes/*.json (35 themes), scripts/registry.py.
+
+skills/   based on nota-daw/nota-skill-registry
+          commit be2268e88b9aad161d9db9cb275d70758df77ae8 (2026-12-22)
+          (c) Nota DAW Team and contributors, licensed CC-BY-4.0
+          (https://creativecommons.org/licenses/by/4.0/); tools/ are CC0-1.0.
+          Copied: devices/, genres/, plugins/, workflow/ (243 skills), tools/, CONTRIBUTING.md,
+          LICENSE. Each skill keeps its `author:` line (most read "Nota contributors").
+
+samples/  based on nota-daw/nota-samples-registry
+          commit 1f5fafe28e6ed5238986cac7a1040d5dc0d7d5c3 (2026-10-12)
+          (c) Nota DAW Team and contributors.
+          Copied: packs/*.json (52 manifests), scripts/, CANDIDATES.md.
+          Every pack keeps its own author, licence and attribution line.
+
+plugins/  based on nota-daw/nota-plugins-registry
+          commit ae002bbf6922fe42430289485036146297d6c913 (2026-12-18)
+          (c) Nota DAW Team and contributors.
+          Copied: plugins/*.json (389 manifests), scripts/, CANDIDATES.md.
+          Every plug-in keeps its own developer and licence.
+
+What XONE changed (the first commit of this repository holds the copies unchanged, so
+`git diff` against it shows every change):
+
+- Texts that name the app say XONE Studio, and built-in devices go by their own word ("Volt",
+  not "Nota Volt"), as the app itself shows them (tools/xone_text.py, a port of ProductText in
+  XONE Studio). Credit lines ("Nota contributors", "Nota DAW Team") and ids (`nota-volt`) are
+  unchanged. Where that made a description longer than 200 characters, "in XONE Studio with
+  built-in devices" was shortened to "with XONE Studio's built-ins".
+- Downloads that no longer exist or no longer match their pinned sha256 were removed: on
+  2026-12-30 every asset (880 plug-in, 52 pack) was downloaded and hashed; the plug-in
+  orbitcab (all assets 404) and the macOS asset of freeeq8 (re-uploaded) were dropped.
+- XONE's own themes were added (themes/themes/xone-*.json) and come first in the index.
+- The build and CI were joined into one repository and one GitHub Pages site; skill archives
+  are served from Pages; the theme catalogue is XONE Studio's (themes/catalogue.json).
+
+The name Nota belongs to its owners. XONE Studio is a separate distribution and is not endorsed
+by the Nota DAW Team.

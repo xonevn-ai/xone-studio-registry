@@ -1,0 +1,39 @@
+XONE Studio registry — licences
+
+This repository holds different kinds of material under different licences. The full texts are
+in LICENSES/. Where a file names its own licence (an SPDX line, a skill's `license:` field, a
+plug-in's or sample pack's `license`), that licence applies to it.
+
+1. Index data and XONE's themes — CC-BY-4.0
+   The published indexes as compiled by XONE, the XONE themes (themes/themes/xone-*.json),
+   themes/catalogue.json and the documentation written by XONE are licensed under the
+   Creative Commons Attribution 4.0 International licence (LICENSES/CC-BY-4.0.txt).
+   Copyright (c) 2026 XONE and contributors.
+
+2. Scripts written by XONE — MIT
+   tools/ (build.py, xone_text.py, app-check/) and themes/scripts/xone_themes.py are licensed
+   under the MIT licence (LICENSES/MIT.txt). Copyright (c) 2026 XONE and contributors.
+   XONE's changes to the scripts taken from Nota (point 4) are offered under MIT as well.
+
+3. Skills — CC-BY-4.0 (or CC0-1.0 where a skill says so)
+   skills/ is based on nota-daw/nota-skill-registry, licensed CC-BY-4.0
+   (skills/LICENSE, LICENSES/CC-BY-4.0.txt). Copyright (c) Nota DAW Team and contributors;
+   XONE's changes (the product name, see NOTICE) are under the same licence. The skill tools
+   (skills/tools/) are CC0-1.0, as upstream marks them.
+
+4. Material from the other Nota registries
+   themes/ (except XONE's own themes), samples/ and plugins/ are based on
+   nota-daw/nota-themes-registry, nota-samples-registry and nota-plugins-registry. Those
+   repositories carry no licence file. Themes submitted to the Nota theme registry are
+   published under CC0-1.0 by the terms of its README. The manifests, scripts and other files
+   copied from these repositories remain (c) Nota DAW Team and contributors and are used here
+   with credit (NOTICE).
+
+5. Plug-ins and sample packs themselves
+   This repository does not contain any plug-in or sample. Each manifest points at a download
+   published by its authors, under the licence named in the manifest (an OSI licence for
+   plug-ins; CC0, CC-BY, CC-BY-SA, Unlicense or MIT for sample packs). Those terms come from
+   the authors, not from this repository.
+
+The names XONE and XONE Studio and their logos are trademarks of XONE and are not covered by
+any of these licences.
