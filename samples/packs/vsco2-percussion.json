@@ -1,0 +1,34 @@
+{
+  "id": "vsco2-percussion",
+  "name": "VSCO 2 CE Percussion",
+  "author": "Versilian Studios",
+  "description": "Orchestral percussion on a General MIDI-style map, timpani, marimba, xylophone, glockenspiel and tubular bells.",
+  "source": "https://github.com/sgossner/VSCO-2-CE",
+  "license": "CC0-1.0",
+  "attribution": "VSCO 2: Community Edition by Versilian Studios / Sam Gossner and Ivy Audio / Simon Dalzell (CC0-1.0)",
+  "kind": "multisample",
+  "tags": [
+    "percussion",
+    "orchestra",
+    "drums",
+    "timpani",
+    "mallets"
+  ],
+  "notes": "7 SFZ instruments. Glockenspiel and xylophone sound an octave above the key; the timpani are up to about half a semitone off.",
+  "versions": [
+    {
+      "version": "1.1.1",
+      "asset": {
+        "url": "https://github.com/xonevn-ai/xone-studio-registry/releases/download/vsco2-ce-1.1.1/VSCO2-Percussion-1.1.1.zip",
+        "sha256": "6c18098ed6e63b53640f17a0ddedc00307ff65e61c69e53829cc39c7403295e7",
+        "size": 124084267,
+        "root": "VSCO2-Percussion",
+        "files": 250,
+        "unpackedSize": 268669345,
+        "formats": [
+          "wav"
+        ]
+      }
+    }
+  ]
+}

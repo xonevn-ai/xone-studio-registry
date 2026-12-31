@@ -1,0 +1,35 @@
+{
+  "id": "vsco2-strings",
+  "name": "VSCO 2 CE Strings",
+  "author": "Versilian Studios",
+  "description": "Violin, viola and cello sections, solo violin, contrabass and harp: sustained, tremolo, spiccato and pizzicato.",
+  "source": "https://github.com/sgossner/VSCO-2-CE",
+  "license": "CC0-1.0",
+  "attribution": "VSCO 2: Community Edition by Versilian Studios / Sam Gossner and Ivy Audio / Simon Dalzell (CC0-1.0)",
+  "kind": "multisample",
+  "tags": [
+    "strings",
+    "orchestra",
+    "violin",
+    "viola",
+    "cello",
+    "harp"
+  ],
+  "notes": "32 SFZ instruments. The -KS ones load their first articulation in Mosaic; use the separate files for the others.",
+  "versions": [
+    {
+      "version": "1.1.1",
+      "asset": {
+        "url": "https://github.com/xonevn-ai/xone-studio-registry/releases/download/vsco2-ce-1.1.1/VSCO2-Strings-1.1.1.zip",
+        "sha256": "897614965a6ba162aef56d6c3137bd86ba6222808728db6c9264e5e31c92d533",
+        "size": 537887454,
+        "root": "VSCO2-Strings",
+        "files": 767,
+        "unpackedSize": 755478656,
+        "formats": [
+          "wav"
+        ]
+      }
+    }
+  ]
+}
