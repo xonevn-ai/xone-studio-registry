@@ -16,7 +16,7 @@
     {
       "version": "3",
       "asset": {
-        "url": "https://archive.org/download/SalamanderGrandPianoV3/SalamanderGrandPianoV3_44.1khz16bit.tar.bz2",
+        "url": "https://github.com/xonevn-ai/xone-studio-registry/releases/download/salamander-grand-piano-3/SalamanderGrandPianoV3_44.1khz16bit.tar.bz2",
         "sha256": "fe595c7722b70860e6377f82948d1c0cfcf27ecebf500dc79534408a78a62892",
         "size": 488713261,
         "root": "SalamanderGrandPianoV3_44.1khz16bit",
