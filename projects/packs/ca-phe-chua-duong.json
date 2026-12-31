@@ -1,0 +1,35 @@
+{
+  "id": "ca-phe-chua-duong",
+  "title": {
+    "en": "Cà Phê Chưa Đường",
+    "vi": "Cà Phê Chưa Đường"
+  },
+  "artist": "An Kha",
+  "genre": "Acoustic pop ballad",
+  "bpm": 112,
+  "key": "C major",
+  "description": {
+    "en": "A full acoustic ballad with 5 stems (vocals, drums, bass, guitar, keys) and named section markers, plus the beat and harmony rebuilt in MIDI to edit note by note. Mixed with built-in devices only. AI-assisted.",
+    "vi": "Bài ballad acoustic đầy đủ với 5 stem (giọng, trống, bass, guitar, keys) kèm marker đặt tên theo đoạn, cùng beat và hoà âm dựng lại bằng MIDI để sửa từng nốt. Mix chỉ bằng thiết bị có sẵn. Có AI hỗ trợ trong quy trình."
+  },
+  "terms": {
+    "en": "For learning and trying out in XONE Studio only. No redistribution, no commercial use. © XONE.",
+    "vi": "Chỉ dùng để học và thử trong XONE Studio. Không phát hành lại, không dùng thương mại. © XONE."
+  },
+  "preview": "https://github.com/xonevn-ai/xone-studio-registry/releases/download/ca-phe-chua-duong-1.0.0/Ca-Phe-Chua-Duong_v1_preview.mp3",
+  "cover": "https://github.com/xonevn-ai/xone-studio-registry/releases/download/ca-phe-chua-duong-1.0.0/Ca-Phe-Chua-Duong_cover.jpg",
+  "minAppVersion": "0.1.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "asset": {
+        "url": "https://github.com/xonevn-ai/xone-studio-registry/releases/download/ca-phe-chua-duong-1.0.0/Ca-Phe-Chua-Duong_v1.zip",
+        "sha256": "24446235b11e82fa7f8ddf94c4fd58d5badf8064da7e5d893e40d9ba360563d8",
+        "size": 121644488,
+        "root": "Ca-Phe-Chua-Duong.xone",
+        "files": 18,
+        "unpackedSize": 121982996
+      }
+    }
+  ]
+}
