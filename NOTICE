@@ -47,6 +47,10 @@ stores with CRLF, differs from upstream in line endings only.
   2026-12-30 every asset (880 plug-in, 52 pack) was downloaded and hashed; the plug-in
   orbitcab (all assets 404) and the macOS asset of freeeq8 (re-uploaded) were dropped.
 - XONE's own themes were added (themes/themes/xone-*.json) and come first in the index.
+- Sample packs added: VSCO 2 Community Edition by Versilian Studios (CC0-1.0) as five packs, which
+  XONE repackaged as the release vsco2-ce-1.1.1 (sample paths written out in the .sfz files, drum
+  keys 32-35 fixed, unused files left out), and Salamander Grand Piano V3 by Alexander Holm
+  (CC-BY-3.0), unchanged from archive.org.
 - The build and CI were joined into one repository and one GitHub Pages site; skill archives
   are served from Pages; the theme catalogue is XONE Studio's (themes/catalogue.json).
 

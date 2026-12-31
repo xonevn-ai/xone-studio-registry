@@ -9,7 +9,7 @@ keeps track of the rest so nobody checks them twice.
 |---|---|---|
 | [Producer Space CC0 Sample Library](https://archive.org/details/producer-space-cc0-sample-library) | CC0-1.0 | 18 packs (vocals, percussion, MIDI kits, spoken word) on archive.org; needs `inspect` from a machine that reaches archive.org |
 | [Mailbox Badger Public Domain Drum Samples Vol. 2](https://archive.org/details/mailboxbadgerdrumsamplesvolume2) | CC-BY-3.0 (despite the title) | archive.org, as above; credit Mailbox Badger / Patrick Callan |
-| [VCSL](https://github.com/sgossner/VCSL) | CC0-1.0 | 4 GB repo, no release archive; same, split by family (idiophones, membranophones, …) |
+| [VCSL](https://github.com/sgossner/VCSL) | CC0-1.0 | 4 GB repo, no release archive; better split by family (idiophones, membranophones, …) into release assets here, as VSCO 2 was |
 | [AFR Kick Drum Sample Pack 2024](https://github.com/xyproto/synth/releases) (xyproto/synth) | MIT | tiny (1 MB) generated kicks; fine to add, MIT needs the attribution line |
 
 ## Left out

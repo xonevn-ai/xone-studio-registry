@@ -3,6 +3,7 @@
   "name": "VSCO 2 CE Percussion",
   "author": "Versilian Studios",
   "description": "Orchestral percussion on a General MIDI-style map, timpani, marimba, xylophone, glockenspiel and tubular bells.",
+  "homepage": "https://versilian-studios.com/vsco-community/",
   "source": "https://github.com/sgossner/VSCO-2-CE",
   "license": "CC0-1.0",
   "attribution": "VSCO 2: Community Edition by Versilian Studios / Sam Gossner and Ivy Audio / Simon Dalzell (CC0-1.0)",

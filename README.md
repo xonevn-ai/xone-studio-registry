@@ -13,7 +13,8 @@ one GitHub Pages site, five indexes:
 | Sample projects | `https://xonevn-ai.github.io/xone-studio-registry/projects/index.json` | `projects/packs/<id>.json` | one manifest each; the zip is a release asset here |
 
 The app downloads only these files (cached for a day, used offline). Plug-ins and sample packs
-then download straight from where their authors publish them; skill archives are served from
+then download straight from where their authors publish them (VSCO 2 Community Edition, which has no
+release archive, from a [release here](https://github.com/xonevn-ai/xone-studio-registry/releases/tag/vsco2-ce-1.1.1)); skill archives are served from
 this site (`skills/archives/<id>-<version>.zip`).
 
 **Based on Nota's registries.** Everything here started as a copy of
@@ -182,7 +183,7 @@ Nota (the app's name; devices by their own word) and leaves credit lines alone.
 - **Themes:** your own work. Themes from the Nota registry are CC0-1.0; XONE's themes are
   CC-BY-4.0 (c) XONE and contributors; themes contributed here are CC-BY-4.0 (c) their
   contributors unless the contribution says CC0-1.0 (LICENSE, point 1).
-- Every plug-in and pack keeps its own licence and authors; this repository holds only the
+- Every plug-in and pack keeps its own licence and authors; the git tree holds only the
   manifests, never the files.
 
 ## Licence

@@ -3,6 +3,7 @@
   "name": "VSCO 2 CE Strings",
   "author": "Versilian Studios",
   "description": "Violin, viola and cello sections, solo violin, contrabass and harp: sustained, tremolo, spiccato and pizzicato.",
+  "homepage": "https://versilian-studios.com/vsco-community/",
   "source": "https://github.com/sgossner/VSCO-2-CE",
   "license": "CC0-1.0",
   "attribution": "VSCO 2: Community Edition by Versilian Studios / Sam Gossner and Ivy Audio / Simon Dalzell (CC0-1.0)",
@@ -15,7 +16,7 @@
     "cello",
     "harp"
   ],
-  "notes": "32 SFZ instruments. The -KS ones load their first articulation in Mosaic; use the separate files for the others.",
+  "notes": "32 SFZ instruments. The keyswitch (-KS) ones play only their first articulation in Mosaic; use the separate files for the others.",
   "versions": [
     {
       "version": "1.1.1",

@@ -3,6 +3,7 @@
   "name": "VSCO 2 CE Woodwinds",
   "author": "Versilian Studios",
   "description": "Flute, piccolo, oboe, clarinet and bassoon: sustained, vibrato and staccato.",
+  "homepage": "https://versilian-studios.com/vsco-community/",
   "source": "https://github.com/sgossner/VSCO-2-CE",
   "license": "CC0-1.0",
   "attribution": "VSCO 2: Community Edition by Versilian Studios / Sam Gossner and Ivy Audio / Simon Dalzell (CC0-1.0)",
@@ -15,7 +16,7 @@
     "clarinet",
     "bassoon"
   ],
-  "notes": "16 SFZ instruments. The piccolo sounds an octave above the key, as it is written.",
+  "notes": "16 SFZ instruments. The piccolo sounds an octave above the key, as a real one does. The keyswitch (-KS) ones play only their first articulation in Mosaic; use the separate files.",
   "versions": [
     {
       "version": "1.1.1",
