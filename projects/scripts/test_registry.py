@@ -84,6 +84,20 @@ class Manifests(unittest.TestCase):
         self.bad(lambda m: m.update(extra=1), "unknown")
         self.bad(lambda m: m.pop("terms"), "terms")
         self.bad(lambda m: m.update(cover="http://x/y.png"), "cover")
+        # What XONE Studio itself leaves out (SampleProjectStore.ParseEntry / SafeUrl).
+        self.bad(lambda m: m.update(preview="https://example.com/x.mp3"), "preview")
+        self.bad(lambda m: m.update(cover="https://example.com/y.jpg"), "cover")
+        self.bad(lambda m: m.update(preview=GOOD["preview"].replace("projects-1/", "projects-1/../x/")), "preview")
+        self.bad(lambda m: a(m).update(url=a(m)["url"].replace("projects-1/", "projects-1\\")), "url")
+        self.bad(lambda m: a(m).update(files=10_001), "files")
+        self.bad(lambda m: a(m).update(unpackedSize=4 * 1024 ** 3 + 1), "unpackedSize")
+
+    def test_pages_preview_and_cover_accepted(self):
+        m = copy.deepcopy(GOOD)
+        m.update(preview="https://xonevn-ai.github.io/xone-studio-registry/projects/p.mp3",
+                 cover="https://xonevn-ai.github.io/xone-studio-registry/projects/c.webp")
+        r, _ = self.build(m)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
 
     def test_file_name_is_the_id(self):
         r, _ = self.build(GOOD, name="other")
@@ -96,7 +110,10 @@ class Inspect(unittest.TestCase):
         p = Path(tempfile.mkdtemp()) / "p.zip"
         with zipfile.ZipFile(p, "w") as z:
             for name, data in entries:
-                z.writestr(name, data)
+                # As given: ZipInfo would cut a NUL and, on Windows, turn "\" into "/".
+                info = zipfile.ZipInfo("x/" if name.endswith("/") else "x")
+                info.filename = name
+                z.writestr(info, data)
         return p
 
     def test_good_zip(self):
@@ -109,6 +126,49 @@ class Inspect(unittest.TestCase):
         r = run("inspect", str(self.zip([("song.xone/project.json", "{}"), ("../evil.txt", "x")])))
         self.assertNotEqual(r.returncode, 0)
         self.assertIn("unsafe", r.stdout)
+
+    def refused(self, entries, expect):
+        r = run("inspect", str(self.zip([("song.xone/project.json", "{}"), *entries])))
+        self.assertNotEqual(r.returncode, 0, f"{entries}: accepted")
+        self.assertIn(expect, r.stdout)
+
+    def test_refused_as_the_app_does(self):
+        # Each name XONE Studio's SampleProjectStore.Unsafe refuses after the download.
+        for name in ["song.xone/a\\b.wav", "song.xone/a:b.wav", "song.xone/a\x00.wav", "song.xone//a.wav",
+                     "song.xone/./a.wav", "song.xone/samples./a.wav", "song.xone/a.wav ", "song.xone/a.wav.",
+                     "song.xone/CON", "song.xone/nul.txt", "song.xone/samples/Com1.wav", "song.xone/LPT¹.wav",
+                     "song.xone/CONIN$", "song.xone/aux .wav", "song.xone/prn./x.wav"]:
+            with self.subTest(name=name):
+                self.refused([(name, "x")], "unsafe")
+
+    def test_device_like_names_are_fine(self):
+        r = run("inspect", str(self.zip([("song.xone/project.json", "{}"), ("song.xone/console.wav", "x"),
+                                          ("song.xone/com10.wav", "x"), ("song.xone/CONINX.wav", "x")])))
+        self.assertEqual(r.returncode, 0, r.stdout)
+
+    def test_two_roots_refused(self):
+        self.refused([("other.xone/a.wav", "x")], "one ASCII folder")
+
+    def test_twice_refused(self):
+        self.refused([("song.xone/a.wav", "x"), ("song.xone/A.WAV", "y")], "twice")
+
+    def test_too_many_entries_refused(self):
+        self.refused([(f"song.xone/d{i}/", "") for i in range(10_000)], "entries")
+
+    def test_link_refused(self):
+        p = self.zip([("song.xone/project.json", "{}")])
+        with zipfile.ZipFile(p, "a") as z:
+            info = zipfile.ZipInfo("song.xone/link")
+            info.external_attr = (0o120777 << 16)
+            z.writestr(info, "/etc/passwd")
+        r = run("inspect", str(p))
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("link", r.stdout)
+
+    def test_no_project_refused(self):
+        r = run("inspect", str(self.zip([("song.xone/a.wav", "x")])))
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("project.json", r.stdout)
 
 
 if __name__ == "__main__":

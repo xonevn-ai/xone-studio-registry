@@ -36,9 +36,13 @@ SEMVER_RE = re.compile(r"^\d+\.\d+\.\d+$")
 # in every zip tool, and a XONE Studio project (.xone).
 ROOT_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,63}\.xone$")
 # Large files live on this repository's releases: a release asset never changes under its URL.
-ASSET_RE = re.compile(r"^https://github\.com/xonevn-ai/xone-studio-registry/releases/download/[^/?#]+/[^/?#]+\.zip$")
-PREVIEW_RE = re.compile(r"^https://[^\s?#]+\.mp3$")
-COVER_RE = re.compile(r"^https://[^\s?#]+\.(jpg|jpeg|png|webp)$")
+ASSET_RE = re.compile(r"^https://github\.com/xonevn-ai/xone-studio-registry/releases/download/[^/?#\\]+/[^/?#\\]+\.zip$")
+# XONE Studio shows a preview or cover only from this repository's releases or its Pages site
+# (SampleProjectStore.SafeUrl); anywhere else it is left out of the list.
+_OURS = r"^https://(github\.com/xonevn-ai/xone-studio-registry/releases/download/|xonevn-ai\.github\.io/xone-studio-registry/)"
+# No "..": the app refuses a URL that climbs out of its folder.
+PREVIEW_RE = re.compile(_OURS + r"(?!.*\.\.)[^\s?#\\]+\.mp3$")
+COVER_RE = re.compile(_OURS + r"(?!.*\.\.)[^\s?#\\]+\.(jpg|jpeg|png|webp)$")
 KEY_RE = re.compile(r"^[A-G](#|b)? (major|minor)$")
 LANGS = ("en", "vi")
 FIELDS = {"id", "title", "artist", "genre", "bpm", "key", "description", "terms", "preview", "cover",
@@ -47,6 +51,12 @@ REQUIRED = FIELDS - {"cover"}
 ASSET_FIELDS = {"url", "sha256", "size", "root", "files", "unpackedSize"}
 # What one project may weigh: a song with its stems is ~150 MB; more than this is a mistake.
 MAX_SIZE = 2 * 1024 ** 3
+# The app's own limits (SampleProjectStore): a zip over them is refused after it has been downloaded.
+MAX_UNPACKED = 4 * 1024 ** 3
+MAX_ENTRIES = 10_000   # folders included
+# Devices to Windows, as a file or folder name with or without an extension (ContentPaths.Reserved).
+RESERVED = {"CON", "PRN", "AUX", "NUL", *(f"COM{i}" for i in range(10)), *(f"LPT{i}" for i in range(10)),
+            "COM¹", "COM²", "COM³", "LPT¹", "LPT²", "LPT³", "CONIN$", "CONOUT$"}
 
 
 def load_manifests(packs: Path) -> list[tuple[Path, dict]]:
@@ -135,8 +145,10 @@ def validate_manifest(path: Path, m: dict) -> list[str]:
                 err(f"{ver}: {key} must be a positive integer")
         if isinstance(a["size"], int) and a["size"] > MAX_SIZE:
             err(f"{ver}: size is over {MAX_SIZE} bytes")
-        if isinstance(a["unpackedSize"], int) and a["unpackedSize"] > MAX_SIZE * 2:
-            err(f"{ver}: unpackedSize is over {MAX_SIZE * 2} bytes")
+        if isinstance(a["unpackedSize"], int) and a["unpackedSize"] > MAX_UNPACKED:
+            err(f"{ver}: unpackedSize is over {MAX_UNPACKED} bytes")
+        if isinstance(a["files"], int) and a["files"] > MAX_ENTRIES:
+            err(f"{ver}: files is over {MAX_ENTRIES}")
         if not isinstance(a["root"], str) or not ROOT_RE.match(a["root"]):
             err(f"{ver}: root must be the project folder at the top of the zip, ASCII, ending in .xone")
     order = [tuple(int(x) for x in v["version"].split(".")) for v in versions
@@ -200,9 +212,21 @@ def _html(packs: list[dict]) -> str:
             f"<table><tr><th>Song</th><th>Artist</th><th>Genre</th><th>BPM</th><th>Key</th><th>Download</th></tr>{rows}</table>\n")
 
 
-def _unsafe(name: str) -> bool:
-    rel = name.replace("\\", "/")
-    return rel.startswith("/") or ":" in rel or ".." in rel.split("/")
+def _unsafe(name: str, prefix: str) -> str | None:
+    """Why XONE Studio would refuse a zip entry's name (SampleProjectStore.Unsafe), or None."""
+    if not name.startswith(prefix):
+        return f"not under {prefix}"
+    if "\\" in name or ":" in name or "\0" in name:
+        return "backslash, colon or NUL in the name"
+    for part in name.rstrip("/").split("/"):
+        if part in ("", ".", ".."):
+            return "empty, '.' or '..' part"
+        if part.endswith((".", " ")):
+            return "a part ends in '.' or a space (Windows drops it)"
+        bare = part.rstrip(" .")
+        if bare.split(".", 1)[0].rstrip(" ").upper() in RESERVED:
+            return f"'{part}' is a device name on Windows"
+    return None
 
 
 def cmd_inspect(args) -> int:
@@ -213,29 +237,50 @@ def cmd_inspect(args) -> int:
         for chunk in iter(lambda: f.read(1 << 20), b""):
             h.update(chunk)
     files = unpacked = 0
-    roots = set()
     with zipfile.ZipFile(path) as z:
-        for info in z.infolist():
-            if _unsafe(info.filename):
-                print(f"error: unsafe path {info.filename!r}")
+        infos = z.infolist()
+        # The name as stored: zipfile cuts it at a NUL and, on Windows, turns "\" into "/" (ZipInfo).
+        names = [i.orig_filename for i in infos]
+        for name in names:
+            why = _unsafe(name, "")
+            if why:
+                print(f"error: unsafe path {name!r}: {why}")
+                return 1
+        roots = {n.split("/")[0] for n in names}
+        if len(roots) != 1 or not ROOT_RE.match(next(iter(roots))):
+            print(f"error: the zip must hold one ASCII folder ending in .xone, not {sorted(roots)}")
+            return 1
+        root = next(iter(roots))
+        if len(infos) > MAX_ENTRIES:
+            print(f"error: {len(infos)} entries, folders included; XONE Studio takes at most {MAX_ENTRIES}")
+            return 1
+        seen = set()
+        for info, name in zip(infos, names):
+            why = _unsafe(name, root + "/")
+            if why:
+                print(f"error: unsafe path {name!r}: {why}")
                 return 1
             if stat.S_ISLNK(info.external_attr >> 16):
-                print(f"error: link {info.filename!r}")
+                print(f"error: link {name!r}")
                 return 1
-            roots.add(info.filename.replace("\\", "/").split("/")[0])
+            # Twice, or twice but for case (one file on Windows and macOS): the second can't be written.
+            key = name.rstrip("/").casefold()
+            if key in seen and not info.is_dir():
+                print(f"error: {name!r} is in the zip twice (case aside)")
+                return 1
+            seen.add(key)
             if not info.is_dir():
                 files += 1
                 unpacked += info.file_size
-    if len(roots) != 1 or not ROOT_RE.match(next(iter(roots))):
-        print(f"error: the zip must hold one ASCII folder ending in .xone, not {sorted(roots)}")
-        return 1
-    root = next(iter(roots))
-    with zipfile.ZipFile(path) as z:
         if f"{root}/project.json" not in z.namelist():
             print(f"error: {root}/project.json is missing")
             return 1
+    size = path.stat().st_size
+    if size > MAX_SIZE or unpacked > MAX_UNPACKED:
+        print(f"error: {size} bytes zipped, {unpacked} unpacked; XONE Studio takes at most {MAX_SIZE} and {MAX_UNPACKED}")
+        return 1
     print(json.dumps({"url": f"https://github.com/xonevn-ai/xone-studio-registry/releases/download/<tag>/{path.name}",
-                      "sha256": h.hexdigest(), "size": path.stat().st_size, "root": root,
+                      "sha256": h.hexdigest(), "size": size, "root": root,
                       "files": files, "unpackedSize": unpacked}, indent=2))
     return 0
 
