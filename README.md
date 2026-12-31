@@ -1,7 +1,8 @@
 # XONE Studio registry
 
 Themes, skills, sample packs and plug-ins that [XONE Studio](https://github.com/xonevn-ai) installs
-from **Settings ▸ Downloads**. One repository, one GitHub Pages site, four indexes:
+from **Settings ▸ Downloads**, and the sample projects of **File ▸ Sample projects**. One repository,
+one GitHub Pages site, five indexes:
 
 | Kind | Index XONE Studio reads | Source in this repo | Entries |
 |---|---|---|---|
@@ -9,6 +10,7 @@ from **Settings ▸ Downloads**. One repository, one GitHub Pages site, four ind
 | Skills | `https://xonevn-ai.github.io/xone-studio-registry/skills/index.json` | `skills/<kind>/<id>/SKILL.md` | one folder each |
 | Sample packs | `https://xonevn-ai.github.io/xone-studio-registry/samples/index.json` | `samples/packs/<id>.json` | one manifest each |
 | Plug-ins | `https://xonevn-ai.github.io/xone-studio-registry/plugins/index.json` | `plugins/plugins/<id>.json` | one manifest each |
+| Sample projects | `https://xonevn-ai.github.io/xone-studio-registry/projects/index.json` | `projects/packs/<id>.json` | one manifest each; the zip is a release asset here |
 
 The app downloads only these files (cached for a day, used offline). Plug-ins and sample packs
 then download straight from where their authors publish them; skill archives are served from
@@ -133,6 +135,20 @@ architecture (`macos-<cpu>` before `macos-universal`); each asset has `url`, `sh
 `archive` (zip|tar|dmg|pkg|deb, else taken from the URL; `.dmg`/`.pkg` only on macOS), optional
 `inner` (a nested archive, e.g. a `.pkg` in a `.dmg`) and `bundles` (the `.vst3` paths to copy).
 Installers (`.exe`, `.msi`) are never run, so a platform that only ships one has no asset.
+
+### projects/index.json
+
+`{"projects": [manifest…]}` — a sample project is a song from XONE's catalogue as a XONE Studio
+project with its stems (~150 MB). A manifest is `id`, `title` and `description` and `terms` (each
+`{"en": …, "vi": …}`; the app shows the interface language; `terms` say what the user may do with the
+song), `artist`, `genre`, `bpm`, `key` (`G major`, `F# minor`), `preview` (an https `.mp3`), optional
+`cover` (an https image), `minAppVersion` (older apps show the entry but don't download it) and
+`versions` newest first. The app downloads `versions[0].asset`: `url` (a `.zip` attached to a release
+of this repository: git can't hold files over 100 MB), `sha256`, `size`, `root` (the one folder at
+the top of the zip, ASCII, ending in `.xone`, with `project.json` in it), `files` and `unpackedSize`
+(every file in the zip and their total bytes; the app refuses a zip that holds more, links, or paths
+outside `root`). `python3 projects/scripts/registry.py inspect <zip>` prints the asset block.
+The list is empty until a song is cleared for public release.
 
 ## Adding an entry
 

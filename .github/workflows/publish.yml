@@ -1,5 +1,5 @@
 # Builds the four indexes from main and publishes them on GitHub Pages — what XONE Studio reads:
-#   https://xonevn-ai.github.io/xone-studio-registry/{themes,skills,samples,plugins}/index.json
+#   https://xonevn-ai.github.io/xone-studio-registry/{themes,skills,samples,plugins,projects}/index.json
 # One-time setup: Settings → Pages → Source: "GitHub Actions".
 # Actions are pinned to the commit of a release tag (checked with
 # `gh api repos/<owner>/<repo>/git/ref/tags/<tag>`); the build needs only Python's standard library.

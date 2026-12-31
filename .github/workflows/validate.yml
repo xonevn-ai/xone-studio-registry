@@ -39,6 +39,10 @@ jobs:
           python3 -m unittest discover -s plugins/scripts
           python3 plugins/scripts/registry.py validate
           python3 samples/scripts/registry.py validate
+      - name: Sample projects
+        run: |
+          python3 -m unittest discover -s projects/scripts
+          python3 projects/scripts/registry.py validate
       - name: Verify changed plug-ins and packs
         run: |
           base="${{ github.event.pull_request.base.sha || github.event.before }}"

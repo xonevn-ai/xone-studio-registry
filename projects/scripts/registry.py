@@ -1,0 +1,261 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 XONE and contributors.
+"""XONE Studio sample projects tool (stdlib only).
+
+A sample project is a real song from XONE's catalogue, as a XONE Studio project (song.xone/ with its
+stems), zipped and attached to a GitHub release of xonevn-ai/xone-studio-registry: git can't hold
+files over 100 MB, so only the manifest lives in projects/packs/<id>.json.
+
+  validate [--packs DIR]             static checks on every manifest
+  build [--out DIR] [--packs DIR]    write DIR/index.json (what XONE Studio reads)
+  inspect FILE                       hash + list one zip and print a draft "asset" block
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import hashlib
+import json
+import re
+import stat
+import sys
+import zipfile
+from html import escape
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PACKS = ROOT / "packs"
+
+SCHEMA_VERSION = 1
+ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{1,48}[a-z0-9]$")
+SHA_RE = re.compile(r"^[0-9a-f]{64}$")
+SEMVER_RE = re.compile(r"^\d+\.\d+\.\d+$")
+# The project folder at the top of the zip: ASCII, so that it is the same name on every system and
+# in every zip tool, and a XONE Studio project (.xone).
+ROOT_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,63}\.xone$")
+# Large files live on this repository's releases: a release asset never changes under its URL.
+ASSET_RE = re.compile(r"^https://github\.com/xonevn-ai/xone-studio-registry/releases/download/[^/?#]+/[^/?#]+\.zip$")
+PREVIEW_RE = re.compile(r"^https://[^\s?#]+\.mp3$")
+COVER_RE = re.compile(r"^https://[^\s?#]+\.(jpg|jpeg|png|webp)$")
+KEY_RE = re.compile(r"^[A-G](#|b)? (major|minor)$")
+LANGS = ("en", "vi")
+FIELDS = {"id", "title", "artist", "genre", "bpm", "key", "description", "terms", "preview", "cover",
+          "minAppVersion", "versions"}
+REQUIRED = FIELDS - {"cover"}
+ASSET_FIELDS = {"url", "sha256", "size", "root", "files", "unpackedSize"}
+# What one project may weigh: a song with its stems is ~150 MB; more than this is a mistake.
+MAX_SIZE = 2 * 1024 ** 3
+
+
+def load_manifests(packs: Path) -> list[tuple[Path, dict]]:
+    out = []
+    for p in sorted(packs.glob("*.json")):
+        with p.open(encoding="utf-8") as f:
+            out.append((p, json.load(f)))
+    return out
+
+
+def _text(m: dict, key: str, limit: int, err) -> None:
+    v = m.get(key)
+    if not isinstance(v, dict) or set(v) != set(LANGS):
+        err(f"{key} must be {{\"en\": …, \"vi\": …}}")
+        return
+    for lang in LANGS:
+        if not isinstance(v[lang], str) or not v[lang].strip():
+            err(f"{key}.{lang} must be a non-empty text")
+        elif len(v[lang]) > limit:
+            err(f"{key}.{lang} must be at most {limit} characters")
+
+
+def validate_manifest(path: Path, m: dict) -> list[str]:
+    errs: list[str] = []
+
+    def err(msg: str) -> None:
+        errs.append(f"{path.name}: {msg}")
+
+    if not isinstance(m, dict):
+        return [f"{path.name}: must be a JSON object"]
+    for key in sorted(REQUIRED):
+        if key not in m:
+            err(f"missing '{key}'")
+    unknown = set(m) - FIELDS
+    if unknown:
+        err(f"unknown field(s) {sorted(unknown)}")
+    if errs:
+        return errs
+
+    if not isinstance(m["id"], str) or not ID_RE.match(m["id"]):
+        err(f"id '{m['id']}' must be lowercase letters, digits and dashes")
+    elif path.stem != m["id"]:
+        err(f"file name must be '{m['id']}.json'")
+    _text(m, "title", 80, err)
+    _text(m, "description", 300, err)
+    _text(m, "terms", 600, err)
+    for key, limit in (("artist", 80), ("genre", 40)):
+        if not isinstance(m[key], str) or not m[key].strip() or len(m[key]) > limit:
+            err(f"{key} must be a non-empty text of at most {limit} characters")
+    if not (isinstance(m["bpm"], (int, float)) and not isinstance(m["bpm"], bool) and 20 <= m["bpm"] <= 400):
+        err("bpm must be a number between 20 and 400")
+    if not isinstance(m["key"], str) or not KEY_RE.match(m["key"]):
+        err("key must read like 'G major' or 'F# minor'")
+    if not isinstance(m["preview"], str) or not PREVIEW_RE.match(m["preview"]):
+        err("preview must be an https URL of an .mp3")
+    if "cover" in m and (not isinstance(m["cover"], str) or not COVER_RE.match(m["cover"])):
+        err("cover must be an https URL of a .jpg, .png or .webp")
+    if not isinstance(m["minAppVersion"], str) or not SEMVER_RE.match(m["minAppVersion"]):
+        err("minAppVersion must be MAJOR.MINOR.PATCH")
+
+    versions = m["versions"]
+    if not isinstance(versions, list) or not versions:
+        err("versions must be a non-empty list, newest first")
+        return errs
+    seen = set()
+    for v in versions:
+        ver = v.get("version") if isinstance(v, dict) else None
+        if not isinstance(ver, str) or not SEMVER_RE.match(ver) or ver in seen:
+            err(f"version '{ver}' must be MAJOR.MINOR.PATCH and appear once")
+        seen.add(ver)
+        a = v.get("asset") if isinstance(v, dict) else None
+        if not isinstance(a, dict):
+            err(f"{ver}: missing 'asset'")
+            continue
+        if set(v) - {"version", "asset"}:
+            err(f"{ver}: unknown field(s) {sorted(set(v) - {'version', 'asset'})}")
+        if set(a) != ASSET_FIELDS:
+            err(f"{ver}: asset must have exactly {sorted(ASSET_FIELDS)}")
+            continue
+        if not isinstance(a["url"], str) or not ASSET_RE.match(a["url"]):
+            err(f"{ver}: url must be a .zip attached to a release of xonevn-ai/xone-studio-registry")
+        if not isinstance(a["sha256"], str) or not SHA_RE.match(a["sha256"]):
+            err(f"{ver}: sha256 must be 64 lowercase hex chars")
+        for key in ("size", "files", "unpackedSize"):
+            if not isinstance(a[key], int) or isinstance(a[key], bool) or a[key] <= 0:
+                err(f"{ver}: {key} must be a positive integer")
+        if isinstance(a["size"], int) and a["size"] > MAX_SIZE:
+            err(f"{ver}: size is over {MAX_SIZE} bytes")
+        if isinstance(a["unpackedSize"], int) and a["unpackedSize"] > MAX_SIZE * 2:
+            err(f"{ver}: unpackedSize is over {MAX_SIZE * 2} bytes")
+        if not isinstance(a["root"], str) or not ROOT_RE.match(a["root"]):
+            err(f"{ver}: root must be the project folder at the top of the zip, ASCII, ending in .xone")
+    order = [tuple(int(x) for x in v["version"].split(".")) for v in versions
+             if isinstance(v, dict) and isinstance(v.get("version"), str) and SEMVER_RE.match(v["version"])]
+    if order != sorted(order, reverse=True):
+        err("versions must be newest first")
+    return errs
+
+
+def validate_all(packs: Path) -> tuple[list[dict], list[str]]:
+    manifests = load_manifests(packs)
+    errs: list[str] = []
+    ids = set()
+    for path, m in manifests:
+        errs += validate_manifest(path, m)
+        if isinstance(m, dict):
+            if m.get("id") in ids:
+                errs.append(f"{path.name}: duplicate id")
+            ids.add(m.get("id"))
+    return [m for _, m in manifests], errs
+
+
+def cmd_validate(args) -> int:
+    packs, errs = validate_all(Path(args.packs))
+    for e in errs:
+        print("error:", e)
+    print(f"{len(packs)} sample project(s), {len(errs)} error(s)")
+    return 1 if errs else 0
+
+
+def cmd_build(args) -> int:
+    packs, errs = validate_all(Path(args.packs))
+    for e in errs:
+        print("error:", e)
+    if errs:
+        return 1
+    packs.sort(key=lambda m: m["title"]["en"].lower())
+    index = {
+        "schema": SCHEMA_VERSION,
+        "generated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "projects": packs,
+    }
+    out = Path(args.out)
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "index.json").write_text(json.dumps(index, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    (out / "index.html").write_text(_html(packs), encoding="utf-8")
+    print(f"wrote {out / 'index.json'} ({len(packs)} sample projects)")
+    return 0
+
+
+def _html(packs: list[dict]) -> str:
+    rows = "\n".join(
+        f"<tr><td>{escape(m['title']['en'])}</td><td>{escape(m['artist'])}</td><td>{escape(m['genre'])}</td>"
+        f"<td>{m['bpm']}</td><td>{escape(m['key'])}</td>"
+        f"<td>{m['versions'][0]['asset']['size'] / 1e6:.0f} MB</td></tr>"
+        for m in packs) or "<tr><td colspan=6>None yet.</td></tr>"
+    return ("<!doctype html><meta charset=utf-8><title>XONE Studio sample projects</title>"
+            "<style>body{font:14px system-ui;margin:2em}td,th{padding:4px 10px;text-align:left}</style>"
+            "<h1>XONE Studio sample projects</h1><p>Songs from XONE's catalogue as XONE Studio projects, "
+            "downloaded from File ▸ Sample projects. Machine-readable: <a href='index.json'>index.json</a>.</p>"
+            f"<table><tr><th>Song</th><th>Artist</th><th>Genre</th><th>BPM</th><th>Key</th><th>Download</th></tr>{rows}</table>\n")
+
+
+def _unsafe(name: str) -> bool:
+    rel = name.replace("\\", "/")
+    return rel.startswith("/") or ":" in rel or ".." in rel.split("/")
+
+
+def cmd_inspect(args) -> int:
+    """Hashes a zip and checks it the way XONE Studio unpacks it; prints the asset block."""
+    path = Path(args.file)
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    files = unpacked = 0
+    roots = set()
+    with zipfile.ZipFile(path) as z:
+        for info in z.infolist():
+            if _unsafe(info.filename):
+                print(f"error: unsafe path {info.filename!r}")
+                return 1
+            if stat.S_ISLNK(info.external_attr >> 16):
+                print(f"error: link {info.filename!r}")
+                return 1
+            roots.add(info.filename.replace("\\", "/").split("/")[0])
+            if not info.is_dir():
+                files += 1
+                unpacked += info.file_size
+    if len(roots) != 1 or not ROOT_RE.match(next(iter(roots))):
+        print(f"error: the zip must hold one ASCII folder ending in .xone, not {sorted(roots)}")
+        return 1
+    root = next(iter(roots))
+    with zipfile.ZipFile(path) as z:
+        if f"{root}/project.json" not in z.namelist():
+            print(f"error: {root}/project.json is missing")
+            return 1
+    print(json.dumps({"url": f"https://github.com/xonevn-ai/xone-studio-registry/releases/download/<tag>/{path.name}",
+                      "sha256": h.hexdigest(), "size": path.stat().st_size, "root": root,
+                      "files": files, "unpackedSize": unpacked}, indent=2))
+    return 0
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    v = sub.add_parser("validate")
+    v.add_argument("--packs", default=str(PACKS))
+    v.set_defaults(func=cmd_validate)
+    b = sub.add_parser("build")
+    b.add_argument("--out", default=str(ROOT.parent / "dist" / "projects"))
+    b.add_argument("--packs", default=str(PACKS))
+    b.set_defaults(func=cmd_build)
+    i = sub.add_parser("inspect")
+    i.add_argument("file")
+    i.set_defaults(func=cmd_inspect)
+    args = ap.parse_args()
+    return args.func(args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

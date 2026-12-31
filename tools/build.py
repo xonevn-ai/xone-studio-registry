@@ -7,6 +7,7 @@
     dist/skills/index.json     (+ archives/<id>-<version>.zip)
     dist/samples/index.json    (+ index.html)
     dist/plugins/index.json    (+ index.html)
+    dist/projects/index.json   (+ index.html; the zips are release assets of this repository)
     dist/index.html
 
     python3 tools/build.py [--out dist] [--base-url https://xonevn-ai.github.io/xone-studio-registry]
@@ -43,6 +44,7 @@ def main():
         ("skills/tools/publish.py", "build", "--out", os.path.join(out, "skills"), "--base-url", f"{base}/skills/archives"),
         ("samples/scripts/registry.py", "build", "--out", os.path.join(out, "samples")),
         ("plugins/scripts/registry.py", "build", "--out", os.path.join(out, "plugins")),
+        ("projects/scripts/registry.py", "build", "--out", os.path.join(out, "projects")),
     ]
     for step in steps:
         if run(*step) != 0:
@@ -50,7 +52,7 @@ def main():
             return 1
 
     counts = {}
-    for kind, key in (("themes", "themes"), ("skills", "skills"), ("samples", "packs"), ("plugins", "plugins")):
+    for kind, key in (("themes", "themes"), ("skills", "skills"), ("samples", "packs"), ("plugins", "plugins"), ("projects", "projects")):
         with open(os.path.join(out, kind, "index.json"), encoding="utf-8") as f:
             counts[kind] = len(json.load(f)[key])
     rows = "".join(f"<li><a href='{k}/index.json'>{k}/index.json</a> — {n}</li>" for k, n in counts.items())
@@ -60,7 +62,8 @@ def main():
                 "<style>body{font:15px system-ui;margin:2em;max-width:44em}</style>"
                 "<h1>XONE Studio registry</h1>"
                 "<p>Themes, skills, sample packs and plug-ins that XONE Studio installs from "
-                "Settings ▸ Downloads. XONE Studio reads only these files.</p>"
+                "Settings ▸ Downloads, and the sample projects of File ▸ Sample projects. "
+                "XONE Studio reads only these files.</p>"
                 f"<ul>{rows}</ul>"
                 "<p>Based on the Nota registries by the Nota DAW Team and contributors "
                 "(nota-daw/nota-themes-registry, nota-skill-registry, nota-samples-registry, "
