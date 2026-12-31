@@ -9,8 +9,8 @@
   "bpm": 140,
   "key": "A minor",
   "description": {
-    "en": "A full festival dance track with 7 stems in named sections and a bar-by-bar tempo map (138→144 BPM), plus the beat and harmony rebuilt in MIDI to edit note by note. Mixed with built-in devices only. AI-assisted.",
-    "vi": "Bài dance lễ hội đầy đủ với 7 stem chia theo đoạn và bản đồ nhịp từng ô nhịp (138→144 BPM), kèm beat và hoà âm dựng lại bằng MIDI để sửa từng nốt. Mix chỉ bằng thiết bị có sẵn. Có AI hỗ trợ trong quy trình."
+    "en": "A full festival dance track with 7 stems with named section markers and a bar-by-bar tempo map (138→144 BPM), plus the beat and harmony rebuilt in MIDI to edit note by note. Mixed with built-in devices only. AI-assisted.",
+    "vi": "Bài dance lễ hội đầy đủ với 7 stem kèm marker đặt tên theo đoạn và bản đồ nhịp từng ô nhịp (138→144 BPM), kèm beat và hoà âm dựng lại bằng MIDI để sửa từng nốt. Mix chỉ bằng thiết bị có sẵn. Có AI hỗ trợ trong quy trình."
   },
   "terms": {
     "en": "For learning and trying out in XONE Studio only. No redistribution, no commercial use. © XONE.",
