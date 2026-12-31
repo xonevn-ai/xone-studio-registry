@@ -43,5 +43,10 @@ plug-in's or sample pack's `license`), that licence applies to it.
    plug-ins; CC0, CC-BY, CC-BY-SA, Unlicense or MIT for sample packs). Those terms come from
    the authors, not from this repository.
 
+6. Sample projects: all rights reserved
+   The songs, stems, MIDI, project files, their README, previews and covers released for
+   projects/ are (c) XONE. They are not licensed under CC-BY-4.0, MIT or any other licence
+   here; only the `terms` in projects/packs/<id>.json apply.
+
 The names XONE and XONE Studio and their logos are trademarks of XONE and are not covered by
 any of these licences.

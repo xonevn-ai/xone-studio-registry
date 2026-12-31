@@ -1,0 +1,35 @@
+{
+  "id": "trai-tim-con-goi-ten-nhau",
+  "title": {
+    "en": "Trái Tim Còn Gọi Tên Nhau",
+    "vi": "Trái Tim Còn Gọi Tên Nhau"
+  },
+  "artist": "An Kha",
+  "genre": "Lo-fi ballad",
+  "bpm": 92,
+  "key": "A minor",
+  "description": {
+    "en": "A full song with 9 stems in named sections, plus the same arrangement as a MIDI band you can edit note by note. Mixed with built-in devices only. AI-assisted.",
+    "vi": "Bài hát đầy đủ với 9 stem chia theo đoạn, kèm ban nhạc MIDI của chính bài này để sửa từng nốt. Mix chỉ bằng thiết bị có sẵn. Có AI hỗ trợ trong quy trình."
+  },
+  "terms": {
+    "en": "For learning and trying out in XONE Studio only. No redistribution, no commercial use. © XONE.",
+    "vi": "Chỉ dùng để học và thử trong XONE Studio. Không phát hành lại, không dùng thương mại. © XONE."
+  },
+  "preview": "https://github.com/xonevn-ai/xone-studio-registry/releases/download/trai-tim-con-goi-ten-nhau-3.0.0/Trai-Tim-Con-Goi-Ten-Nhau_v3_preview.mp3",
+  "cover": "https://github.com/xonevn-ai/xone-studio-registry/releases/download/trai-tim-con-goi-ten-nhau-3.0.0/Trai-Tim-Con-Goi-Ten-Nhau_cover.jpg",
+  "minAppVersion": "0.1.0",
+  "versions": [
+    {
+      "version": "3.0.0",
+      "asset": {
+        "url": "https://github.com/xonevn-ai/xone-studio-registry/releases/download/trai-tim-con-goi-ten-nhau-3.0.0/Trai-Tim-Con-Goi-Ten-Nhau_v3.zip",
+        "sha256": "24743b31975b3936d6aef88e74f0c14f659d2f0651b3801279fac8a91a5aaf2a",
+        "size": 59002240,
+        "root": "Trai-Tim-Con-Goi-Ten-Nhau.xone",
+        "files": 23,
+        "unpackedSize": 61842442
+      }
+    }
+  ]
+}
