@@ -29,21 +29,21 @@ ROOT = Path(__file__).resolve().parent.parent
 PACKS = ROOT / "packs"
 
 SCHEMA_VERSION = 1
-ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{1,48}[a-z0-9]$")
-SHA_RE = re.compile(r"^[0-9a-f]{64}$")
-SEMVER_RE = re.compile(r"^\d+\.\d+\.\d+$")
+ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{1,48}[a-z0-9]\Z")
+SHA_RE = re.compile(r"^[0-9a-f]{64}\Z")
+SEMVER_RE = re.compile(r"^[0-9]{1,9}\.[0-9]{1,9}\.[0-9]{1,9}\Z")   # as SampleProjectSizes.Parse
 # The project folder at the top of the zip: ASCII, so that it is the same name on every system and
 # in every zip tool, and a XONE Studio project (.xone).
-ROOT_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,63}\.xone$")
+ROOT_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,63}\.xone\Z")
 # Large files live on this repository's releases: a release asset never changes under its URL.
-ASSET_RE = re.compile(r"^https://github\.com/xonevn-ai/xone-studio-registry/releases/download/[^/?#\\]+/[^/?#\\]+\.zip$")
+ASSET_RE = re.compile(r"^https://github\.com/xonevn-ai/xone-studio-registry/releases/download/[^/?#\\]+/[^/?#\\]+\.zip\Z")
 # XONE Studio shows a preview or cover only from this repository's releases or its Pages site
 # (SampleProjectStore.SafeUrl); anywhere else it is left out of the list.
 _OURS = r"^https://(github\.com/xonevn-ai/xone-studio-registry/releases/download/|xonevn-ai\.github\.io/xone-studio-registry/)"
 # No "..": the app refuses a URL that climbs out of its folder.
-PREVIEW_RE = re.compile(_OURS + r"(?!.*\.\.)[^\s?#\\]+\.mp3$")
-COVER_RE = re.compile(_OURS + r"(?!.*\.\.)[^\s?#\\]+\.(jpg|jpeg|png|webp)$")
-KEY_RE = re.compile(r"^[A-G](#|b)? (major|minor)$")
+PREVIEW_RE = re.compile(_OURS + r"(?!.*\.\.)[^\s?#\\]+\.mp3\Z")
+COVER_RE = re.compile(_OURS + r"(?!.*\.\.)[^\s?#\\]+\.(jpg|jpeg|png|webp)\Z")
+KEY_RE = re.compile(r"^[A-G](#|b)? (major|minor)\Z")
 LANGS = ("en", "vi")
 FIELDS = {"id", "title", "artist", "genre", "bpm", "key", "description", "terms", "preview", "cover",
           "minAppVersion", "versions"}
@@ -218,13 +218,15 @@ def _unsafe(name: str, prefix: str) -> str | None:
         return f"not under {prefix}"
     if "\\" in name or ":" in name or "\0" in name:
         return "backslash, colon or NUL in the name"
+    # Not in a file name on Windows: the app's unpacking fails there, with an error of the system's.
+    if any(c in '<>"|?*' or ord(c) < 32 for c in name):
+        return "a character Windows doesn't take in a file name (<>\"|?* or a control character)"
     for part in name.rstrip("/").split("/"):
         if part in ("", ".", ".."):
             return "empty, '.' or '..' part"
         if part.endswith((".", " ")):
             return "a part ends in '.' or a space (Windows drops it)"
-        bare = part.rstrip(" .")
-        if bare.split(".", 1)[0].rstrip(" ").upper() in RESERVED:
+        if part.split(".", 1)[0].rstrip(" ").upper() in RESERVED:
             return f"'{part}' is a device name on Windows"
     return None
 
@@ -254,7 +256,7 @@ def cmd_inspect(args) -> int:
         if len(infos) > MAX_ENTRIES:
             print(f"error: {len(infos)} entries, folders included; XONE Studio takes at most {MAX_ENTRIES}")
             return 1
-        seen = set()
+        seen, folders = set(), set()
         for info, name in zip(infos, names):
             why = _unsafe(name, root + "/")
             if why:
@@ -263,19 +265,39 @@ def cmd_inspect(args) -> int:
             if stat.S_ISLNK(info.external_attr >> 16):
                 print(f"error: link {name!r}")
                 return 1
+            # .NET opens only stored and deflated entries, and none that are encrypted.
+            if info.compress_type not in (zipfile.ZIP_STORED, zipfile.ZIP_DEFLATED) or info.flag_bits & 1:
+                print(f"error: {name!r} is encrypted or compressed in a way XONE Studio can't open (use deflate)")
+                return 1
+            # Without the UTF-8 flag Python reads a name as cp437 and .NET as UTF-8: they'd see different names.
+            if not name.isascii() and not info.flag_bits & 0x800:
+                print(f"error: {name!r} is not ASCII and the zip doesn't mark it as UTF-8")
+                return 1
             # Twice, or twice but for case (one file on Windows and macOS): the second can't be written.
-            key = name.rstrip("/").casefold()
-            if key in seen and not info.is_dir():
+            # Letter by letter, as the file system compares (casefold would make "ß" one with "ss").
+            key = "".join(c.upper() if len(c.upper()) == 1 else c for c in name.rstrip("/"))
+            parts = key.split("/")
+            folders.update("/".join(parts[:i]) for i in range(1, len(parts)))
+            if info.is_dir():
+                folders.add(key)
+                continue
+            if key in seen:
                 print(f"error: {name!r} is in the zip twice (case aside)")
                 return 1
             seen.add(key)
-            if not info.is_dir():
-                files += 1
-                unpacked += info.file_size
+            files += 1
+            unpacked += info.file_size
+        # A file where a folder of the same name has to be (a, a/b.wav): one of them can't be made.
+        if clash := sorted(seen & folders):
+            print(f"error: {clash[0]!r} is both a file and a folder")
+            return 1
         if f"{root}/project.json" not in z.namelist():
             print(f"error: {root}/project.json is missing")
             return 1
     size = path.stat().st_size
+    if unpacked == 0:
+        print("error: nothing to unpack: XONE Studio leaves out an entry whose unpackedSize is 0")
+        return 1
     if size > MAX_SIZE or unpacked > MAX_UNPACKED:
         print(f"error: {size} bytes zipped, {unpacked} unpacked; XONE Studio takes at most {MAX_SIZE} and {MAX_UNPACKED}")
         return 1

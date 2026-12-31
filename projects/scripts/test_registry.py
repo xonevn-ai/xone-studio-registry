@@ -88,7 +88,13 @@ class Manifests(unittest.TestCase):
         self.bad(lambda m: m.update(preview="https://example.com/x.mp3"), "preview")
         self.bad(lambda m: m.update(cover="https://example.com/y.jpg"), "cover")
         self.bad(lambda m: m.update(preview=GOOD["preview"].replace("projects-1/", "projects-1/../x/")), "preview")
-        self.bad(lambda m: a(m).update(url=a(m)["url"].replace("projects-1/", "projects-1\\")), "url")
+        self.bad(lambda m: a(m).update(url=a(m)["url"].replace("chieu-pho-cu-1.0.0.zip", "a\\b.zip")), "url")
+        self.bad(lambda m: m.update(cover=GOOD["preview"].replace("projects-1/", "projects-1/../x/").replace(".mp3", ".jpg")), "cover")
+        # Python's $ would take these with a "\n" at the end; the app wouldn't.
+        self.bad(lambda m: a(m).update(root="chieu-pho-cu.xone\n"), "root")
+        self.bad(lambda m: m.update(minAppVersion="0.1.0\n"), "minAppVersion")
+        self.bad(lambda m: m.update(minAppVersion="0.1.1234567890"), "minAppVersion")
+        self.bad(lambda m: m.update(minAppVersion="0.١.0"), "minAppVersion")
         self.bad(lambda m: a(m).update(files=10_001), "files")
         self.bad(lambda m: a(m).update(unpackedSize=4 * 1024 ** 3 + 1), "unpackedSize")
 
@@ -137,7 +143,10 @@ class Inspect(unittest.TestCase):
         for name in ["song.xone/a\\b.wav", "song.xone/a:b.wav", "song.xone/a\x00.wav", "song.xone//a.wav",
                      "song.xone/./a.wav", "song.xone/samples./a.wav", "song.xone/a.wav ", "song.xone/a.wav.",
                      "song.xone/CON", "song.xone/nul.txt", "song.xone/samples/Com1.wav", "song.xone/LPT¹.wav",
-                     "song.xone/CONIN$", "song.xone/aux .wav", "song.xone/prn./x.wav"]:
+                     "song.xone/CONIN$", "song.xone/aux .wav", "song.xone/prn./x.wav",
+                     "song.xone/what?.wav", "song.xone/a*.wav", "song.xone/a<b.wav", "song.xone/a|b.wav",
+                     'song.xone/a"b.wav', "song.xone/a\x01.wav", "song.xone/CON\t", "song.xone/nul\n",
+                     "song.xone"]:
             with self.subTest(name=name):
                 self.refused([(name, "x")], "unsafe")
 
@@ -151,6 +160,57 @@ class Inspect(unittest.TestCase):
 
     def test_twice_refused(self):
         self.refused([("song.xone/a.wav", "x"), ("song.xone/A.WAV", "y")], "twice")
+
+    def test_same_folder_twice_is_fine(self):
+        r = run("inspect", str(self.zip([("song.xone/project.json", "{}"), ("song.xone/d/", ""), ("song.xone/d/", "")])))
+        self.assertEqual(r.returncode, 0, r.stdout)
+
+    def test_case_is_letter_by_letter(self):
+        # One file to NTFS only when the letters match one for one: "ß" is not "ss".
+        r = run("inspect", str(self.zip([("song.xone/project.json", "{}"), ("song.xone/strasse.wav", "x"),
+                                          ("song.xone/straße.wav", "y")])))
+        self.assertEqual(r.returncode, 0, r.stdout)
+
+    def test_file_and_folder_refused(self):
+        self.refused([("song.xone/a", "x"), ("song.xone/a/b.wav", "y")], "both a file and a folder")
+        self.refused([("song.xone/a", "x"), ("song.xone/A/", "")], "both a file and a folder")
+
+    def test_root_with_newline_refused(self):
+        r = run("inspect", str(self.zip([("song.xone\n/project.json", "{}")])))
+        self.assertNotEqual(r.returncode, 0, r.stdout)
+
+    def test_lzma_and_encrypted_refused(self):
+        p = Path(tempfile.mkdtemp()) / "p.zip"
+        with zipfile.ZipFile(p, "w") as z:
+            z.writestr("song.xone/project.json", "{}")
+            z.writestr("song.xone/a.wav", "x" * 100, compress_type=zipfile.ZIP_LZMA)
+        r = run("inspect", str(p))
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("compressed", r.stdout)
+        p = self.zip([("song.xone/project.json", "{}"), ("song.xone/a.wav", "x")])
+        data = bytearray(p.read_bytes())
+        for sig, at in ((b"PK\x03\x04", 6), (b"PK\x01\x02", 8)):   # general purpose flags, both headers
+            i = data.rfind(sig)
+            data[i + at] |= 1
+        p.write_bytes(bytes(data))
+        r = run("inspect", str(p))
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("encrypted", r.stdout)
+
+    def test_non_ascii_without_utf8_flag_refused(self):
+        p = self.zip([("song.xone/project.json", "{}"), ("song.xone/XX.wav", "x")])
+        # The same name, as UTF-8 bytes, with the UTF-8 flag left off: as an old zip tool writes it.
+        p.write_bytes(p.read_bytes().replace(b"XX.wav", "é.wav".encode("utf-8")))
+        r = run("inspect", str(p))
+        self.assertNotEqual(r.returncode, 0, r.stdout)
+        self.assertIn("UTF-8", r.stdout)
+        ok = self.zip([("song.xone/project.json", "{}"), ("song.xone/é.wav", "x")])   # flagged: fine
+        self.assertEqual(run("inspect", str(ok)).returncode, 0)
+
+    def test_empty_project_refused(self):
+        r = run("inspect", str(self.zip([("song.xone/project.json", "")])))
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("unpackedSize is 0", r.stdout)
 
     def test_too_many_entries_refused(self):
         self.refused([(f"song.xone/d{i}/", "") for i in range(10_000)], "entries")
