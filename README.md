@@ -149,7 +149,7 @@ of this repository: git can't hold files over 100 MB), `sha256`, `size`, `root` 
 the top of the zip, ASCII, ending in `.xone`, with `project.json` in it), `files` and `unpackedSize`
 (every file in the zip and their total bytes; the app refuses a zip that holds more, links, or paths
 outside `root`). `python3 projects/scripts/registry.py inspect <zip>` prints the asset block.
-The list is empty until a song is cleared for public release.
+A song is listed only once XONE has cleared it for public release.
 
 ## Adding an entry
 
