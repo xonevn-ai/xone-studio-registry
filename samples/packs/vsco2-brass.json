@@ -1,0 +1,36 @@
+{
+  "id": "vsco2-brass",
+  "name": "VSCO 2 CE Brass",
+  "author": "Versilian Studios",
+  "description": "French horn, trombone, trumpet and tuba: sustained, vibrato, staccato and muted.",
+  "homepage": "https://versilian-studios.com/vsco-community/",
+  "source": "https://github.com/sgossner/VSCO-2-CE",
+  "license": "CC0-1.0",
+  "attribution": "VSCO 2: Community Edition by Versilian Studios / Sam Gossner and Ivy Audio / Simon Dalzell (CC0-1.0)",
+  "kind": "multisample",
+  "tags": [
+    "brass",
+    "orchestra",
+    "horn",
+    "trumpet",
+    "trombone",
+    "tuba"
+  ],
+  "notes": "14 SFZ instruments. Tuba-KS (keyswitch) plays only its first articulation in Mosaic; use the separate files for the others.",
+  "versions": [
+    {
+      "version": "1.1.1",
+      "asset": {
+        "url": "https://github.com/xonevn-ai/xone-studio-registry/releases/download/vsco2-ce-1.1.1/VSCO2-Brass-1.1.1.zip",
+        "sha256": "6251527fc5c6101657d130ccbc78aa41c2777ea4676b8cd8ed30731ab0b1aa0d",
+        "size": 219148325,
+        "root": "VSCO2-Brass",
+        "files": 425,
+        "unpackedSize": 329772312,
+        "formats": [
+          "wav"
+        ]
+      }
+    }
+  ]
+}

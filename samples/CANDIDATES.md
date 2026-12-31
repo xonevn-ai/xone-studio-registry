@@ -9,8 +9,7 @@ keeps track of the rest so nobody checks them twice.
 |---|---|---|
 | [Producer Space CC0 Sample Library](https://archive.org/details/producer-space-cc0-sample-library) | CC0-1.0 | 18 packs (vocals, percussion, MIDI kits, spoken word) on archive.org; needs `inspect` from a machine that reaches archive.org |
 | [Mailbox Badger Public Domain Drum Samples Vol. 2](https://archive.org/details/mailboxbadgerdrumsamplesvolume2) | CC-BY-3.0 (despite the title) | archive.org, as above; credit Mailbox Badger / Patrick Callan |
-| [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE) | CC0-1.0 | 2.3 GB repo with no release archive; better split by section (strings, brass, …) into release assets of a Nota mirror repo |
-| [VCSL](https://github.com/sgossner/VCSL) | CC0-1.0 | 4 GB repo, no release archive; same, split by family (idiophones, membranophones, …) |
+| [VCSL](https://github.com/sgossner/VCSL) | CC0-1.0 | 4 GB repo, no release archive; better split by family (idiophones, membranophones, …) into release assets here, as VSCO 2 was |
 | [AFR Kick Drum Sample Pack 2024](https://github.com/xyproto/synth/releases) (xyproto/synth) | MIT | tiny (1 MB) generated kicks; fine to add, MIT needs the attribution line |
 
 ## Left out
@@ -36,7 +35,6 @@ keeps track of the rest so nobody checks them twice.
 | Pianobook packs (Church Steinway, ...) | No license stated on the listing (Pianobook defaults are NC) |
 | Etherealwinds Harp II CE, MSLP Vibes (Bandshed), LivingRoom Upright (KeyPleezer), Accurate-Salamander | Open license, but the download is a direct link on the author's site - no GitHub release/repo archive/archive.org to pin |
 | Piano in 162 (Ivy Audio) | No license stated and ivyaudio.com is gone |
-| Salamander Grand Piano (sfzinstruments) | License not stated in the repo (Salamander upstream is CC-BY-3.0; add from upstream) |
 | Karoryfer paid packs, Garritan, Production Voices, VG Trumpet, Versilian (paid), TKD Sound, fisound, Wave Alchemy, Samples From Mars, Plogue Sforzatron, BPB Game Boy kit | Commercial, or a freebie without an open license |
 | [legato_vocal_tutorial](https://github.com/sfzinstruments/legato_vocal_tutorial) | A tutorial, not a pack |
 | Freesound packs | Original files need an OAuth login to download |

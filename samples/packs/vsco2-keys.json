@@ -1,0 +1,34 @@
+{
+  "id": "vsco2-keys",
+  "name": "VSCO 2 CE Keys",
+  "author": "Versilian Studios",
+  "description": "Two upright pianos and a pipe organ with loud and quiet manuals and pedals.",
+  "homepage": "https://versilian-studios.com/vsco-community/",
+  "source": "https://github.com/sgossner/VSCO-2-CE",
+  "license": "CC0-1.0",
+  "attribution": "VSCO 2: Community Edition by Versilian Studios / Sam Gossner and Ivy Audio / Simon Dalzell (CC0-1.0)",
+  "kind": "multisample",
+  "tags": [
+    "piano",
+    "upright",
+    "organ",
+    "orchestra"
+  ],
+  "notes": "6 SFZ instruments.",
+  "versions": [
+    {
+      "version": "1.1.1",
+      "asset": {
+        "url": "https://github.com/xonevn-ai/xone-studio-registry/releases/download/vsco2-ce-1.1.1/VSCO2-Keys-1.1.1.zip",
+        "sha256": "1c57a584e3b9e8d1c88e701a71dda5497a73d79090c30c426adc5b5cd1108065",
+        "size": 380296856,
+        "root": "VSCO2-Keys",
+        "files": 212,
+        "unpackedSize": 547266204,
+        "formats": [
+          "wav"
+        ]
+      }
+    }
+  ]
+}

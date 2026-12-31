@@ -1,0 +1,31 @@
+{
+  "id": "salamander-grand-piano",
+  "name": "Salamander Grand Piano V3",
+  "author": "Alexander Holm",
+  "description": "A Yamaha C5 grand piano in 16 velocity layers, sampled in minor thirds, with hammer, string resonance and pedal noises. 44.1 kHz / 16-bit.",
+  "source": "https://archive.org/details/SalamanderGrandPianoV3",
+  "license": "CC-BY-3.0",
+  "attribution": "Salamander Grand Piano V3 by Alexander Holm (CC-BY-3.0), retuned SFZ by Markus Fiedler",
+  "kind": "multisample",
+  "tags": [
+    "piano",
+    "grand"
+  ],
+  "notes": "SalamanderGrandPianoV3Retuned.sfz is closer in tune: the original leaves the top keys sharp. XONE Studio does not play the pedal noises.",
+  "versions": [
+    {
+      "version": "3",
+      "asset": {
+        "url": "https://archive.org/download/SalamanderGrandPianoV3/SalamanderGrandPianoV3_44.1khz16bit.tar.bz2",
+        "sha256": "fe595c7722b70860e6377f82948d1c0cfcf27ecebf500dc79534408a78a62892",
+        "size": 488713261,
+        "root": "SalamanderGrandPianoV3_44.1khz16bit",
+        "files": 641,
+        "unpackedSize": 1200885284,
+        "formats": [
+          "wav"
+        ]
+      }
+    }
+  ]
+}

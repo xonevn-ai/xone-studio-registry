@@ -37,8 +37,9 @@ plug-in's or sample pack's `license`), that licence applies to it.
    with credit (NOTICE).
 
 5. Plug-ins and sample packs themselves
-   This repository does not contain any plug-in or sample. Each manifest points at a download
-   published by its authors, under the licence named in the manifest (an OSI licence for
+   The files of this repository include no plug-in or sample. Each manifest points at a
+   download published by its authors or, for VSCO 2 Community Edition, repackaged by XONE as
+   a release of this repository, under the licence named in the manifest (an OSI licence for
    plug-ins; CC0, CC-BY, CC-BY-SA, Unlicense or MIT for sample packs). Those terms come from
    the authors, not from this repository.
 
