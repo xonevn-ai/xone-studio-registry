@@ -13,8 +13,8 @@ one GitHub Pages site, five indexes:
 | Sample projects | `https://xonevn-ai.github.io/xone-studio-registry/projects/index.json` | `projects/packs/<id>.json` | one manifest each; the zip is a release asset here |
 
 The app downloads only these files (cached for a day, used offline). Plug-ins and sample packs
-then download straight from where their authors publish them (VSCO 2 Community Edition, which has no
-release archive, from a [release here](https://github.com/xonevn-ai/xone-studio-registry/releases/tag/vsco2-ce-1.1.1)); skill archives are served from
+then download straight from where their authors publish them (VSCO 2 Community Edition and
+Salamander Grand Piano from [releases here](https://github.com/xonevn-ai/xone-studio-registry/releases)); skill archives are served from
 this site (`skills/archives/<id>-<version>.zip`).
 
 **Based on Nota's registries.** Everything here started as a copy of
