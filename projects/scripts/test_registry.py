@@ -4,7 +4,9 @@
 """Checks projects/scripts/registry.py on manifests made in a temp folder: python3 -m unittest discover -s projects/scripts"""
 
 import copy
+import hashlib
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -31,8 +33,9 @@ GOOD = {
 }
 
 
-def run(*args):
-    return subprocess.run([sys.executable, "-I", str(TOOL), *args], capture_output=True, text=True, encoding="utf-8")
+def run(*args, env=None):
+    return subprocess.run([sys.executable, "-I", str(TOOL), *args], capture_output=True, text=True, encoding="utf-8",
+                          env=None if env is None else {**os.environ, **env})
 
 
 class Manifests(unittest.TestCase):
@@ -229,6 +232,101 @@ class Inspect(unittest.TestCase):
         r = run("inspect", str(self.zip([("song.xone/a.wav", "x")])))
         self.assertNotEqual(r.returncode, 0)
         self.assertIn("project.json", r.stdout)
+
+
+class Verify(unittest.TestCase):
+    """verify: each project's newest zip, fetched (here from XONE_PROJECT_ASSETS), against its manifest."""
+
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        self.assets, self.packs = self.tmp / "assets", self.tmp / "packs"
+        self.assets.mkdir()
+        self.packs.mkdir()
+
+    def project(self, pid, entries, **asset_changes):
+        """A zip of entries in the assets folder, and a manifest for it (right unless asset_changes say otherwise)."""
+        name = f"{pid}-1.0.0.zip"
+        with zipfile.ZipFile(self.assets / name, "w", zipfile.ZIP_DEFLATED) as z:
+            for n, data in entries:
+                info = zipfile.ZipInfo("x")
+                info.filename = n
+                z.writestr(info, data)
+        data = (self.assets / name).read_bytes()
+        m = copy.deepcopy(GOOD)
+        m["id"] = pid
+        m["versions"][0]["asset"] = {
+            "url": f"https://github.com/xonevn-ai/xone-studio-registry/releases/download/projects-1/{name}",
+            "sha256": hashlib.sha256(data).hexdigest(), "size": len(data), "root": entries[0][0].split("/")[0],
+            "files": sum(not n.endswith("/") for n, _ in entries),
+            "unpackedSize": sum(len(d) for n, d in entries if not n.endswith("/")), **asset_changes}
+        (self.packs / f"{pid}.json").write_text(json.dumps(m), encoding="utf-8")
+
+    def verify(self, *ids):
+        return run("verify", *ids, "--packs", str(self.packs), env={"XONE_PROJECT_ASSETS": str(self.assets)})
+
+    SONG = [("song.xone/project.json", "{}"), ("song.xone/samples/a.wav", "xxxx")]
+
+    def test_good_project_passes(self):
+        self.project("good-song", self.SONG)
+        r = self.verify("good-song")
+        self.assertEqual(r.returncode, 0, r.stdout)
+        self.assertIn("ok    good-song 1.0.0 (2 files", r.stdout)
+
+    def test_each_mismatch_fails(self):
+        cases = {"sha256": "b" * 64, "size": 10, "root": "other.xone", "files": 3, "unpackedSize": 99}
+        for key, value in cases.items():
+            with self.subTest(key=key):
+                self.project("bad-song", self.SONG, **{key: value})
+                r = self.verify("bad-song")
+                self.assertEqual(r.returncode, 1, r.stdout)
+                self.assertIn(f"FAIL  bad-song 1.0.0: ", r.stdout)
+                self.assertIn(f"{key} ", r.stdout)
+
+    def test_zip_the_app_refuses_fails_even_when_the_manifest_matches(self):
+        self.project("two-roots", [("a.xone/project.json", "{}"), ("b.xone/x.wav", "x")])
+        r = self.verify("two-roots")
+        self.assertEqual(r.returncode, 1, r.stdout)
+        self.assertIn("one ASCII folder ending in .xone", r.stdout)
+
+    def test_unknown_id_fails(self):
+        self.project("good-song", self.SONG)
+        r = self.verify("no-such-song")
+        self.assertEqual(r.returncode, 1, r.stdout)
+        self.assertIn("FAIL  no-such-song: no such project", r.stdout)
+
+    def test_download_stops_past_the_manifest_size(self):
+        # The real download path (urllib), with urlopen answering from memory: more bytes than the manifest says are
+        # refused while downloading, not after; as many are written.
+        import importlib.util, io, urllib.request
+        spec = importlib.util.spec_from_file_location("registry_under_test", TOOL)
+        reg = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(reg)
+        served = []
+        class Reply(io.BytesIO):
+            def __enter__(self): return self
+            def __exit__(self, *a): self.close()
+        def urlopen(req, timeout):
+            served.append((req.full_url, timeout))
+            return Reply(b"z" * (3 << 20))
+        real, urllib.request.urlopen = urllib.request.urlopen, urlopen
+        os.environ.pop("XONE_PROJECT_ASSETS", None)
+        try:
+            with self.assertRaises(reg.ZipRefused):
+                reg._fetch("https://example.invalid/a.zip", self.tmp / "big.zip", (2 << 20) - 1)
+            reg._fetch("https://example.invalid/b.zip", self.tmp / "ok.zip", 3 << 20)
+        finally:
+            urllib.request.urlopen = real
+        self.assertEqual((self.tmp / "ok.zip").stat().st_size, 3 << 20)
+        self.assertEqual([u for u, _ in served], ["https://example.invalid/a.zip", "https://example.invalid/b.zip"])
+
+    def test_all_projects_checked_one_failure_doesnt_stop_the_rest(self):
+        self.project("a-good-song", self.SONG)
+        self.project("b-bad-song", self.SONG, files=9)
+        self.project("c-good-song", self.SONG)
+        r = self.verify()
+        self.assertEqual(r.returncode, 1, r.stdout)
+        self.assertEqual([l[:5] for l in r.stdout.splitlines()[:3]], ["ok   ", "FAIL ", "ok   "], r.stdout)
+        self.assertIn("1 failure(s)", r.stdout)
 
 
 if __name__ == "__main__":

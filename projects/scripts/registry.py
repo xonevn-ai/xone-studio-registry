@@ -10,6 +10,11 @@ files over 100 MB, so only the manifest lives in projects/packs/<id>.json.
   validate [--packs DIR]             static checks on every manifest
   build [--out DIR] [--packs DIR]    write DIR/index.json (what XONE Studio reads)
   inspect FILE                       hash + list one zip and print a draft "asset" block
+  verify [ID ...] [--packs DIR]      download each project's newest zip and check it against its manifest
+                                     (size, sha256, the checks of inspect, root/files/unpackedSize)
+
+verify reads an asset from XONE_PROJECT_ASSETS/<file name> instead of downloading it when that variable
+names a folder (the tests do).
 """
 
 from __future__ import annotations
@@ -18,9 +23,13 @@ import argparse
 import datetime as dt
 import hashlib
 import json
+import os
 import re
+import shutil
 import stat
 import sys
+import tempfile
+import urllib.request
 import zipfile
 from html import escape
 from pathlib import Path
@@ -231,9 +240,12 @@ def _unsafe(name: str, prefix: str) -> str | None:
     return None
 
 
-def cmd_inspect(args) -> int:
-    """Hashes a zip and checks it the way XONE Studio unpacks it; prints the asset block."""
-    path = Path(args.file)
+class ZipRefused(ValueError):
+    """A zip XONE Studio would refuse, and why."""
+
+
+def survey_zip(path: Path) -> dict:
+    """Hashes a zip and checks it the way XONE Studio unpacks it: its asset block, or ZipRefused."""
     h = hashlib.sha256()
     with path.open("rb") as f:
         for chunk in iter(lambda: f.read(1 << 20), b""):
@@ -246,33 +258,26 @@ def cmd_inspect(args) -> int:
         for name in names:
             why = _unsafe(name, "")
             if why:
-                print(f"error: unsafe path {name!r}: {why}")
-                return 1
+                raise ZipRefused(f"unsafe path {name!r}: {why}")
         roots = {n.split("/")[0] for n in names}
         if len(roots) != 1 or not ROOT_RE.match(next(iter(roots))):
-            print(f"error: the zip must hold one ASCII folder ending in .xone, not {sorted(roots)}")
-            return 1
+            raise ZipRefused(f"the zip must hold one ASCII folder ending in .xone, not {sorted(roots)}")
         root = next(iter(roots))
         if len(infos) > MAX_ENTRIES:
-            print(f"error: {len(infos)} entries, folders included; XONE Studio takes at most {MAX_ENTRIES}")
-            return 1
+            raise ZipRefused(f"{len(infos)} entries, folders included; XONE Studio takes at most {MAX_ENTRIES}")
         seen, folders = set(), set()
         for info, name in zip(infos, names):
             why = _unsafe(name, root + "/")
             if why:
-                print(f"error: unsafe path {name!r}: {why}")
-                return 1
+                raise ZipRefused(f"unsafe path {name!r}: {why}")
             if stat.S_ISLNK(info.external_attr >> 16):
-                print(f"error: link {name!r}")
-                return 1
+                raise ZipRefused(f"link {name!r}")
             # .NET opens only stored and deflated entries, and none that are encrypted.
             if info.compress_type not in (zipfile.ZIP_STORED, zipfile.ZIP_DEFLATED) or info.flag_bits & 1:
-                print(f"error: {name!r} is encrypted or compressed in a way XONE Studio can't open (use deflate)")
-                return 1
+                raise ZipRefused(f"{name!r} is encrypted or compressed in a way XONE Studio can't open (use deflate)")
             # Without the UTF-8 flag Python reads a name as cp437 and .NET as UTF-8: they'd see different names.
             if not name.isascii() and not info.flag_bits & 0x800:
-                print(f"error: {name!r} is not ASCII and the zip doesn't mark it as UTF-8")
-                return 1
+                raise ZipRefused(f"{name!r} is not ASCII and the zip doesn't mark it as UTF-8")
             # Twice, or twice but for case (one file on Windows and macOS): the second can't be written.
             # Letter by letter, as the file system compares (casefold would make "ß" one with "ss").
             key = "".join(c.upper() if len(c.upper()) == 1 else c for c in name.rstrip("/"))
@@ -282,29 +287,78 @@ def cmd_inspect(args) -> int:
                 folders.add(key)
                 continue
             if key in seen:
-                print(f"error: {name!r} is in the zip twice (case aside)")
-                return 1
+                raise ZipRefused(f"{name!r} is in the zip twice (case aside)")
             seen.add(key)
             files += 1
             unpacked += info.file_size
         # A file where a folder of the same name has to be (a, a/b.wav): one of them can't be made.
         if clash := sorted(seen & folders):
-            print(f"error: {clash[0]!r} is both a file and a folder")
-            return 1
+            raise ZipRefused(f"{clash[0]!r} is both a file and a folder")
         if f"{root}/project.json" not in z.namelist():
-            print(f"error: {root}/project.json is missing")
-            return 1
+            raise ZipRefused(f"{root}/project.json is missing")
     size = path.stat().st_size
     if unpacked == 0:
-        print("error: nothing to unpack: XONE Studio leaves out an entry whose unpackedSize is 0")
-        return 1
+        raise ZipRefused("nothing to unpack: XONE Studio leaves out an entry whose unpackedSize is 0")
     if size > MAX_SIZE or unpacked > MAX_UNPACKED:
-        print(f"error: {size} bytes zipped, {unpacked} unpacked; XONE Studio takes at most {MAX_SIZE} and {MAX_UNPACKED}")
+        raise ZipRefused(f"{size} bytes zipped, {unpacked} unpacked; XONE Studio takes at most {MAX_SIZE} and {MAX_UNPACKED}")
+    return {"url": f"https://github.com/xonevn-ai/xone-studio-registry/releases/download/<tag>/{path.name}",
+            "sha256": h.hexdigest(), "size": size, "root": root, "files": files, "unpackedSize": unpacked}
+
+
+def cmd_inspect(args) -> int:
+    """Prints the asset block of a zip XONE Studio would unpack; the reason when it would refuse it."""
+    try:
+        print(json.dumps(survey_zip(Path(args.file)), indent=2))
+    except ZipRefused as e:
+        print(f"error: {e}")
         return 1
-    print(json.dumps({"url": f"https://github.com/xonevn-ai/xone-studio-registry/releases/download/<tag>/{path.name}",
-                      "sha256": h.hexdigest(), "size": size, "root": root,
-                      "files": files, "unpackedSize": unpacked}, indent=2))
     return 0
+
+
+def _fetch(url: str, dest: Path, limit: int) -> None:
+    """The asset at url into dest (XONE_PROJECT_ASSETS/<name> when set), refusing more than limit bytes."""
+    local = os.environ.get("XONE_PROJECT_ASSETS")
+    if local:
+        shutil.copyfile(Path(local) / url.rsplit("/", 1)[-1], dest)
+        return
+    req = urllib.request.Request(url, headers={"User-Agent": "xone-studio-registry-verify"})
+    with urllib.request.urlopen(req, timeout=60) as r, dest.open("wb") as f:
+        got = 0
+        while chunk := r.read(1 << 20):
+            got += len(chunk)
+            if got > limit:
+                raise ZipRefused(f"more than {limit} bytes")
+            f.write(chunk)
+
+
+def cmd_verify(args) -> int:
+    """Each project's newest version, downloaded and checked against its manifest, as XONE Studio would."""
+    manifests = {m["id"]: m for _, m in load_manifests(Path(args.packs))}
+    failures = 0
+    for pid in args.ids or sorted(manifests):
+        m = manifests.get(pid)
+        if m is None:
+            print(f"FAIL  {pid}: no such project")
+            failures += 1
+            continue
+        latest = m["versions"][0]
+        asset = latest["asset"]
+        label = f"{pid} {latest['version']}"
+        with tempfile.TemporaryDirectory(prefix="xone-verify-") as tmp:
+            zp = Path(tmp) / "asset.zip"
+            try:
+                _fetch(asset["url"], zp, asset["size"])
+                got = survey_zip(zp)
+                diff = [f"{k} {got[k]} != manifest {asset[k]}" for k in ("size", "sha256", "root", "files", "unpackedSize")
+                        if got[k] != asset[k]]
+                if diff:
+                    raise ZipRefused("; ".join(diff))
+                print(f"ok    {label} ({got['files']} files, {got['size']} bytes)")
+            except Exception as e:  # noqa: BLE001 — report and carry on
+                print(f"FAIL  {label}: {e}")
+                failures += 1
+    print(f"{failures} failure(s)")
+    return 1 if failures else 0
 
 
 def main() -> int:
@@ -320,6 +374,10 @@ def main() -> int:
     i = sub.add_parser("inspect")
     i.add_argument("file")
     i.set_defaults(func=cmd_inspect)
+    vf = sub.add_parser("verify")
+    vf.add_argument("ids", nargs="*")
+    vf.add_argument("--packs", default=str(PACKS))
+    vf.set_defaults(func=cmd_verify)
     args = ap.parse_args()
     return args.func(args)
 
