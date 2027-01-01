@@ -1,4 +1,4 @@
-# Pull requests and pushes: every registry passes its own checks, and the plug-ins and sample packs
+# Pull requests and pushes: every registry passes its own checks, and the plug-ins, sample packs and sample projects
 # a change touches are downloaded and verified (size, sha256, contents; .dmg/.pkg need macOS).
 name: validate
 
@@ -43,7 +43,7 @@ jobs:
         run: |
           python3 -m unittest discover -s projects/scripts
           python3 projects/scripts/registry.py validate
-      - name: Verify changed plug-ins and packs
+      - name: Verify changed plug-ins, packs and sample projects
         run: |
           base="${{ github.event.pull_request.base.sha || github.event.before }}"
           if [ -z "$base" ] || ! git cat-file -e "$base" 2>/dev/null; then base="$(git rev-list --max-parents=0 HEAD)"; fi
@@ -51,5 +51,7 @@ jobs:
           if [ -n "$ids" ]; then python3 plugins/scripts/registry.py verify $ids; else echo "No plug-in manifests changed."; fi
           ids=$(git diff --name-only --diff-filter=AM "$base" HEAD -- 'samples/packs/*.json' | xargs -n1 basename 2>/dev/null | sed 's/\.json$//')
           if [ -n "$ids" ]; then python3 samples/scripts/registry.py verify $ids; else echo "No pack manifests changed."; fi
+          ids=$(git diff --name-only --diff-filter=AM "$base" HEAD -- 'projects/packs/*.json' | xargs -n1 basename 2>/dev/null | sed 's/\.json$//')
+          if [ -n "$ids" ]; then python3 projects/scripts/registry.py verify $ids; else echo "No sample-project manifests changed."; fi
       - name: Build
         run: python3 tools/build.py --out dist

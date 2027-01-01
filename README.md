@@ -37,6 +37,7 @@ python3 samples/scripts/registry.py validate
 python3 plugins/scripts/registry.py validate
 python3 plugins/scripts/registry.py verify <id>    # download, hash, unpack, find the bundles (.dmg/.pkg: macOS)
 python3 samples/scripts/registry.py verify <id>
+python3 projects/scripts/registry.py verify <id>    # download the newest zip, hash it, check it as the app unpacks it
 ```
 
 `publish.yml` builds from `main` and deploys `dist/` to Pages (one-time setup: Settings ▸ Pages ▸
@@ -148,7 +149,7 @@ song), `artist`, `genre`, `bpm`, `key` (`G major`, `F# minor`), `preview` (an ht
 of this repository: git can't hold files over 100 MB), `sha256`, `size`, `root` (the one folder at
 the top of the zip, ASCII, ending in `.xone`, with `project.json` in it), `files` and `unpackedSize`
 (every file in the zip and their total bytes; the app refuses a zip that holds more, links, or paths
-outside `root`). `python3 projects/scripts/registry.py inspect <zip>` prints the asset block.
+outside `root`). `python3 projects/scripts/registry.py inspect <zip>` prints the asset block. CI runs `verify` on the projects a change touches (download, size, sha256, the checks of `inspect`, root/files/unpackedSize).
 A song is listed only once XONE has cleared it for public release.
 
 ## Adding an entry
