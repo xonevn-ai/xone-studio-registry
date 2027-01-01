@@ -17,9 +17,20 @@
     "vi": "Chỉ dùng để học và thử trong XONE Studio. Không phát hành lại, không dùng thương mại. © XONE."
   },
   "preview": "https://github.com/xonevn-ai/xone-studio-registry/releases/download/ca-phe-chua-duong-1.0.0/Ca-Phe-Chua-Duong_v1_preview.mp3",
-  "cover": "https://github.com/xonevn-ai/xone-studio-registry/releases/download/ca-phe-chua-duong-1.0.0/Ca-Phe-Chua-Duong_cover.jpg",
+  "cover": "https://github.com/xonevn-ai/xone-studio-registry/releases/download/ca-phe-chua-duong-1.0.1/Ca-Phe-Chua-Duong_cover.jpg",
   "minAppVersion": "0.1.0",
   "versions": [
+    {
+      "version": "1.0.1",
+      "asset": {
+        "url": "https://github.com/xonevn-ai/xone-studio-registry/releases/download/ca-phe-chua-duong-1.0.1/Ca-Phe-Chua-Duong_v1.0.1.zip",
+        "sha256": "247711f352984476f5163ae26c79f5e719142e9c4ae614ef90cb3d3b16c9ff82",
+        "size": 121385955,
+        "root": "Ca-Phe-Chua-Duong.xone",
+        "files": 18,
+        "unpackedSize": 121983643
+      }
+    },
     {
       "version": "1.0.0",
       "asset": {
