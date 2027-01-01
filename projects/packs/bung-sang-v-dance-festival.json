@@ -9,8 +9,8 @@
   "bpm": 140,
   "key": "A minor",
   "description": {
-    "en": "A full festival dance track with 7 stems with named section markers and a bar-by-bar tempo map (138→144 BPM), plus the beat and harmony rebuilt in MIDI to edit note by note. Mixed with built-in devices only. AI-assisted.",
-    "vi": "Bài dance lễ hội đầy đủ với 7 stem kèm marker đặt tên theo đoạn và bản đồ nhịp từng ô nhịp (138→144 BPM), kèm beat và hoà âm dựng lại bằng MIDI để sửa từng nốt. Mix chỉ bằng thiết bị có sẵn. Có AI hỗ trợ trong quy trình."
+    "en": "A full festival dance track with 7 stems with named section markers and a bar-by-bar tempo map (about 138→144 BPM), plus the beat and harmony rebuilt in MIDI to edit note by note. Mixed with built-in devices only. AI-assisted.",
+    "vi": "Bài dance lễ hội đầy đủ với 7 stem kèm marker đặt tên theo đoạn và bản đồ nhịp từng ô nhịp (khoảng 138→144 BPM), kèm beat và hoà âm dựng lại bằng MIDI để sửa từng nốt. Mix chỉ bằng thiết bị có sẵn. Có AI hỗ trợ trong quy trình."
   },
   "terms": {
     "en": "For learning and trying out in XONE Studio only. No redistribution, no commercial use. © XONE.",
@@ -24,11 +24,11 @@
       "version": "1.0.1",
       "asset": {
         "url": "https://github.com/xonevn-ai/xone-studio-registry/releases/download/bung-sang-v-dance-festival-1.0.1/Bung-Sang-V-Dance-Festival_v1.0.1.zip",
-        "sha256": "b61a7fa99729d36e7bc5928312da3d951bc42dcef7a6134ac17c16edaa124e3d",
-        "size": 205997652,
+        "sha256": "2aad4c6b6be0e4017b9ce95867d06f40e5db07d532c834da77a3e502b3350e3f",
+        "size": 205997638,
         "root": "Bung-Sang-V-Dance-Festival.xone",
         "files": 20,
-        "unpackedSize": 207333746
+        "unpackedSize": 207333801
       }
     },
     {
