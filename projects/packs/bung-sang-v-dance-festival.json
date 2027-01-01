@@ -21,6 +21,17 @@
   "minAppVersion": "0.1.0",
   "versions": [
     {
+      "version": "1.0.1",
+      "asset": {
+        "url": "https://github.com/xonevn-ai/xone-studio-registry/releases/download/bung-sang-v-dance-festival-1.0.1/Bung-Sang-V-Dance-Festival_v1.0.1.zip",
+        "sha256": "b61a7fa99729d36e7bc5928312da3d951bc42dcef7a6134ac17c16edaa124e3d",
+        "size": 205997652,
+        "root": "Bung-Sang-V-Dance-Festival.xone",
+        "files": 20,
+        "unpackedSize": 207333746
+      }
+    },
+    {
       "version": "1.0.0",
       "asset": {
         "url": "https://github.com/xonevn-ai/xone-studio-registry/releases/download/bung-sang-v-dance-festival-1.0.0/Bung-Sang-V-Dance-Festival_v1.zip",
