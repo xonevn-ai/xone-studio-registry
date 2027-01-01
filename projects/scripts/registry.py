@@ -298,7 +298,7 @@ def survey_zip(path: Path) -> dict:
             raise ZipRefused(f"{root}/project.json is missing")
     size = path.stat().st_size
     if unpacked == 0:
-        raise ZipRefused(f"nothing to unpack: XONE Studio leaves out an entry whose unpackedSize is 0")
+        raise ZipRefused("nothing to unpack: XONE Studio leaves out an entry whose unpackedSize is 0")
     if size > MAX_SIZE or unpacked > MAX_UNPACKED:
         raise ZipRefused(f"{size} bytes zipped, {unpacked} unpacked; XONE Studio takes at most {MAX_SIZE} and {MAX_UNPACKED}")
     return {"url": f"https://github.com/xonevn-ai/xone-studio-registry/releases/download/<tag>/{path.name}",

@@ -294,6 +294,31 @@ class Verify(unittest.TestCase):
         self.assertEqual(r.returncode, 1, r.stdout)
         self.assertIn("FAIL  no-such-song: no such project", r.stdout)
 
+    def test_download_stops_past_the_manifest_size(self):
+        # The real download path (urllib), with urlopen answering from memory: more bytes than the manifest says are
+        # refused while downloading, not after; as many are written.
+        import importlib.util, io, urllib.request
+        spec = importlib.util.spec_from_file_location("registry_under_test", TOOL)
+        reg = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(reg)
+        served = []
+        class Reply(io.BytesIO):
+            def __enter__(self): return self
+            def __exit__(self, *a): self.close()
+        def urlopen(req, timeout):
+            served.append((req.full_url, timeout))
+            return Reply(b"z" * (3 << 20))
+        real, urllib.request.urlopen = urllib.request.urlopen, urlopen
+        os.environ.pop("XONE_PROJECT_ASSETS", None)
+        try:
+            with self.assertRaises(reg.ZipRefused):
+                reg._fetch("https://example.invalid/a.zip", self.tmp / "big.zip", (2 << 20) - 1)
+            reg._fetch("https://example.invalid/b.zip", self.tmp / "ok.zip", 3 << 20)
+        finally:
+            urllib.request.urlopen = real
+        self.assertEqual((self.tmp / "ok.zip").stat().st_size, 3 << 20)
+        self.assertEqual([u for u, _ in served], ["https://example.invalid/a.zip", "https://example.invalid/b.zip"])
+
     def test_all_projects_checked_one_failure_doesnt_stop_the_rest(self):
         self.project("a-good-song", self.SONG)
         self.project("b-bad-song", self.SONG, files=9)
